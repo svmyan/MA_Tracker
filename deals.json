@@ -2233,5 +2233,82 @@
     "size_musd": null,
     "funding": null,
     "notes": "The acquisition provides CRH with a strategically significant source of aggregates to service increasing construction and infrastructure demand in Southeast Queensland. It strengthens CRH's portfolio and enhances its ability to support major infrastructure projects in the region."
+  },
+  {
+    "title": "Neptune Insurance Holdings Announces Acquisition of Flow Flood",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-11-30T13:45:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261130786461/en/Neptune-Insurance-Holdings-Announces-Acquisition-of-Flow-Flood/",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Neptune Insurance Holdings",
+    "target": "Flow Flood",
+    "size_musd": null,
+    "funding": "All cash",
+    "notes": "This transaction expands Neptune's independent agent distribution network and leverages Flow Flood\u2019s established agent relationships to broaden the reach of its AI-native flood insurance capabilities. The deal combines Flow Flood's distribution expertise with Neptune's proprietary underwriting technology to simplify flood insurance for agents and property owners."
+  },
+  {
+    "title": "Megaport To Acquire Aryaka Networks, Extending Its Platform Further Into The Enterprise Edge",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-11-30T13:54:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261130836356/en/Megaport-To-Acquire-Aryaka-Networks-Extending-Its-Platform-Further-Into-The-Enterprise-Edge/",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "Megaport",
+    "target": "Aryaka Networks",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to extend Megaport's platform into the enterprise edge by integrating Aryaka's SASE architecture with Megaport's software-defined network. This combination enables customers to connect and secure branches, remote workers, and on-premises infrastructure through a unified global platform."
+  },
+  {
+    "title": "Nielsen Completes Acquisition of DoubleVerify",
+    "status": "CLOSED",
+    "source": "PR Newswire",
+    "date": "2026-11-30T14:28:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/nielsen-completes-acquisition-of-doubleverify-302952701.html"
+  },
+  {
+    "title": "Prefect Acquires ThruWire to Bring Its Checkpoint Technology to Agentic Workflows",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-11-30T14:30:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261130858662/en/Prefect-Acquires-ThruWire-to-Bring-Its-Checkpoint-Technology-to-Agentic-Workflows/",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Prefect",
+    "target": "ThruWire",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition incorporates ThruWire's directed agentic graph technology into Prefect's platform to enhance control and visibility over long-running AI agent workflows. This allows teams to monitor agent behavior and intervene at checkpoints to ensure reliable outcomes."
+  },
+  {
+    "title": "Macnica Announces Agreement to Acquire iENSO to Accelerate Intelligent Vision and Edge AI Innovation",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-11-30T15:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261130838702/en/Macnica-Announces-Agreement-to-Acquire-iENSO-to-Accelerate-Intelligent-Vision-and-Edge-AI-Innovation/",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "Macnica",
+    "target": "iENSO",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition combines iENSO's intelligent vision and AI technology with Macnica's global ecosystem to deliver next-generation intelligent products. This move advances Macnica's Component to Solution strategy while helping customers accelerate innovation and shorten time to market."
+  },
+  {
+    "title": "DALZIEL ACQUIRES BEACON FOODS",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-11-30T15:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/dalziel-acquires-beacon-foods-302952266.html"
+  },
+  {
+    "title": "Awin Acquires Majority Stake in Upfluence to Accelerate Global Creator Commerce Growth",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-11-30T15:05:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/awin-acquires-majority-stake-in-upfluence-to-accelerate-global-creator-commerce-growth-302952600.html"
   }
 ]
