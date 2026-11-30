@@ -2163,5 +2163,54 @@
     "size_musd": null,
     "funding": "All cash",
     "notes": "The acquisition aims to combine Peak's consumer financial services with Southwest Heritage's commercial lending and treasury management expertise. This move is intended to expand Peak's market reach into Arizona and New Mexico while broadening financial resources for individuals and business owners."
+  },
+  {
+    "title": "KKR Announces Tender Offer to Acquire CoCo Ichibanya",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-11-30T10:21:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261129550032/en/KKR-Announces-Tender-Offer-to-Acquire-CoCo-Ichibanya/",
+    "industry": "Consumer",
+    "country": "Other",
+    "acquirer": "KKR",
+    "target": "Ichibanya",
+    "size_musd": null,
+    "funding": null,
+    "notes": "KKR intends to support the company's long-term vision by enhancing customer value and store profitability while accelerating new store openings. The transaction is aimed at enabling long-term investment in stores, digital capabilities, and overseas expansion."
+  },
+  {
+    "title": "Targa Resources Corp. to Acquire Kinetik Holdings Inc. in an Immediately Accretive Transaction",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-11-30T11:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261130895671/en/Targa-Resources-Corp.-to-Acquire-Kinetik-Holdings-Inc.-in-an-Immediately-Accretive-Transaction/",
+    "industry": "Energy",
+    "country": "US",
+    "acquirer": "Targa Resources Corp.",
+    "target": "Kinetik Holdings Inc.",
+    "size_musd": 13300.0,
+    "funding": "Cash 47% Stock 53%",
+    "notes": "The acquisition extends Targa's Permian Delaware system and adds durable, fee-based cash flows. The combination is expected to create meaningful synergies and improve integrated value chain efficiencies."
+  },
+  {
+    "title": "Cambridge Associates Expands Private Infrastructure Capabilities with Acquisition of Palladio Partners",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-11-30T11:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261130180240/en/Cambridge-Associates-Expands-Private-Infrastructure-Capabilities-with-Acquisition-of-Palladio-Partners/",
+    "industry": "Financials",
+    "country": "Other",
+    "acquirer": "Cambridge Associates",
+    "target": "Palladio Partners",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to expand Cambridge Associates' private infrastructure and private equity capabilities. The deal will combine the firms' expertise to create additional investment opportunities and strengthen Cambridge Associates' European presence."
+  },
+  {
+    "title": "Merit Financial Advisors Acquires San Francisco Wealth Management Firm, Establishing Flagship Office in the City",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-11-30T11:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/merit-financial-advisors-acquires-san-francisco-wealth-management-firm-establishing-flagship-office-in-the-city-302950879.html"
   }
 ]
