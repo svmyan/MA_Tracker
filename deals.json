@@ -2547,7 +2547,14 @@
     "status": "CLOSED",
     "source": "Business Wire",
     "date": "2026-12-01T12:05:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261201082070/en/Equity-Bancshares-Inc.-Completes-Merger-with-Lincoln-Bancorp/"
+    "link": "http://www.businesswire.com/news/home/20261201082070/en/Equity-Bancshares-Inc.-Completes-Merger-with-Lincoln-Bancorp/",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Equity Bancshares, Inc.",
+    "target": "Lincoln Bancorp",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The merger adds 16 full-service locations in Iowa, expanding the company's regional footprint. The acquisition aims to leverage community banking synergies to deepen customer relationships and drive long-term shareholder value."
   },
   {
     "title": "APi Group to acquire G&amp;N Holding, Expanding its Presence in Germany",
@@ -2708,7 +2715,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-01T14:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/russell-reynolds-associates-acquires-boardspan-strengthening-its-market-leading-board-effectiveness-offering-302953077.html"
+    "link": "https://www.prnewswire.com/news-releases/russell-reynolds-associates-acquires-boardspan-strengthening-its-market-leading-board-effectiveness-offering-302953077.html",
+    "industry": "Other",
+    "country": "US",
+    "acquirer": "Russell Reynolds Associates",
+    "target": "Boardspan",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition combines Boardspan's digital board assessment platform and data with Russell Reynolds Associates' advisory expertise to expand their board effectiveness solutions. This move provides clients with a more versatile and faster way to assess board performance and implement meaningful recommendations."
   },
   {
     "title": "Distribution Solutions Group Completes Going-Private Merger With Affiliates of LKCM Headwater Investments",
@@ -2716,5 +2730,82 @@
     "source": "Business Wire",
     "date": "2026-12-01T14:15:00+00:00",
     "link": "http://www.businesswire.com/news/home/20261130405271/en/Distribution-Solutions-Group-Completes-Going-Private-Merger-With-Affiliates-of-LKCM-Headwater-Investments/"
+  },
+  {
+    "title": "Core Managed Acquires Indianapolis IT Firm Catapult Technology Solutions; Founder Kevin Wyatt Joins as VP of Strategic Growth",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-01T14:30:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261201569662/en/Core-Managed-Acquires-Indianapolis-IT-Firm-Catapult-Technology-Solutions-Founder-Kevin-Wyatt-Joins-as-VP-of-Strategic-Growth/",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Core Managed",
+    "target": "Catapult Technology Solutions",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition adds capacity, expertise, and a loyal team to Core Managed. It provides Catapult's clients with access to a broader range of services including cybersecurity, compliance, cloud, and AI advisory."
+  },
+  {
+    "title": "Safe Harbor Marinas Completes $1.5 Billion Acquisition of MarineMax",
+    "status": "CLOSED",
+    "source": "Business Wire",
+    "date": "2026-12-01T14:32:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261130249071/en/Safe-Harbor-Marinas-Completes-1.5-Billion-Acquisition-of-MarineMax/"
+  },
+  {
+    "title": "Air Industries Group Announces Termination of Merger Agreement with Tenax Aerospace",
+    "status": "DISPUTE",
+    "source": "Business Wire",
+    "date": "2026-12-01T14:38:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261130211778/en/Air-Industries-Group-Announces-Termination-of-Merger-Agreement-with-Tenax-Aerospace/",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Air Industries Group",
+    "target": "Tenax Aerospace Acquisition, LLC",
+    "size_musd": null,
+    "funding": null,
+    "notes": "Rationale not stated."
+  },
+  {
+    "title": "School Specialty Acquires Operating Assets of Steps to Literacy to Expand Custom K-12 Classroom Library Solutions",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-01T14:49:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/school-specialty-acquires-operating-assets-of-steps-to-literacy-to-expand-custom-k12-classroom-library-solutions-302953580.html"
+  },
+  {
+    "title": "Enterprise Mobility to Acquire Savoya, Leading Platform in Premium Executive Ground Transportation",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-01T15:15:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/enterprise-mobility-to-acquire-savoya-leading-platform-in-premium-executive-ground-transportation-302954125.html"
+  },
+  {
+    "title": "CargoSprint Acquires MyCartage, Bringing Best-in-Class AI-First Operating System to the Last Mile of International Air Cargo",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-01T16:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/cargosprint-acquires-mycartage-bringing-best-in-class-ai-first-operating-system-to-the-last-mile-of-international-air-cargo-302950949.html"
+  },
+  {
+    "title": "Flex Acquires Selfbook, the Fintech Behind $4.2 Billion in Luxury Hotel Bookings",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-01T16:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/flex-acquires-selfbook-the-fintech-behind-4-2-billion-in-luxury-hotel-bookings-302954173.html"
+  },
+  {
+    "title": "Nations Roof Acquires Ideal Building Solutions, Strengthening Capabilities in Mission-Critical Data Center Roofing",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-01T17:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/nations-roof-acquires-ideal-building-solutions-strengthening-capabilities-in-mission-critical-data-center-roofing-302954280.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Nations Roof",
+    "target": "Ideal Building Solutions",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition combines Ideal's specialized new construction capabilities with Nations Roof's nationwide service infrastructure to support mission-critical data center facilities. This move enhances their ability to provide comprehensive roofing solutions throughout a facility's entire lifecycle."
   }
 ]
