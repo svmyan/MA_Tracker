@@ -2309,7 +2309,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-11-30T15:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/dalziel-acquires-beacon-foods-302952266.html"
+    "link": "https://www.prnewswire.com/news-releases/dalziel-acquires-beacon-foods-302952266.html",
+    "industry": "Consumer",
+    "country": "Other",
+    "acquirer": "J.R. Dalziel Limited",
+    "target": "Beacon Foods Limited",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to strengthen Dalziel's differentiated product portfolio and expand its value-added ingredient capabilities. This partnership allows both companies to offer an expanded range of complementary products and capabilities to their customers."
   },
   {
     "title": "Awin Acquires Majority Stake in Upfluence to Accelerate Global Creator Commerce Growth",
@@ -2429,5 +2436,33 @@
     "size_musd": 12100.0,
     "funding": null,
     "notes": "Gold Reserve has submitted a new bid to acquire CITGO in an effort to set aside a previous sale order. The company aims to facilitate a new acquisition process for the target."
+  },
+  {
+    "title": "Royal Gold Acquires Royalties on the Large-Scale, Long-Life MARA and La Arena II Copper-Gold Development Projects Operated by Glencore and Zijin Mining",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-01T00:18:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261130596383/en/Royal-Gold-Acquires-Royalties-on-the-Large-Scale-Long-Life-MARA-and-La-Arena-II-Copper-Gold-Development-Projects-Operated-by-Glencore-and-Zijin-Mining/",
+    "industry": "Materials",
+    "country": "Other",
+    "acquirer": "Royal Gold",
+    "target": null,
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition of royalties on the MARA and La Arena II copper-gold development projects adds to Royal Gold's portfolio of long-life assets."
+  },
+  {
+    "title": "SJE\u00ae Acquires Piedmont Automation and Industrial Control Panels, Inc., Expanding Southeast Automation Capabilities",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-01T00:22:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/sje-acquires-piedmont-automation-and-industrial-control-panels-inc-expanding-southeast-automation-capabilities-302953192.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "SJE",
+    "target": "Piedmont Automation and Industrial Control Panels, Inc.",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands SJE's systems integration, automation engineering, and control panel capabilities. It also strengthens the company's market presence in North Carolina and the East Coast."
   }
 ]
