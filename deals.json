@@ -2729,7 +2729,14 @@
     "status": "CLOSED",
     "source": "Business Wire",
     "date": "2026-12-01T14:15:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261130405271/en/Distribution-Solutions-Group-Completes-Going-Private-Merger-With-Affiliates-of-LKCM-Headwater-Investments/"
+    "link": "http://www.businesswire.com/news/home/20261130405271/en/Distribution-Solutions-Group-Completes-Going-Private-Merger-With-Affiliates-of-LKCM-Headwater-Investments/",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "LKCM Headwater Investments",
+    "target": "Distribution Solutions Group",
+    "size_musd": null,
+    "funding": "All cash",
+    "notes": "Rationale not stated."
   },
   {
     "title": "Core Managed Acquires Indianapolis IT Firm Catapult Technology Solutions; Founder Kevin Wyatt Joins as VP of Strategic Growth",
@@ -2750,7 +2757,14 @@
     "status": "CLOSED",
     "source": "Business Wire",
     "date": "2026-12-01T14:32:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261130249071/en/Safe-Harbor-Marinas-Completes-1.5-Billion-Acquisition-of-MarineMax/"
+    "link": "http://www.businesswire.com/news/home/20261130249071/en/Safe-Harbor-Marinas-Completes-1.5-Billion-Acquisition-of-MarineMax/",
+    "industry": "Consumer",
+    "country": "US",
+    "acquirer": "Safe Harbor Marinas",
+    "target": "MarineMax",
+    "size_musd": 1500.0,
+    "funding": null,
+    "notes": "Rationale not stated."
   },
   {
     "title": "Air Industries Group Announces Termination of Merger Agreement with Tenax Aerospace",
@@ -2792,7 +2806,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-01T16:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/cargosprint-acquires-mycartage-bringing-best-in-class-ai-first-operating-system-to-the-last-mile-of-international-air-cargo-302950949.html"
+    "link": "https://www.prnewswire.com/news-releases/cargosprint-acquires-mycartage-bringing-best-in-class-ai-first-operating-system-to-the-last-mile-of-international-air-cargo-302950949.html",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "CargoSprint",
+    "target": "MyCartage",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to bring MyCartage's AI-infused transportation management system into CargoSprint's ecosystem to streamline the last mile of international air cargo. This move creates a more seamless end-to-end workflow by connecting airport handlers, truckers, and forwarders within a unified platform."
   },
   {
     "title": "Flex Acquires Selfbook, the Fintech Behind $4.2 Billion in Luxury Hotel Bookings",
@@ -2883,6 +2904,48 @@
     "status": "CLOSED",
     "source": "PR Newswire",
     "date": "2026-12-01T19:08:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/harvest-partners-completes-acquisition-of-parallel-advisors-302954440.html"
+    "link": "https://www.prnewswire.com/news-releases/harvest-partners-completes-acquisition-of-parallel-advisors-302954440.html",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Harvest Partners",
+    "target": "Parallel Advisors",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to provide Parallel Advisors with strategic capital and operational resources to accelerate its growth. Harvest Partners intends to build upon the firm's existing platform and commitment to client excellence."
+  },
+  {
+    "title": "Vanguard Completes Acquisition of Altruist",
+    "status": "CLOSED",
+    "source": "PR Newswire",
+    "date": "2026-12-01T21:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/vanguard-completes-acquisition-of-altruist-302954525.html",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Vanguard",
+    "target": "Altruist",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The transaction supports efforts to expand access to high-quality financial advice while accelerating investment in Altruist's technology and custody capabilities. The deal aims to help financial advisors serve more investors and deliver better outcomes while preserving Altruist's distinct operating model."
+  },
+  {
+    "title": "Shell completes acquisition of Tri Star Energy, more than doubling US company-owned convenience retail sites",
+    "status": "CLOSED",
+    "source": "PR Newswire",
+    "date": "2026-12-01T21:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/shell-completes-acquisition-of-tri-star-energy-more-than-doubling-us-company-owned-convenience-retail-sites-302954271.html"
+  },
+  {
+    "title": "John Marshall Bancorp, Inc. and Eagle Financial Services, Inc. Announce Receipt of Remaining Regulatory Approval for Merger",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-01T21:05:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261201800445/en/John-Marshall-Bancorp-Inc.-and-Eagle-Financial-Services-Inc.-Announce-Receipt-of-Remaining-Regulatory-Approval-for-Merger/",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "John Marshall Bancorp, Inc.",
+    "target": "Eagle Financial Services, Inc.",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The transaction is intended to create a combined bank that will be one of the leading community banks in a franchise extending from the nation's capital to the Shenandoah Valley."
   }
 ]
