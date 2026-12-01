@@ -2947,5 +2947,61 @@
     "size_musd": null,
     "funding": null,
     "notes": "The transaction is intended to create a combined bank that will be one of the leading community banks in a franchise extending from the nation's capital to the Shenandoah Valley."
+  },
+  {
+    "title": "Clark-Reliance Acquires High Purity Northwest, Expanding Filtration Solutions Portfolio",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-01T21:36:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261201589199/en/Clark-Reliance-Acquires-High-Purity-Northwest-Expanding-Filtration-Solutions-Portfolio/",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Clark-Reliance",
+    "target": "High Purity Northwest",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition strengthens Clark-Reliance's filtration business and expands its presence in the Pacific Northwest. It also enhances the company's ability to provide filtration and fluid conditioning technologies to utility, power generation, and industrial markets."
+  },
+  {
+    "title": "Pennsylvania American Water Acquires Rock Spring Water Company",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-01T21:48:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/pennsylvania-american-water-acquires-rock-spring-water-company-302954562.html"
+  },
+  {
+    "title": "Infravision Acquires AStar Rigging Constructions to Deliver End-to-End, Technology-Enabled Transmission Construction up to 500kV in Australia",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-01T22:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261201954171/en/Infravision-Acquires-AStar-Rigging-Constructions-to-Deliver-End-to-End-Technology-Enabled-Transmission-Construction-up-to-500kV-in-Australia/",
+    "industry": "Industrials",
+    "country": "Other",
+    "acquirer": "Infravision",
+    "target": "AStar Rigging Constructions",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition combines AStar's transmission construction experience with Infravision's proprietary technology to deliver end-to-end, technology-enabled transmission construction services. This integration aims to improve construction speed, safety, and economics while enabling the delivery of major infrastructure projects across Australia."
+  },
+  {
+    "title": "GreenPointe Holdings completes acquisition of Treasure Cay",
+    "status": "CLOSED",
+    "source": "PR Newswire",
+    "date": "2026-12-01T22:11:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/greenpointe-holdings-completes-acquisition-of-treasure-cay-302954578.html",
+    "industry": "Real Estate",
+    "country": "Other",
+    "acquirer": "GreenPointe Holdings",
+    "target": "Treasure Cay",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to revitalize the resort destination through a development plan focused on residential, recreational, and commercial offerings. The project seeks to restore the property's status as a premier resort while enhancing community amenities."
+  },
+  {
+    "title": "EIG's MidOcean Energy Acquires Strategic Shareholding in Santos, Expanding Long-Term Australian LNG Position",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-01T22:50:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/eigs-midocean-energy-acquires-strategic-shareholding-in-santos-expanding-long-term-australian-lng-position-302954604.html"
   }
 ]
