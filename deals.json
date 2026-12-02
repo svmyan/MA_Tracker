@@ -2708,7 +2708,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-01T14:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/gse-worldwide-acquires-position-sports-expanding-events-capabilities-and-owned-and-operated-portfolio-302953530.html"
+    "link": "https://www.prnewswire.com/news-releases/gse-worldwide-acquires-position-sports-expanding-events-capabilities-and-owned-and-operated-portfolio-302953530.html",
+    "industry": "Other",
+    "country": "US",
+    "acquirer": "GSE Worldwide",
+    "target": "Position Sports",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to expand GSE's owned-and-operated event portfolio and strengthen its event production and brand activation capabilities. Additionally, it integrates Position Sports' expertise and relationships to create value across GSE's existing talent, advisory, and event divisions."
   },
   {
     "title": "Russell Reynolds Associates Acquires Boardspan, Strengthening Its Market-Leading Board Effectiveness Offering",
@@ -2820,7 +2827,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-01T16:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/flex-acquires-selfbook-the-fintech-behind-4-2-billion-in-luxury-hotel-bookings-302954173.html"
+    "link": "https://www.prnewswire.com/news-releases/flex-acquires-selfbook-the-fintech-behind-4-2-billion-in-luxury-hotel-bookings-302954173.html",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Flex",
+    "target": "Selfbook",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition brings Selfbook's booking and payments technology and hotel relationships to Flex's new travel concierge service, Flex Beyond. This integration leverages Selfbook's AI infrastructure and industry expertise to enhance travel experiences for Flex Elite members."
   },
   {
     "title": "Nations Roof Acquires Ideal Building Solutions, Strengthening Capabilities in Mission-Critical Data Center Roofing",
@@ -2883,7 +2897,14 @@
     "status": "CLOSED",
     "source": "PR Newswire",
     "date": "2026-12-01T18:30:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/envestnet-completes-acquisition-of-vestmark-expanding-trading-tax-and-portfolio-management-capabilities-for-rias-and-enterprise-firms-302954349.html"
+    "link": "https://www.prnewswire.com/news-releases/envestnet-completes-acquisition-of-vestmark-expanding-trading-tax-and-portfolio-management-capabilities-for-rias-and-enterprise-firms-302954349.html",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Envestnet",
+    "target": "Vestmark",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands Envestnet's portfolio management, trading, and tax capabilities by adding Vestmark's sponsor-traded and tax solutions. The combination aims to offer broader flexibility for RIAs and enterprise firms while leveraging AI to drive efficiency and growth."
   },
   {
     "title": "Fiduciary Services Group Acquires Carpenter Morse Group in Fourth TPA Deal of 2026",
