@@ -3289,7 +3289,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-02T14:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/ucommune-acquires-aero-velocity-a-drone-technology--services-business-302955001.html"
+    "link": "https://www.prnewswire.com/news-releases/ucommune-acquires-aero-velocity-a-drone-technology--services-business-302955001.html",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Ucommune International Ltd",
+    "target": "Aero Velocity Inc.",
+    "size_musd": 135.0,
+    "funding": null,
+    "notes": "The merger aims to leverage Aero Velocity's U.S.-based drone manufacturing and services to reach new customers and expand into new markets. The company believes this will provide a strong platform for long-term growth as the adoption of drone technology increases."
   },
   {
     "title": "Quantum Sky Acquires Sprezzatura to Strengthen AI and DevSecOps Capabilities for VA Customers",
@@ -3401,7 +3408,14 @@
     "status": "CLOSED",
     "source": "PR Newswire",
     "date": "2026-12-02T16:10:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/merck-kgaa-darmstadt-germany-completes-us-11-3-billion-acquisition-of-bio-techne-302955673.html"
+    "link": "https://www.prnewswire.com/news-releases/merck-kgaa-darmstadt-germany-completes-us-11-3-billion-acquisition-of-bio-techne-302955673.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Merck KGaA",
+    "target": "Bio-Techne Corporation",
+    "size_musd": 11300.0,
+    "funding": null,
+    "notes": "The acquisition combines complementary portfolios to strengthen integrated workflows across discovery, development, and manufacturing. It also expands the acquirer's presence in high-growth life science markets while adding leading technologies in spatial biology, proteomics, and cell and gene therapy."
   },
   {
     "title": "Blue Ridge Construction Capital Establishes Outdoor Living Platform with Acquisition of FA Outdoor Spaces",
@@ -3472,5 +3486,33 @@
     "source": "GlobeNewswire",
     "date": "2026-12-02T17:02:28+00:00",
     "link": "https://www.globenewswire.com/en/news-release/2026/12/02/3414238/0/en/terracon-acquires-millennium-consulting-associates.html"
+  },
+  {
+    "title": "Zeta Global to Acquire Tealium, Strengthening Its Intelligent AI Infrastructure and Advancing Enterprise Data Sovereignty for the Agentic Era",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-02T21:05:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261202473493/en/Zeta-Global-to-Acquire-Tealium-Strengthening-Its-Intelligent-AI-Infrastructure-and-Advancing-Enterprise-Data-Sovereignty-for-the-Agentic-Era/",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "Zeta Global",
+    "target": "Tealium",
+    "size_musd": 525.0,
+    "funding": "Cash 33%, Stock 67%",
+    "notes": "The acquisition strengthens Zeta's intelligent AI infrastructure and data foundation by integrating Tealium's real-time data collection and connectivity capabilities. This combination aims to advance enterprise data sovereignty and accelerate the adoption of AthenaOS for the agentic era."
+  },
+  {
+    "title": "Kaleon Enters France, Agreement to Acquire Alfran: Operator of 7 Cultural Sites Under Concession",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-02T22:11:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261202847967/en/Kaleon-Enters-France-Agreement-to-Acquire-Alfran-Operator-of-7-Cultural-Sites-Under-Concession/"
+  },
+  {
+    "title": "Chicago Atlantic Acquires Cannabis Benchmarks\u00ae, Becoming New Steward of Industry\u2019s Leading Wholesale Price Data and Analytics",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-02T22:40:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261202858888/en/Chicago-Atlantic-Acquires-Cannabis-Benchmarks%C2%AE-Becoming-New-Steward-of-Industry%E2%80%99s-Leading-Wholesale-Price-Data-and-Analytics/"
   }
 ]
