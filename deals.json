@@ -2477,7 +2477,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-01T03:03:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/hape-acquires-french-retro-toy-brand-baghera-302953293.html"
+    "link": "https://www.prnewswire.com/news-releases/hape-acquires-french-retro-toy-brand-baghera-302953293.html",
+    "industry": "Consumer",
+    "country": "Other",
+    "acquirer": "Hape Holding AG",
+    "target": "Baghera",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to combine Baghera's retro design and durable toy range with Hape's reach to bring the brand to a wider audience. Toynamics will support this by managing distribution in Germany and Austria as well as the brand's European e-commerce business."
   },
   {
     "title": "Alter Domus Expands French Platform With Acquisition of Real Estate Fund Hosting Business",
@@ -2953,7 +2960,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-01T19:06:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/mycpe-one-acquires-assureone-ai-first-tech-platform-for-cpa-and-accounting-firms-302954439.html"
+    "link": "https://www.prnewswire.com/news-releases/mycpe-one-acquires-assureone-ai-first-tech-platform-for-cpa-and-accounting-firms-302954439.html",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "MYCPE ONE",
+    "target": "AssureOne",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition combines MYCPE ONE's existing talent and training services with AssureOne's AI-first platform to provide an integrated workflow for CPA and accounting firms. This move aims to eliminate fragmented software and improve productivity by unifying practice management, tax, audit, and accounting processes."
   },
   {
     "title": "Harvest Partners Completes Acquisition of Parallel Advisors",
@@ -3695,7 +3709,14 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-03T12:30:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261202834839/en/Core-Main-to-Acquire-Harrington-Process-Solutions-Expanding-its-Total-Addressable-Market-by-50-and-Enhancing-its-Water-Infrastructure-and-Specialty-Flow-Control-Capabilities/"
+    "link": "http://www.businesswire.com/news/home/20261202834839/en/Core-Main-to-Acquire-Harrington-Process-Solutions-Expanding-its-Total-Addressable-Market-by-50-and-Enhancing-its-Water-Infrastructure-and-Specialty-Flow-Control-Capabilities/",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Core & Main",
+    "target": "Harrington Process Solutions",
+    "size_musd": 2050.0,
+    "funding": "Cash",
+    "notes": "This acquisition expands Core & Main's addressable market by 50% and strengthens its capabilities in water infrastructure and specialty flow control. It provides a more complete product and service offering for the full project lifecycle, from initial design to ongoing maintenance."
   },
   {
     "title": "CIRI Acquires ACMT, Expands Aerospace Manufacturing Capabilities",
@@ -3807,42 +3828,84 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-03T14:21:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261203828562/en/Wizards-of-the-Coast-to-Acquire-Hero-Forge-the-Leading-Platform-for-Custom-Tabletop-Miniatures/"
+    "link": "http://www.businesswire.com/news/home/20261203828562/en/Wizards-of-the-Coast-to-Acquire-Hero-Forge-the-Leading-Platform-for-Custom-Tabletop-Miniatures/",
+    "industry": "Consumer",
+    "country": "US",
+    "acquirer": "Wizards of the Coast",
+    "target": "Sky Castle Studios",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to connect D&D Beyond characters with physical miniatures to enhance the player experience. Wizards expects to introduce new ways for players to bring their characters to life across both platforms."
   },
   {
     "title": "Odyssey Marine Exploration Stockholders Approve Merger with American Ocean Minerals Corporation",
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-03T14:30:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261202248241/en/Odyssey-Marine-Exploration-Stockholders-Approve-Merger-with-American-Ocean-Minerals-Corporation/"
+    "link": "http://www.businesswire.com/news/home/20261202248241/en/Odyssey-Marine-Exploration-Stockholders-Approve-Merger-with-American-Ocean-Minerals-Corporation/",
+    "industry": "Materials",
+    "country": "US",
+    "acquirer": "Odyssey Marine Exploration",
+    "target": "American Ocean Minerals Corporation",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The combination brings together AOMC's polymetallic nodule portfolio with Odyssey's deep-ocean operating experience. This merger aims to create a scaled marine critical minerals platform for industrial, energy, technology and national-security applications."
   },
   {
     "title": "Element Logic Acquires Costo Intralogistics to Expand End-to-End Warehouse Automation Capabilities",
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-03T14:30:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261201706558/en/Element-Logic-Acquires-Costo-Intralogistics-to-Expand-End-to-End-Warehouse-Automation-Capabilities/"
+    "link": "http://www.businesswire.com/news/home/20261201706558/en/Element-Logic-Acquires-Costo-Intralogistics-to-Expand-End-to-End-Warehouse-Automation-Capabilities/",
+    "industry": "Industrials",
+    "country": "Other",
+    "acquirer": "Element Logic",
+    "target": "Costo Intralogistics",
+    "size_musd": null,
+    "funding": null,
+    "notes": "Element Logic acquired Costo Intralogistics to broaden its end-to-end warehouse automation capabilities. This strategic move aims to strengthen its position in the intralogistics market."
   },
   {
     "title": "ABC Fitness Acquires Next Fit, Expanding Its Presence in Latin America&apos;s Fitness Technology Sector",
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-03T15:00:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261203668383/en/ABC-Fitness-Acquires-Next-Fit-Expanding-Its-Presence-in-Latin-Americas-Fitness-Technology-Sector/"
+    "link": "http://www.businesswire.com/news/home/20261203668383/en/ABC-Fitness-Acquires-Next-Fit-Expanding-Its-Presence-in-Latin-Americas-Fitness-Technology-Sector/",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "ABC Fitness",
+    "target": "Next Fit",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to expand ABC Fitness's presence in Latin America and accelerate innovation by combining complementary products and expertise. This move strengthens the company's ability to serve fitness operators of all sizes across the region."
   },
   {
     "title": "Cara Collective Acquires Clear Space Junk Removal",
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-03T15:30:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/cara-collective-acquires-clear-space-junk-removal-302956012.html"
+    "link": "https://www.prnewswire.com/news-releases/cara-collective-acquires-clear-space-junk-removal-302956012.html",
+    "industry": "Other",
+    "country": "US",
+    "acquirer": "Cara Collective",
+    "target": "Clear Space Junk Removal",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to strengthen Cara Collective's social enterprise strategy by creating new jobs and generating revenue to support its workforce development mission. It integrates Clear Space's established operations to provide paid work experience and skill development for individuals overcoming barriers to employment."
   },
   {
     "title": "Fullcast Acquires Zilliant and Unveils AI-Native Revenue Platform Strategy",
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-03T16:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/fullcast-acquires-zilliant-and-unveils-ai-native-revenue-platform-strategy-302956044.html"
+    "link": "https://www.prnewswire.com/news-releases/fullcast-acquires-zilliant-and-unveils-ai-native-revenue-platform-strategy-302956044.html",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Fullcast",
+    "target": "Zilliant",
+    "size_musd": null,
+    "funding": null,
+    "notes": "This acquisition adds B2B price optimization and CPQ software to Fullcast's go-to-market platform to help build a unified, AI-native revenue platform. The deal allows Zilliant's customers to continue using their current software or transition to Fullcast's AI-native platform."
   },
   {
     "title": "Aprio Acquires Firley, Moran, Freer & Eassa, Expanding Industry Capabilities and Entering Energy Market",
@@ -3863,13 +3926,55 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-03T17:30:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/equinox-expands-its-luxury-lifestyle-portfolio-with-the-acquisition-of-heimat-los-angeles-now-equinox-la-brea-302957033.html"
+    "link": "https://www.prnewswire.com/news-releases/equinox-expands-its-luxury-lifestyle-portfolio-with-the-acquisition-of-heimat-los-angeles-now-equinox-la-brea-302957033.html",
+    "industry": "Consumer",
+    "country": "US",
+    "acquirer": "Equinox",
+    "target": "HEIMAT Los Angeles",
+    "size_musd": null,
+    "funding": null,
+    "notes": "This acquisition allows Equinox to further strengthen its presence in a key market and build upon the existing property to deliver an elevated high-performance luxury lifestyle experience. Equinox plans to preserve the property's character while introducing its signature fitness programming and personal coaching."
   },
   {
     "title": "ZT Automotive Expands into Northeast with Acquisition of Jack Daniels Motors",
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-03T19:05:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261203343624/en/ZT-Automotive-Expands-into-Northeast-with-Acquisition-of-Jack-Daniels-Motors/"
+    "link": "http://www.businesswire.com/news/home/20261203343624/en/ZT-Automotive-Expands-into-Northeast-with-Acquisition-of-Jack-Daniels-Motors/",
+    "industry": "Consumer",
+    "country": "US",
+    "acquirer": "ZT Automotive",
+    "target": "Jack Daniels Motors",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition allows ZT Automotive to expand its footprint into the Northeast and add four new automotive brands to its portfolio. The company intends to leverage its operating platform to support the target's established business and enhance the customer experience."
+  },
+  {
+    "title": "OpenLink Partners Acquires Ohio Transparent Telecom and Digital Access Ohio",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-03T21:53:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/openlink-partners-acquires-ohio-transparent-telecom-and-digital-access-ohio-302957376.html",
+    "industry": "Telecom & Media",
+    "country": "US",
+    "acquirer": "OpenLink Partners",
+    "target": "Ohio Transparent Telecom and Digital Access Ohio",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisitions advance OpenLink's plan to create a unified, connected Ohio by expanding their fixed wireless access network. The deal aims to accelerate investment in next-generation technology to provide faster broadband to households, businesses, and carriers."
+  },
+  {
+    "title": "CORRECTING and REPLACING Element Logic Acquires Costo Intralogistics to Expand End-to-End Warehouse Automation Capabilities",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-03T21:59:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261201706558/en/CORRECTING-and-REPLACING-Element-Logic-Acquires-Costo-Intralogistics-to-Expand-End-to-End-Warehouse-Automation-Capabilities/",
+    "industry": "Industrials",
+    "country": "Other",
+    "acquirer": "Element Logic",
+    "target": "Costo Intralogistics",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition strengthens Element Logic's end-to-end warehouse automation capabilities by adding expertise in conveyor systems, pallet automation, and integrated warehouse systems. It also expands the company's European footprint and allows for the delivery of larger, more complex automation projects."
   }
 ]
