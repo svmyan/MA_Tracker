@@ -2813,7 +2813,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-01T15:15:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/enterprise-mobility-to-acquire-savoya-leading-platform-in-premium-executive-ground-transportation-302954125.html"
+    "link": "https://www.prnewswire.com/news-releases/enterprise-mobility-to-acquire-savoya-leading-platform-in-premium-executive-ground-transportation-302954125.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Enterprise Mobility",
+    "target": "Savoya",
+    "size_musd": null,
+    "funding": null,
+    "notes": "This acquisition expands the acquirer's portfolio to include an elevated black car and chauffeur service platform. It reinforces their commitment to offering a comprehensive range of mobility services and supporting a growing segment of executive travel."
   },
   {
     "title": "CargoSprint Acquires MyCartage, Bringing Best-in-Class AI-First Operating System to the Last Mile of International Air Cargo",
@@ -2918,7 +2925,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-01T19:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/fiduciary-services-group-acquires-carpenter-morse-group-in-fourth-tpa-deal-of-2026-302954424.html"
+    "link": "https://www.prnewswire.com/news-releases/fiduciary-services-group-acquires-carpenter-morse-group-in-fourth-tpa-deal-of-2026-302954424.html",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Fiduciary Services Group",
+    "target": "Carpenter Morse Group",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to leverage Carpenter Morse's expertise in retirement plan administration to support small business growth and provide them with necessary scale. This deal adds over 680 retirement plans to the acquirer's platform while maintaining a focus on serving financial advisors and small businesses."
   },
   {
     "title": "MYCPE ONE Acquires AssureOne, AI-First Tech Platform for CPA and Accounting Firms",
@@ -3352,7 +3366,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-02T14:30:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/nacb-acquires-cranes101-creating-the-nations-leading-provider-of-nccer-mobile-crane-training-and-certification-302955564.html"
+    "link": "https://www.prnewswire.com/news-releases/nacb-acquires-cranes101-creating-the-nations-leading-provider-of-nccer-mobile-crane-training-and-certification-302955564.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "NACB",
+    "target": "Cranes101",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition combines two experienced training providers to create the nation's leading provider of NCCER mobile crane training and certification. It aims to provide customers with more qualified instructors, a broader course catalog, and greater scheduling flexibility nationwide."
   },
   {
     "title": "GEP ACQUIRES PURECODE AI ENGINEERING TEAM TO STRENGTHEN R&D FOR ITS AI-NATIVE PROCUREMENT AND SUPPLY CHAIN PLATFORM, QUANTUM INTELLIGENCE",
@@ -3457,7 +3478,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-02T12:00:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/02/3413787/0/en/pphc-enters-canada-with-acquisition-of-rubicon-strategy-a-premier-government-relations-and-public-affairs-firm.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/02/3413787/0/en/pphc-enters-canada-with-acquisition-of-rubicon-strategy-a-premier-government-relations-and-public-affairs-firm.html",
+    "industry": "Other",
+    "country": "CA",
+    "acquirer": "Public Policy Holding Company, Inc.",
+    "target": "Rubicon Strategy, Inc.",
+    "size_musd": 73.0,
+    "funding": "Cash 40.5%, Stock 59.5%",
+    "notes": "The acquisition expands the company's geographic presence into Canada and extends its government relations platform. It aims to capture cross-selling opportunities by leveraging Rubicon's federal and provincial expertise alongside PPHC's wider network."
   },
   {
     "title": "Proforma Enters Agreement to Acquire Significant Portion of Deluxe\u2019s Remaining Portfolio of Promotional Product Brands; Projecting to Add Over $100M to Distributor Network",
@@ -3478,7 +3506,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-02T13:00:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/02/3413839/0/en/stran-company-to-acquire-longtime-partner-harte-hanks-creating-an-approximately-276-million-branded-engagement-fulfillment-and-customer-experience-company.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/02/3413839/0/en/stran-company-to-acquire-longtime-partner-harte-hanks-creating-an-approximately-276-million-branded-engagement-fulfillment-and-customer-experience-company.html",
+    "industry": "Other",
+    "country": "US",
+    "acquirer": "Stran & Company",
+    "target": "Harte Hanks",
+    "size_musd": 35.3,
+    "funding": "Cash 100%",
+    "notes": "This acquisition combines Stran's promotional products and loyalty expertise with Harte Hanks' fulfillment and customer care capabilities. The companies aim to leverage their 15-year partnership to provide clients a single partner for end-to-end branded programs and marketing services."
   },
   {
     "title": "Terracon Acquires Millennium Consulting Associates",
@@ -3513,6 +3548,13 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-02T22:40:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261202858888/en/Chicago-Atlantic-Acquires-Cannabis-Benchmarks%C2%AE-Becoming-New-Steward-of-Industry%E2%80%99s-Leading-Wholesale-Price-Data-and-Analytics/"
+    "link": "http://www.businesswire.com/news/home/20261202858888/en/Chicago-Atlantic-Acquires-Cannabis-Benchmarks%C2%AE-Becoming-New-Steward-of-Industry%E2%80%99s-Leading-Wholesale-Price-Data-and-Analytics/",
+    "industry": "Other",
+    "country": "US",
+    "acquirer": "Chicago Atlantic",
+    "target": "Cannabis Benchmarks",
+    "size_musd": null,
+    "funding": null,
+    "notes": "Chicago Atlantic acquired Cannabis Benchmarks to become the new steward of the industry\u2019s leading wholesale price data and analytics. The acquisition aims to support the industry through the provision of transparent and reliable data."
   }
 ]
