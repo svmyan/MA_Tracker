@@ -3492,7 +3492,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-02T17:08:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/blue-ridge-construction-capital-establishes-outdoor-living-platform-with-acquisition-of-fa-outdoor-spaces-302955736.html"
+    "link": "https://www.prnewswire.com/news-releases/blue-ridge-construction-capital-establishes-outdoor-living-platform-with-acquisition-of-fa-outdoor-spaces-302955736.html",
+    "industry": "Other",
+    "country": "US",
+    "acquirer": "Blue Ridge Construction Capital",
+    "target": "FA Outdoor Spaces",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to accelerate the company's geographic expansion and build a leading outdoor living platform. Blue Ridge Construction Capital plans to support growth through market share gains, greenfield expansion, and selective acquisitions."
   },
   {
     "title": "Arixa Capital Acquires Boomerang Finance",
@@ -3576,7 +3583,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-02T17:02:28+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/02/3414238/0/en/terracon-acquires-millennium-consulting-associates.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/02/3414238/0/en/terracon-acquires-millennium-consulting-associates.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Terracon",
+    "target": "Millennium Consulting Associates",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands Terracon's environmental expertise and strengthens its nationwide capabilities. It also enhances the company's ability to serve clients by adding specialized professional resources."
   },
   {
     "title": "Zeta Global to Acquire Tealium, Strengthening Its Intelligent AI Infrastructure and Advancing Enterprise Data Sovereignty for the Agentic Era",
@@ -3639,7 +3653,14 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-03T12:00:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261203108779/en/San-Francisco-Equity-Partners-Acquires-California-Cereal-Products-a-Leading-Manufacturer-of-Specialty-Grain-Ingredients-for-the-Food-Industry/"
+    "link": "http://www.businesswire.com/news/home/20261203108779/en/San-Francisco-Equity-Partners-Acquires-California-Cereal-Products-a-Leading-Manufacturer-of-Specialty-Grain-Ingredients-for-the-Food-Industry/",
+    "industry": "Consumer",
+    "country": "US",
+    "acquirer": "San Francisco Equity Partners",
+    "target": "California Cereal Products",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to strengthen the target's product development and manufacturing capabilities to meet growing demand for healthier, minimally processed grain-based ingredients. The acquirer also intends to scale the company and build a broader healthy inclusions platform through further add-on acquisitions."
   },
   {
     "title": "The Hershey Company Announces Intent to Acquire BUILT Brands",
@@ -3660,7 +3681,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-03T12:12:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/pye-barker-fire--safety-acquires-atlantic-security-systems-inc-strengthening-security-services-in-the-mid-atlantic-region-302956544.html"
+    "link": "https://www.prnewswire.com/news-releases/pye-barker-fire--safety-acquires-atlantic-security-systems-inc-strengthening-security-services-in-the-mid-atlantic-region-302956544.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Pye-Barker Fire & Safety",
+    "target": "Atlantic Security Systems, Inc.",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition strengthens Pye-Barker's security offerings and increases their capacity as a single-source provider of fire and life safety services in the Mid-Atlantic region."
   },
   {
     "title": "Core &amp; Main to Acquire Harrington Process Solutions, Expanding its Total Addressable Market by 50% and Enhancing its Water Infrastructure and Specialty Flow Control Capabilities",
@@ -3674,21 +3702,42 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-03T13:00:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261203465447/en/CIRI-Acquires-ACMT-Expands-Aerospace-Manufacturing-Capabilities/"
+    "link": "http://www.businesswire.com/news/home/20261203465447/en/CIRI-Acquires-ACMT-Expands-Aerospace-Manufacturing-Capabilities/",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Cook Inlet Region, Inc.",
+    "target": "ACMT",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition strengthens the CAMS platform and expands aerospace manufacturing capabilities. It also creates new opportunities for growth while delivering value to shareholders and customers."
   },
   {
     "title": "OMNI Acquires Innovative Defense Technologies to Accelerate Software-Defined Mission Systems for U.S. Defense and Intelligence Markets",
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-03T13:00:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261203170503/en/OMNI-Acquires-Innovative-Defense-Technologies-to-Accelerate-Software-Defined-Mission-Systems-for-U.S.-Defense-and-Intelligence-Markets/"
+    "link": "http://www.businesswire.com/news/home/20261203170503/en/OMNI-Acquires-Innovative-Defense-Technologies-to-Accelerate-Software-Defined-Mission-Systems-for-U.S.-Defense-and-Intelligence-Markets/",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "OMNI",
+    "target": "Innovative Defense Technologies",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition combines OMNI's open, software-defined platforms with IDT\u2019s expertise in rapid virtualization and combat systems to modernize defense capabilities. Together, the companies aim to accelerate the deployment of mission-critical software for the U.S. military and intelligence markets."
   },
   {
     "title": "Hongli Group Inc. Announces Entering into Stock Purchase Agreement to Acquire 20% Equity Interest in Xell Energy, Inc.",
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-03T13:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/hongli-group-inc-announces-entering-into-stock-purchase-agreement-to-acquire-20-equity-interest-in-xell-energy-inc-302955944.html"
+    "link": "https://www.prnewswire.com/news-releases/hongli-group-inc-announces-entering-into-stock-purchase-agreement-to-acquire-20-equity-interest-in-xell-energy-inc-302955944.html",
+    "industry": "Energy",
+    "country": "US",
+    "acquirer": "Hongli Group Inc.",
+    "target": "Xell Energy, Inc.",
+    "size_musd": 80.0,
+    "funding": null,
+    "notes": "This investment is a strategic step in Hongli Group's transition into high-growth, technology-driven sectors. It marks the company's expansion into clean energy through a passive minority interest in an advanced battery solutions developer."
   },
   {
     "title": "JMT Consulting Appoints Dr. John Davidoff CEO, Acquires Davidoff Strategy, and Promotes Dr. Stephanie Rose-Belcher to President",
@@ -3730,7 +3779,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-03T14:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/clear-investment-group-acquires-398-unit-multifamily-portfolio-in-cincinnati-302955794.html"
+    "link": "https://www.prnewswire.com/news-releases/clear-investment-group-acquires-398-unit-multifamily-portfolio-in-cincinnati-302955794.html",
+    "industry": "Real Estate",
+    "country": "US",
+    "acquirer": "Clear Investment Group",
+    "target": "The Heights",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to implement an operational improvement strategy to enhance property performance and resident experience through hands-on management. It aligns with the firm's focus on acquiring and repositioning underperforming multifamily assets in strategically selected markets."
   },
   {
     "title": "White Cap Acquires American Producers Supply Co., a Regional Distributor of Construction and Industrial Supplies",
@@ -3808,5 +3864,12 @@
     "source": "PR Newswire",
     "date": "2026-12-03T17:30:00+00:00",
     "link": "https://www.prnewswire.com/news-releases/equinox-expands-its-luxury-lifestyle-portfolio-with-the-acquisition-of-heimat-los-angeles-now-equinox-la-brea-302957033.html"
+  },
+  {
+    "title": "ZT Automotive Expands into Northeast with Acquisition of Jack Daniels Motors",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-03T19:05:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261203343624/en/ZT-Automotive-Expands-into-Northeast-with-Acquisition-of-Jack-Daniels-Motors/"
   }
 ]
