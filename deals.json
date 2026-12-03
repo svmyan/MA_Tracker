@@ -3380,7 +3380,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-02T14:18:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/greenix-pest-control-strengthens-connecticut-footprint-with-acquisition-of-seaport-pest-solutions-302955006.html"
+    "link": "https://www.prnewswire.com/news-releases/greenix-pest-control-strengthens-connecticut-footprint-with-acquisition-of-seaport-pest-solutions-302955006.html",
+    "industry": "Other",
+    "country": "US",
+    "acquirer": "Greenix Pest Control",
+    "target": "Seaport Pest Solutions",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to strengthen Greenix's presence in Connecticut and expand its pest control resources in the Greater Hartford area. The move is part of the company's long-term growth strategy to partner with established local businesses."
   },
   {
     "title": "Barnes Aerospace Completes Acquisition of JJ Churchill",
@@ -3661,5 +3668,117 @@
     "source": "Business Wire",
     "date": "2026-12-03T12:30:00+00:00",
     "link": "http://www.businesswire.com/news/home/20261202834839/en/Core-Main-to-Acquire-Harrington-Process-Solutions-Expanding-its-Total-Addressable-Market-by-50-and-Enhancing-its-Water-Infrastructure-and-Specialty-Flow-Control-Capabilities/"
+  },
+  {
+    "title": "CIRI Acquires ACMT, Expands Aerospace Manufacturing Capabilities",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-03T13:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261203465447/en/CIRI-Acquires-ACMT-Expands-Aerospace-Manufacturing-Capabilities/"
+  },
+  {
+    "title": "OMNI Acquires Innovative Defense Technologies to Accelerate Software-Defined Mission Systems for U.S. Defense and Intelligence Markets",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-03T13:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261203170503/en/OMNI-Acquires-Innovative-Defense-Technologies-to-Accelerate-Software-Defined-Mission-Systems-for-U.S.-Defense-and-Intelligence-Markets/"
+  },
+  {
+    "title": "Hongli Group Inc. Announces Entering into Stock Purchase Agreement to Acquire 20% Equity Interest in Xell Energy, Inc.",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-03T13:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/hongli-group-inc-announces-entering-into-stock-purchase-agreement-to-acquire-20-equity-interest-in-xell-energy-inc-302955944.html"
+  },
+  {
+    "title": "JMT Consulting Appoints Dr. John Davidoff CEO, Acquires Davidoff Strategy, and Promotes Dr. Stephanie Rose-Belcher to President",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-03T13:53:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/jmt-consulting-appoints-dr-john-davidoff-ceo-acquires-davidoff-strategy-and-promotes-dr-stephanie-rose-belcher-to-president-302956335.html"
+  },
+  {
+    "title": "Shrieve Chemical Company Acquires Specialty Oilfield Chemicals Business",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-03T13:57:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/shrieve-chemical-company-acquires-specialty-oilfield-chemicals-business-302956891.html"
+  },
+  {
+    "title": "Flo Health Acquires Elektra Health as the Company Expands into Telemedicine",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-03T13:59:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/flo-health-acquires-elektra-health-as-the-company-expands-into-telemedicine-302956352.html"
+  },
+  {
+    "title": "EDGE Acquires Hansaloy, Expanding its Food Processing Offering and U.S. Manufacturing Capabilities",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-03T14:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/edge-acquires-hansaloy-expanding-its-food-processing-offering-and-us-manufacturing-capabilities-302956144.html"
+  },
+  {
+    "title": "GA Telesis Solidifies its Position as Leader in Next Generation Inventory with Acquisition of Airbus A220-300 for Disassembly",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-03T14:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/ga-telesis-solidifies-its-position-as-leader-in-next-generation-inventory-with-acquisition-of-airbus-a220-300-for-disassembly-302956386.html"
+  },
+  {
+    "title": "Clear Investment Group Acquires 398-Unit Multifamily Portfolio in Cincinnati",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-03T14:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/clear-investment-group-acquires-398-unit-multifamily-portfolio-in-cincinnati-302955794.html"
+  },
+  {
+    "title": "White Cap Acquires American Producers Supply Co., a Regional Distributor of Construction and Industrial Supplies",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-03T14:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/white-cap-acquires-american-producers-supply-co-a-regional-distributor-of-construction-and-industrial-supplies-302956925.html"
+  },
+  {
+    "title": "Thermogenics Expands into New Jersey with Acquisition of Manhattan Welding",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-03T14:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/thermogenics-expands-into-new-jersey-with-acquisition-of-manhattan-welding-302954521.html"
+  },
+  {
+    "title": "Wizards of the Coast to Acquire Hero Forge, the Leading Platform for Custom Tabletop Miniatures",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-03T14:21:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261203828562/en/Wizards-of-the-Coast-to-Acquire-Hero-Forge-the-Leading-Platform-for-Custom-Tabletop-Miniatures/"
+  },
+  {
+    "title": "Odyssey Marine Exploration Stockholders Approve Merger with American Ocean Minerals Corporation",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-03T14:30:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261202248241/en/Odyssey-Marine-Exploration-Stockholders-Approve-Merger-with-American-Ocean-Minerals-Corporation/"
+  },
+  {
+    "title": "Element Logic Acquires Costo Intralogistics to Expand End-to-End Warehouse Automation Capabilities",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-03T14:30:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261201706558/en/Element-Logic-Acquires-Costo-Intralogistics-to-Expand-End-to-End-Warehouse-Automation-Capabilities/"
+  },
+  {
+    "title": "ABC Fitness Acquires Next Fit, Expanding Its Presence in Latin America&apos;s Fitness Technology Sector",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-03T15:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261203668383/en/ABC-Fitness-Acquires-Next-Fit-Expanding-Its-Presence-in-Latin-Americas-Fitness-Technology-Sector/"
+  },
+  {
+    "title": "Cara Collective Acquires Clear Space Junk Removal",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-03T15:30:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/cara-collective-acquires-clear-space-junk-removal-302956012.html"
   }
 ]
