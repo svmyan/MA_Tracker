@@ -2540,7 +2540,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-01T12:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/cypherpunk-technologies-acquires-15-mw-data-center-vertically-integrating-and-expanding-its-zcash-mining-operations-302953309.html"
+    "link": "https://www.prnewswire.com/news-releases/cypherpunk-technologies-acquires-15-mw-data-center-vertically-integrating-and-expanding-its-zcash-mining-operations-302953309.html",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Cypherpunk Technologies",
+    "target": "Merkle Standard",
+    "size_musd": 8.0,
+    "funding": "All cash",
+    "notes": "The acquisition advances the company's vertical integration strategy and establishes a foundation for future Zcash mining expansion. Owning the facility provides the company with direct control over power, long-term capacity, and operational flexibility."
   },
   {
     "title": "Equity Bancshares, Inc. Completes Merger with Lincoln Bancorp",
@@ -2680,7 +2687,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-01T13:45:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/crosslake-acquires-techtorch-expanding-ai-native-growth-solutions-for-private-equity-302953334.html"
+    "link": "https://www.prnewswire.com/news-releases/crosslake-acquires-techtorch-expanding-ai-native-growth-solutions-for-private-equity-302953334.html",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "Crosslake",
+    "target": "TechTorch",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to combine Crosslake's technology advisory services with TechTorch's AI-native revenue operations capabilities to accelerate growth for private equity portfolio companies. This partnership seeks to provide clients with modern, AI-driven solutions to optimize business processes and workflows."
   },
   {
     "title": "Outcomes Matter Innovations (OMI) Announces Acquisition of Althea.ai to Deliver End-to-End Specialty Value-Based Care Management",
@@ -3317,7 +3331,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-02T14:05:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/quantum-sky-acquires-sprezzatura-to-strengthen-ai-and-devsecops-capabilities-for-va-customers-302955004.html"
+    "link": "https://www.prnewswire.com/news-releases/quantum-sky-acquires-sprezzatura-to-strengthen-ai-and-devsecops-capabilities-for-va-customers-302955004.html",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Quantum Sky",
+    "target": "Sprezzatura",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to strengthen Quantum Sky's AI, DevSecOps, and cloud modernization capabilities for government customers. Sprezzatura's expertise and tools will advance Quantum Sky's mission-critical engineering and digital service delivery for federal agencies."
   },
   {
     "title": "Eagle Aluminum Acquires Stylmark, Inc.",
@@ -3394,7 +3415,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-02T15:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/letter-ai-acquires-the-enablement-squad-investing-in-the-future-of-enablement-302954776.html"
+    "link": "https://www.prnewswire.com/news-releases/letter-ai-acquires-the-enablement-squad-investing-in-the-future-of-enablement-302954776.html",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "Letter AI",
+    "target": "The Enablement Squad",
+    "size_musd": null,
+    "funding": null,
+    "notes": "Letter AI acquired the peer-led community to invest in its future growth, including new events, content, and programs. The acquirer aims to provide resources to the independent, member-led community as it expands to include additional revenue functions."
   },
   {
     "title": "Oakline Properties Announces Acquisition of Royal Property Management Group",
