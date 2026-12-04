@@ -3807,7 +3807,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-03T13:57:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/shrieve-chemical-company-acquires-specialty-oilfield-chemicals-business-302956891.html"
+    "link": "https://www.prnewswire.com/news-releases/shrieve-chemical-company-acquires-specialty-oilfield-chemicals-business-302956891.html",
+    "industry": "Energy",
+    "country": "US",
+    "acquirer": "Shrieve Chemical Company",
+    "target": null,
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands Shrieve's Energy Products & Services platform by adding new production and stimulation chemistries. It also deepens the company's field technical service capabilities and creates growth opportunities through complementary technology and customer relationships."
   },
   {
     "title": "Flo Health Acquires Elektra Health as the Company Expands into Telemedicine",
@@ -3828,7 +3835,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-03T14:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/edge-acquires-hansaloy-expanding-its-food-processing-offering-and-us-manufacturing-capabilities-302956144.html"
+    "link": "https://www.prnewswire.com/news-releases/edge-acquires-hansaloy-expanding-its-food-processing-offering-and-us-manufacturing-capabilities-302956144.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "EDGE Industrial Technologies",
+    "target": "Hansaloy",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition strengthens EDGE's portfolio of food processing blade solutions and adds complementary band-style blade manufacturing capabilities. It also expands the company's manufacturing and distribution footprint in the United States."
   },
   {
     "title": "GA Telesis Solidifies its Position as Leader in Next Generation Inventory with Acquisition of Airbus A220-300 for Disassembly",
