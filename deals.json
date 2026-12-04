@@ -3394,7 +3394,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-02T14:17:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/kofile-technologies-inc-acquires-neubus-302954750.html"
+    "link": "https://www.prnewswire.com/news-releases/kofile-technologies-inc-acquires-neubus-302954750.html",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Kofile Technologies",
+    "target": "Neubus",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands Kofile's technology capabilities and government market reach by combining records preservation and AI-powered intelligence with Neubus' enterprise content management software. This combination allows Kofile to serve a broader range of state and federal agencies and modernize document-intensive government processes."
   },
   {
     "title": "Greenix Pest Control Strengthens Connecticut Footprint with Acquisition of Seaport Pest Solutions",
