@@ -3884,7 +3884,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-03T14:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/thermogenics-expands-into-new-jersey-with-acquisition-of-manhattan-welding-302954521.html"
+    "link": "https://www.prnewswire.com/news-releases/thermogenics-expands-into-new-jersey-with-acquisition-of-manhattan-welding-302954521.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Thermogenics",
+    "target": "Manhattan Welding",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition provides Thermogenics with an established base in New Jersey to support regional industrial growth. It also expands the company's service offerings by integrating Manhattan Welding\u2019s expertise in custom steel fabrication, welding, and piping."
   },
   {
     "title": "Wizards of the Coast to Acquire Hero Forge, the Leading Platform for Custom Tabletop Miniatures",
@@ -4066,6 +4073,13 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-04T02:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/avatar-capital-partners-acquires-1-300-unit-japan-multifamily-portfolio-backed-by-mizuho-bank-and-tokyu-land-capital-management-partnership-302957045.html"
+    "link": "https://www.prnewswire.com/news-releases/avatar-capital-partners-acquires-1-300-unit-japan-multifamily-portfolio-backed-by-mizuho-bank-and-tokyu-land-capital-management-partnership-302957045.html",
+    "industry": "Real Estate",
+    "country": "Other",
+    "acquirer": "Avatar Capital Partners",
+    "target": null,
+    "size_musd": null,
+    "funding": null,
+    "notes": "This acquisition accelerates the firm's living sector strategy in Tokyo and expands its presence in Japan. The portfolio is positioned to benefit from Japan's long-term demographic tailwinds, such as urbanization and rising household incomes."
   }
 ]
