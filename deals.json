@@ -4081,5 +4081,19 @@
     "size_musd": null,
     "funding": null,
     "notes": "This acquisition accelerates the firm's living sector strategy in Tokyo and expands its presence in Japan. The portfolio is positioned to benefit from Japan's long-term demographic tailwinds, such as urbanization and rising household incomes."
+  },
+  {
+    "title": "EnerSys Announces Extension of Tender Offer to Acquire Ultralife",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-04T12:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261204138466/en/EnerSys-Announces-Extension-of-Tender-Offer-to-Acquire-Ultralife/",
+    "industry": "Energy",
+    "country": "US",
+    "acquirer": "EnerSys",
+    "target": "Ultralife",
+    "size_musd": 320.0,
+    "funding": "All cash",
+    "notes": "The acquisition aims to expand EnerSys's differentiated battery technologies and accelerate its growth in the defense market."
   }
 ]
