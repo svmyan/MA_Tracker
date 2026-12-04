@@ -3786,7 +3786,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-03T13:53:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/jmt-consulting-appoints-dr-john-davidoff-ceo-acquires-davidoff-strategy-and-promotes-dr-stephanie-rose-belcher-to-president-302956335.html"
+    "link": "https://www.prnewswire.com/news-releases/jmt-consulting-appoints-dr-john-davidoff-ceo-acquires-davidoff-strategy-and-promotes-dr-stephanie-rose-belcher-to-president-302956335.html",
+    "industry": "Other",
+    "country": "US",
+    "acquirer": "JMT Consulting Group, Inc.",
+    "target": "Davidoff Mission-Driven Business Strategy, LLC",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to expand JMT's executive leadership capacity and bring complementary expertise in strategy, organizational effectiveness, and leadership development to its nonprofit advisory services. This move is designed to accelerate the company's growth and support its vision of becoming a trusted advisor to nonprofit leaders."
   },
   {
     "title": "Shrieve Chemical Company Acquires Specialty Oilfield Chemicals Business",
