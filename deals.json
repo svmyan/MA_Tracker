@@ -2659,7 +2659,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-01T13:07:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/js-held-acquires-contents-consulting-llc-expanding-complex-and-high-value-insurance-claims-capabilities-302953455.html"
+    "link": "https://www.prnewswire.com/news-releases/js-held-acquires-contents-consulting-llc-expanding-complex-and-high-value-insurance-claims-capabilities-302953455.html",
+    "industry": "Other",
+    "country": "US",
+    "acquirer": "J.S. Held",
+    "target": "Contents Consulting LLC",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands J.S. Held's capabilities in managing complex, high-value insurance claims. By integrating Contents Consulting's expertise, the firm can now support clients across a wider range of complex claims and disputes than either organization could alone."
   },
   {
     "title": "Visa Completes Acquisition of BioCatch",
@@ -3520,7 +3527,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-02T18:08:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/arixa-capital-acquires-boomerang-finance-302955782.html"
+    "link": "https://www.prnewswire.com/news-releases/arixa-capital-acquires-boomerang-finance-302955782.html",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Arixa Capital",
+    "target": "Boomerang Capital Partners",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition combines two private lending businesses to create a stronger platform for real estate investors by leveraging shared market expertise and integrated infrastructure. The deal allows the combined entity to extend a client-first, vertically integrated service approach to a broader range of residential real estate investors."
   },
   {
     "title": "Alpine Income Property Trust Acquires Retail Asset in San Francisco, California for $31.6 Million",
@@ -3660,7 +3674,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-03T07:29:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/volvo-trucks-acquires-french-retail-partner-302956494.html"
+    "link": "https://www.prnewswire.com/news-releases/volvo-trucks-acquires-french-retail-partner-302956494.html",
+    "industry": "Industrials",
+    "country": "Other",
+    "acquirer": "Volvo Trucks",
+    "target": "Groupe Arrouz\u00e9",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition is part of the company's growth and service strategy to expand its wholly-owned retail network across Europe. This move aims to strengthen the company's ability to support existing customers and attract new ones in key European markets."
   },
   {
     "title": "San Francisco Equity Partners Acquires California Cereal Products, a Leading Manufacturer of Specialty Grain Ingredients for the Food Industry",
@@ -3793,7 +3814,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-03T14:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/ga-telesis-solidifies-its-position-as-leader-in-next-generation-inventory-with-acquisition-of-airbus-a220-300-for-disassembly-302956386.html"
+    "link": "https://www.prnewswire.com/news-releases/ga-telesis-solidifies-its-position-as-leader-in-next-generation-inventory-with-acquisition-of-airbus-a220-300-for-disassembly-302956386.html",
+    "industry": "Industrials",
+    "country": "Other",
+    "acquirer": "GA Telesis",
+    "target": "Airbus A220-300",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands the company's portfolio of used serviceable material to support the growing aftermarket demand for the Airbus A220 platform. It reinforces the company's strategy of building a comprehensive pool of next-generation aircraft parts to improve customer fleet availability and reduce maintenance costs."
   },
   {
     "title": "Clear Investment Group Acquires 398-Unit Multifamily Portfolio in Cincinnati",
@@ -3912,7 +3940,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-03T16:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/aprio-acquires-firley-moran-freer--eassa-expanding-industry-capabilities-and-entering-energy-market-302957074.html"
+    "link": "https://www.prnewswire.com/news-releases/aprio-acquires-firley-moran-freer--eassa-expanding-industry-capabilities-and-entering-energy-market-302957074.html",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Aprio",
+    "target": "Firley, Moran, Freer & Eassa",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition strengthens Aprio's capabilities in real estate, construction, and financial services while establishing a national power generation practice. It also expands the firm's presence in the Northeast and serves as a foundation for growth in the energy sector."
   },
   {
     "title": "Greenix Pest Control Expands Massachusetts Presence Through Acquisition of Seaport Pest Solutions",
@@ -3976,5 +4011,12 @@
     "size_musd": null,
     "funding": null,
     "notes": "The acquisition strengthens Element Logic's end-to-end warehouse automation capabilities by adding expertise in conveyor systems, pallet automation, and integrated warehouse systems. It also expands the company's European footprint and allows for the delivery of larger, more complex automation projects."
+  },
+  {
+    "title": "F5 to Acquire AI Agent Security Leader Zenity",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-03T23:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261203699880/en/F5-to-Acquire-AI-Agent-Security-Leader-Zenity/"
   }
 ]
