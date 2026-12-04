@@ -4115,7 +4115,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-04T13:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/fabric-acquires-plushcare-to-accelerate-its-physician-led-ai-native-care-model-302957678.html"
+    "link": "https://www.prnewswire.com/news-releases/fabric-acquires-plushcare-to-accelerate-its-physician-led-ai-native-care-model-302957678.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Fabric",
+    "target": "PlushCare",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition combines Fabric's AI-native care delivery system with PlushCare's physician-led virtual primary care practice to lower the total cost of care. By integrating these models, Fabric aims to strengthen the relationship between patients and their physicians using AI-supported technology."
   },
   {
     "title": "Valero Completes Previously Announced Acquisition of LyondellBasell\u2019s Former Houston Refinery",
@@ -4151,5 +4158,12 @@
     "source": "Business Wire",
     "date": "2026-12-04T14:33:00+00:00",
     "link": "http://www.businesswire.com/news/home/20261204581738/en/Third-Space-Partners%E2%80%99-Portfolio-Company-Quest-Events-Acquires-Musical-Chairs-Scaling-Its-Live-Music-Business-with-Turnkey-Backstage-Services/"
+  },
+  {
+    "title": "Hilco Global Acquires Approximately 300 Forklifts and Fleet Vehicles, Bringing Multi-State Inventory to Market for Immediate Sale",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-04T15:15:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/hilco-global-acquires-approximately-300-forklifts-and-fleet-vehicles-bringing-multi-state-inventory-to-market-for-immediate-sale-302957620.html"
   }
 ]
