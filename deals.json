@@ -3800,7 +3800,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-03T13:59:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/flo-health-acquires-elektra-health-as-the-company-expands-into-telemedicine-302956352.html"
+    "link": "https://www.prnewswire.com/news-releases/flo-health-acquires-elektra-health-as-the-company-expands-into-telemedicine-302956352.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Flo Health",
+    "target": "Elektra Health",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition supports Flo Health's expansion into telemedicine by integrating Elektra Health's virtual care platform and clinical team. This move aims to help Flo transition from tracking women's health to providing expert care, starting with perimenopause."
   },
   {
     "title": "EDGE Acquires Hansaloy, Expanding its Food Processing Offering and U.S. Manufacturing Capabilities",
@@ -4017,6 +4024,20 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-03T23:00:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261203699880/en/F5-to-Acquire-AI-Agent-Security-Leader-Zenity/"
+    "link": "http://www.businesswire.com/news/home/20261203699880/en/F5-to-Acquire-AI-Agent-Security-Leader-Zenity/",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "F5",
+    "target": "Zenity",
+    "size_musd": 700.0,
+    "funding": "Cash and debt",
+    "notes": "The combination will create a comprehensive AI security platform to protect users, models, and agents. The acquisition integrates Zenity's behavioral, intent-based approach into F5's platform to secure AI agents across enterprise environments."
+  },
+  {
+    "title": "Avatar Capital Partners Acquires 1,300-Unit Japan Multifamily Portfolio Backed by Mizuho Bank and Tokyu Land Capital Management Partnership",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-04T02:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/avatar-capital-partners-acquires-1-300-unit-japan-multifamily-portfolio-backed-by-mizuho-bank-and-tokyu-land-capital-management-partnership-302957045.html"
   }
 ]
