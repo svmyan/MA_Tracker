@@ -4169,7 +4169,14 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-04T14:33:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261204581738/en/Third-Space-Partners%E2%80%99-Portfolio-Company-Quest-Events-Acquires-Musical-Chairs-Scaling-Its-Live-Music-Business-with-Turnkey-Backstage-Services/"
+    "link": "http://www.businesswire.com/news/home/20261204581738/en/Third-Space-Partners%E2%80%99-Portfolio-Company-Quest-Events-Acquires-Musical-Chairs-Scaling-Its-Live-Music-Business-with-Turnkey-Backstage-Services/",
+    "industry": "Other",
+    "country": "US",
+    "acquirer": "Quest Events",
+    "target": "Musical Chairs",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands Quest's presence in live music and concert touring by adding backstage design, rental, and staffing services. It aims to leverage Quest's national resources to grow the business and reach more venues and clients."
   },
   {
     "title": "Hilco Global Acquires Approximately 300 Forklifts and Fleet Vehicles, Bringing Multi-State Inventory to Market for Immediate Sale",
@@ -4183,6 +4190,27 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-04T17:35:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/matholding-signs-agreement-with-orbia-to-acquire-netafim-the-global-precision-irrigation-leader-302958155.html"
+    "link": "https://www.prnewswire.com/news-releases/matholding-signs-agreement-with-orbia-to-acquire-netafim-the-global-precision-irrigation-leader-302958155.html",
+    "industry": "Industrials",
+    "country": "Other",
+    "acquirer": "MatHolding",
+    "target": "Netafim",
+    "size_musd": 1200.0,
+    "funding": null,
+    "notes": "The transaction aims to bring a comprehensive set of solutions to global markets and drive the transformation towards more productive, resilient, and sustainable agriculture. It combines complementary capabilities to serve growers and supports MatHolding's international consolidation and sustainability-driven growth strategy."
+  },
+  {
+    "title": "Poetic Acquires Aneta, Builder of a State-of-the-Art Harness for Multiday Deep Research",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-04T18:38:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/poetic-acquires-aneta-builder-of-a-state-of-the-art-harness-for-multiday-deep-research-302958206.html",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Poetic",
+    "target": "Aneta",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to integrate Aneta's expertise in long-running research agents and infrastructure into Poetic's compiler and virtual machine work. Aneta's team is joining Poetic to help build sophisticated systems for automating complex enterprise processes."
   }
 ]
