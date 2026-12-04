@@ -958,7 +958,12 @@
     "date": "2026-11-23T09:40:00+00:00",
     "link": "https://www.prnewswire.com/news-releases/gulbrandsen-acquires-imacas-glass-coating-business-302947996.html",
     "industry": "Materials",
-    "notes": "By combining Gulbrandsen\u2019s hot-end coating chemistry with IMACA\u2019s application equipment and technical services, the deal creates a unified provider capable of offering glass container manufacturers a single partner for all their hot-end coating needs. This integration allows the companies to optimize equipment operation and enhance coating application performance for their global customers."
+    "notes": "The acquisition combines hot-end coating chemistry with application equipment and on-site service to offer glass container manufacturers a unified global resource. This integration allows the company to provide a single partner for all hot-end coating needs, including equipment, chemistry, and technical support.",
+    "country": "Other",
+    "acquirer": "Gulbrandsen",
+    "target": "IMACA",
+    "size_musd": null,
+    "funding": null
   },
   {
     "title": "SmartStop Self Storage REIT, Inc. Expands Presence in Asheville MSA With Acquisition of Woodfin Facility",
@@ -4143,7 +4148,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-04T13:31:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/joint-venture-acquires-340-715-square-foot-two-building-office-campus-in-cerritos-california-302957996.html"
+    "link": "https://www.prnewswire.com/news-releases/joint-venture-acquires-340-715-square-foot-two-building-office-campus-in-cerritos-california-302957996.html",
+    "industry": "Real Estate",
+    "country": "US",
+    "acquirer": "Cress Capital",
+    "target": "Cerritos Corporate Center",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to reset the property's cost basis and capture larger tenant demand as the market recovers. The joint venture intends to drive occupancy through hands-on asset management and proactive leasing."
   },
   {
     "title": "Omega Advisors Advises ZT Automotive on Landmark Acquisition of Five Jack Daniels Dealerships",
@@ -4165,5 +4177,12 @@
     "source": "PR Newswire",
     "date": "2026-12-04T15:15:00+00:00",
     "link": "https://www.prnewswire.com/news-releases/hilco-global-acquires-approximately-300-forklifts-and-fleet-vehicles-bringing-multi-state-inventory-to-market-for-immediate-sale-302957620.html"
+  },
+  {
+    "title": "MatHolding Signs Agreement with Orbia to Acquire Netafim, the Global Precision Irrigation Leader",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-04T17:35:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/matholding-signs-agreement-with-orbia-to-acquire-netafim-the-global-precision-irrigation-leader-302958155.html"
   }
 ]
