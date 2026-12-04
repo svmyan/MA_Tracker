@@ -4113,7 +4113,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-04T12:47:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/talentech-acquires-jobylon-to-strengthen-its-enterprise-offering-and-accelerate-growth-in-the-nordics-and-benelux-302957966.html"
+    "link": "https://www.prnewswire.com/news-releases/talentech-acquires-jobylon-to-strengthen-its-enterprise-offering-and-accelerate-growth-in-the-nordics-and-benelux-302957966.html",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "Talentech",
+    "target": "Jobylon",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition strengthens Talentech's enterprise offering by adding Jobylon's specialist recruitment capabilities and helps accelerate growth in the Nordics and Benelux regions. It aims to combine Jobylon's expertise in multi-country hiring with Talentech's existing platform reach to improve talent acquisition processes."
   },
   {
     "title": "Fabric Acquires PlushCare to Accelerate Its Physician-Led, AI-Native Care Model",
@@ -4219,5 +4226,68 @@
     "source": "PR Newswire",
     "date": "2026-12-04T21:10:00+00:00",
     "link": "https://www.prnewswire.com/news-releases/bank-first-corporation-announces-completion-of-acquisition-of-psb-holdings-inc-302958283.html"
+  },
+  {
+    "title": "Chemomab Therapeutics Announces Shareholder Approval of Merger with Scipher Medicine",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-04T14:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/04/3415532/0/en/chemomab-therapeutics-announces-shareholder-approval-of-merger-with-scipher-medicine.html",
+    "industry": "Healthcare",
+    "country": "Other",
+    "acquirer": "Chemomab Therapeutics",
+    "target": "Scipher Medicine",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The companies are merging to create a leading immunology precision medicine company. The deal aims to combine efforts to advance precision medicine programs for patients with immunology-related diseases."
+  },
+  {
+    "title": "Bogota Savings Bank and GSL Savings Bank Announce Receipt of Regulatory Approvals and Targeted Closing Date of Pending Merger",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-04T14:10:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/04/3415548/0/en/bogota-savings-bank-and-gsl-savings-bank-announce-receipt-of-regulatory-approvals-and-targeted-closing-date-of-pending-merger.html"
+  },
+  {
+    "title": "Buyer Group International Signs LOI to Acquire 100% Interest in Historic Robinson Copper Mine in Arizona, Expanding Domestic Copper Portfolio",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-04T15:57:34+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/04/3415702/0/en/buyer-group-international-signs-loi-to-acquire-100-interest-in-historic-robinson-copper-mine-in-arizona-expanding-domestic-copper-portfolio.html",
+    "industry": "Materials",
+    "country": "US",
+    "acquirer": "Buyer Group International",
+    "target": "Robinson Copper Mine",
+    "size_musd": null,
+    "funding": "All-stock",
+    "notes": "The acquisition expands the company\u2019s domestic copper portfolio and introduces a project capable of year-round exploration and development. It provides a complementary, capital-efficient asset alongside the company's flagship project in Wyoming."
+  },
+  {
+    "title": "FG Communities Completes Acquisition of Two Communities in Winston-Salem, NC",
+    "status": "CLOSED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-04T18:16:26+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/04/3415808/0/en/fg-communities-completes-acquisition-of-two-communities-in-winston-salem-nc.html",
+    "industry": "Real Estate",
+    "country": "US",
+    "acquirer": "FG Communities",
+    "target": null,
+    "size_musd": null,
+    "funding": null,
+    "notes": "The company acquired two manufactured housing communities to expand its presence in the Winston-Salem market. The acquisition supports the company's mission to preserve and improve affordable housing."
+  },
+  {
+    "title": "Evergate Holdings Acquires Scottco Marine, Its Second Specialty Distribution Company of 2026",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-04T22:40:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261204464749/en/Evergate-Holdings-Acquires-Scottco-Marine-Its-Second-Specialty-Distribution-Company-of-2026/",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Evergate Holdings",
+    "target": "Scottco Marine",
+    "size_musd": null,
+    "funding": null,
+    "notes": "Evergate seeks to own essential niche market leaders for the long term. This acquisition adds a specialty distributor to their portfolio and forms part of the new Evergate Distribution Group."
   }
 ]
