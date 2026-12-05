@@ -4008,7 +4008,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-03T16:23:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/greenix-pest-control-expands-massachusetts-presence-through-acquisition-of-seaport-pest-solutions-302955350.html"
+    "link": "https://www.prnewswire.com/news-releases/greenix-pest-control-expands-massachusetts-presence-through-acquisition-of-seaport-pest-solutions-302955350.html",
+    "industry": "Other",
+    "country": "US",
+    "acquirer": "Greenix Pest Control",
+    "target": "Seaport Pest Solutions",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition strengthens Greenix's presence in Southeastern Massachusetts and expands its ability to serve residential and commercial customers in the region. It aims to combine Seaport's established local presence with Greenix's resources and technology."
   },
   {
     "title": "EQUINOX EXPANDS ITS LUXURY LIFESTYLE PORTFOLIO WITH THE ACQUISITION OF HEIMAT LOS ANGELES, NOW EQUINOX LA BREA",
