@@ -4260,7 +4260,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-04T14:10:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/04/3415548/0/en/bogota-savings-bank-and-gsl-savings-bank-announce-receipt-of-regulatory-approvals-and-targeted-closing-date-of-pending-merger.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/04/3415548/0/en/bogota-savings-bank-and-gsl-savings-bank-announce-receipt-of-regulatory-approvals-and-targeted-closing-date-of-pending-merger.html",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Bogota Savings Bank",
+    "target": "GSL Savings Bank",
+    "size_musd": null,
+    "funding": null,
+    "notes": "Rationale not stated."
   },
   {
     "title": "Buyer Group International Signs LOI to Acquire 100% Interest in Historic Robinson Copper Mine in Arizona, Expanding Domestic Copper Portfolio",
