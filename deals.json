@@ -4225,7 +4225,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-04T21:10:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/bank-first-corporation-announces-completion-of-acquisition-of-psb-holdings-inc-302958283.html"
+    "link": "https://www.prnewswire.com/news-releases/bank-first-corporation-announces-completion-of-acquisition-of-psb-holdings-inc-302958283.html",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Bank First Corporation",
+    "target": "PSB Holdings, Inc.",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition brings together two relationship-driven community banks to expand presence into new markets and enhance lending capacity. It aims to strengthen the ability to deliver relationship-based banking while maintaining a commitment to local communities."
   },
   {
     "title": "Chemomab Therapeutics Announces Shareholder Approval of Merger with Scipher Medicine",
