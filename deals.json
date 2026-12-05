@@ -3889,7 +3889,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-03T14:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/white-cap-acquires-american-producers-supply-co-a-regional-distributor-of-construction-and-industrial-supplies-302956925.html"
+    "link": "https://www.prnewswire.com/news-releases/white-cap-acquires-american-producers-supply-co-a-regional-distributor-of-construction-and-industrial-supplies-302956925.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "White Cap",
+    "target": "American Producers Supply Co.",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to combine the businesses to build on a strong foundation and create new opportunities for continued growth and success. The companies share values and a commitment to supporting customers and associates."
   },
   {
     "title": "Thermogenics Expands into New Jersey with Acquisition of Manhattan Welding",
