@@ -3119,7 +3119,14 @@
     "status": "CLOSED",
     "source": "PR Newswire",
     "date": "2026-12-02T07:20:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/assa-abloys-acquisition-of-gunnebo-entrance-control-completed-302955084.html"
+    "link": "https://www.prnewswire.com/news-releases/assa-abloys-acquisition-of-gunnebo-entrance-control-completed-302955084.html",
+    "industry": "Industrials",
+    "country": "Other",
+    "acquirer": "ASSA ABLOY",
+    "target": "Gunnebo Entrance Control",
+    "size_musd": null,
+    "funding": null,
+    "notes": "Rationale not stated."
   },
   {
     "title": "ASSA ABLOY acquires Rocky Mountain Hardware in the US",
