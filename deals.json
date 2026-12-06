@@ -4211,7 +4211,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-04T15:15:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/hilco-global-acquires-approximately-300-forklifts-and-fleet-vehicles-bringing-multi-state-inventory-to-market-for-immediate-sale-302957620.html"
+    "link": "https://www.prnewswire.com/news-releases/hilco-global-acquires-approximately-300-forklifts-and-fleet-vehicles-bringing-multi-state-inventory-to-market-for-immediate-sale-302957620.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Hilco Global",
+    "target": null,
+    "size_musd": null,
+    "funding": null,
+    "notes": "Hilco Global acquired a portfolio of approximately 300 forklifts and fleet vehicles to offer the equipment to buyers through a series of private and public sales. The inventory is intended to provide flexible acquisition options for industrial, distribution, logistics, and warehouse applications."
   },
   {
     "title": "MatHolding Signs Agreement with Orbia to Acquire Netafim, the Global Precision Irrigation Leader",
