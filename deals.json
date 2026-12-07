@@ -4400,14 +4400,28 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-07T13:00:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261206966408/en/Rensa-Filtration-Acquires-Ekofiltr-a-Leading-Czech-Air-Filter-Manufacturer-Expanding-Rensa%E2%80%99s-Footprint-and-Product-Range-in-Europe/"
+    "link": "http://www.businesswire.com/news/home/20261206966408/en/Rensa-Filtration-Acquires-Ekofiltr-a-Leading-Czech-Air-Filter-Manufacturer-Expanding-Rensa%E2%80%99s-Footprint-and-Product-Range-in-Europe/",
+    "industry": "Industrials",
+    "country": "Other",
+    "acquirer": "Rensa Filtration",
+    "target": "Ekofiltr",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands Rensa's European footprint and complements its existing German operations by adding a broad range of air filtration products. Rensa expects to support Ekofiltr's offerings with proprietary filter media to better serve customers in mission-critical applications."
   },
   {
     "title": "The New York Times Company to Acquire Letterboxd",
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-07T13:00:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261207043687/en/The-New-York-Times-Company-to-Acquire-Letterboxd/"
+    "link": "http://www.businesswire.com/news/home/20261207043687/en/The-New-York-Times-Company-to-Acquire-Letterboxd/",
+    "industry": "Telecom & Media",
+    "country": "Other",
+    "acquirer": "The New York Times Company",
+    "target": "Letterboxd",
+    "size_musd": 330.0,
+    "funding": "All cash",
+    "notes": "The New York Times Company aims to accelerate the growth of Letterboxd as a new pillar within its portfolio of lifestyle products. The acquisition aligns with the company's strategy to engage audiences with high-quality, trustworthy experiences that foster habit-building."
   },
   {
     "title": "Thomson Reuters signs agreement to acquire Brazilian e-invoicing platform Qive",
@@ -4421,7 +4435,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-07T13:47:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/pef-advisors-acquires-harmony-park-apartments-in-buena-park-calif-302958474.html"
+    "link": "https://www.prnewswire.com/news-releases/pef-advisors-acquires-harmony-park-apartments-in-buena-park-calif-302958474.html",
+    "industry": "Real Estate",
+    "country": "US",
+    "acquirer": "PEF Advisors",
+    "target": "Harmony Park",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to preserve affordable housing for seniors in a high-cost Southern California market. The firm also seeks to expand its footprint and gain economies of scale in this market."
   },
   {
     "title": "Keystone Foam Announces its Acquisition of Foam Products Corporation in St. Louis, MO",
@@ -4435,7 +4456,14 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-07T13:55:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261207191613/en/Peachtree-Group-Acquires-Graduate-by-Hilton-Seattle-Through-Special-Situations-Fund/"
+    "link": "http://www.businesswire.com/news/home/20261207191613/en/Peachtree-Group-Acquires-Graduate-by-Hilton-Seattle-Through-Special-Situations-Fund/",
+    "industry": "Real Estate",
+    "country": "US",
+    "acquirer": "Peachtree Group",
+    "target": "Graduate by Hilton Seattle",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The firm acquired the hotel by purchasing its mortgage at a discount and negotiating a deed-in-lieu of foreclosure. Peachtree plans to improve operating performance through targeted renovations, enhancements to food and beverage operations, and the activation of vacant ground-floor retail space."
   },
   {
     "title": "Barings Supports Accel-KKR and RS2 Healthcare Partners&apos; Portfolio Company Loftware in Its Acquisition of Seagull Software",
@@ -4449,21 +4477,42 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-07T14:00:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261207172779/en/Securonix-to-Acquire-OpenText%E2%80%99s-Cybersecurity-Small-Medium-and-Consumer-and-BrightCloud-Businesses/"
+    "link": "http://www.businesswire.com/news/home/20261207172779/en/Securonix-to-Acquire-OpenText%E2%80%99s-Cybersecurity-Small-Medium-and-Consumer-and-BrightCloud-Businesses/",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Securonix",
+    "target": "OpenText\u2019s Cybersecurity Small, Medium and Consumer and BrightCloud Businesses",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to enhance Securonix\u2019s security operations center platform by integrating advanced threat intelligence and protection capabilities from OpenText\u2019s businesses. This deal expands Securonix\u2019s market reach into the small, medium, and consumer cybersecurity segments."
   },
   {
     "title": "Turnberry Solutions Acquires Tradecraft Insights",
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-07T14:00:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261207924858/en/Turnberry-Solutions-Acquires-Tradecraft-Insights/"
+    "link": "http://www.businesswire.com/news/home/20261207924858/en/Turnberry-Solutions-Acquires-Tradecraft-Insights/",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "Turnberry Solutions",
+    "target": "Tradecraft Insights",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition combines Turnberry's consulting and technology services with Tradecraft Insights' expertise in data strategy, analytics, and AI. This move aims to expand the depth and reach of Turnberry's data and AI team, helping clients make better decisions and achieve measurable results."
   },
   {
     "title": "RWT Capital Acquires Canadian Sustainability Consultancy Delphi, Expanding Its Service Offerings and National Footprint",
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-07T14:00:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261207939664/en/RWT-Capital-Acquires-Canadian-Sustainability-Consultancy-Delphi-Expanding-Its-Service-Offerings-and-National-Footprint/"
+    "link": "http://www.businesswire.com/news/home/20261207939664/en/RWT-Capital-Acquires-Canadian-Sustainability-Consultancy-Delphi-Expanding-Its-Service-Offerings-and-National-Footprint/",
+    "industry": "Other",
+    "country": "CA",
+    "acquirer": "RWT Capital",
+    "target": "Delphi",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to deepen RWT Capital's expertise in the energy and sustainability sector while expanding its national footprint. It also allows the firms to provide complementary services, connecting Delphi's sustainability consulting with RWT Capital's investment banking and M&A capabilities."
   },
   {
     "title": "Quest Products Acquires Zellie's LLC, Accelerating Its Leadership in Oral Health Care",
@@ -4477,7 +4526,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-07T14:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/closed-loop-private-equity-backed-sage-sustainable-electronics-acquires-global-asset-expanding-national-it-asset-disposition-platform-into-texas-302958834.html"
+    "link": "https://www.prnewswire.com/news-releases/closed-loop-private-equity-backed-sage-sustainable-electronics-acquires-global-asset-expanding-national-it-asset-disposition-platform-into-texas-302958834.html",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Sage Sustainable Electronics",
+    "target": "Global Asset",
+    "size_musd": null,
+    "funding": null,
+    "notes": "This acquisition integrates Global Asset's full-lifecycle technology services into Sage's ITAD platform to expand into the Southern U.S. and reach underserved K-12 and SMB markets. It enables Sage to provide services from initial device deployment through end-of-life recovery while creating cross-sell opportunities."
   },
   {
     "title": "Olon Industries Acquires Premier EuroCase",
@@ -4499,5 +4555,82 @@
     "source": "PR Newswire",
     "date": "2026-12-07T17:18:00+00:00",
     "link": "https://www.prnewswire.com/news-releases/graymatter-acquires-guardian-manufacturing-expanding-industrial-automation-and-aerospace-expertise-302959418.html"
+  },
+  {
+    "title": "Boundless Bio Stockholders Approve Proposed Merger with Serapha Bio and All Related Proposals",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-07T12:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/07/3416176/0/en/boundless-bio-stockholders-approve-proposed-merger-with-serapha-bio-and-all-related-proposals.html"
+  },
+  {
+    "title": "Chicago Atlantic BDC, Inc. Announces Extension of Senior Secured Revolving Credit Facility and Obtains Consent to Proposed Merger with Chicago Atlantic Real Estate Finance, Inc.",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-07T12:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/07/3416186/0/en/chicago-atlantic-bdc-inc-announces-extension-of-senior-secured-revolving-credit-facility-and-obtains-consent-to-proposed-merger-with-chicago-atlantic-real-estate-finance-inc.html",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Chicago Atlantic BDC, Inc.",
+    "target": "Chicago Atlantic Real Estate Finance, Inc.",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The combination is expected to provide greater scale, a more diversified portfolio, wider access to capital markets, and a stronger competitive position."
+  },
+  {
+    "title": "Sienna Acquires $399 Million Portfolio in Qu\u00e9bec, Entering Canada's Largest Seniors' Housing Market",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-07T13:45:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/07/3416326/0/en/sienna-acquires-399-million-portfolio-in-qu%C3%A9bec-entering-canada-s-largest-seniors-housing-market.html",
+    "industry": "Healthcare",
+    "country": "CA",
+    "acquirer": "Sienna Senior Living",
+    "target": "Portfolio of five retirement residences",
+    "size_musd": 291.3,
+    "funding": "Assumption of mortgages, credit facilities, and cash on hand",
+    "notes": "The acquisition marks the company's entry into the Qu\u00e9bec market and provides immediate scale to support long-term growth. It also expands the company's national footprint and diversifies its retirement platform by geography and product."
+  },
+  {
+    "title": "Verizon Meets Customer Demand for Converged Connectivity with Acquisition of Fidium and Array Digital Infrastructure Spectrum",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-07T14:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/07/3416360/0/en/verizon-meets-customer-demand-for-converged-connectivity-with-acquisition-of-fidium-and-array-digital-infrastructure-spectrum.html",
+    "industry": "Telecom & Media",
+    "country": "US",
+    "acquirer": "Verizon",
+    "target": "Fidium",
+    "size_musd": 6500.0,
+    "funding": null,
+    "notes": "The acquisition of Fidium aims to accelerate Verizon\u2019s fiber and wireless convergence strategy by adding approximately two million fiber passings. It is intended to expand broadband reach and support the company's goal of building a massive high-speed network."
+  },
+  {
+    "title": "A Security Acquires Kritt to Bolster Security Research, Protecting Enterprises from Weaponized AI",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-07T14:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/07/3416374/0/en/a-security-acquires-kritt-to-bolster-security-research-protecting-enterprises-from-weaponized-ai.html"
+  },
+  {
+    "title": "AnchorPoint Industries Completes Acquisition of Legacy Asbestos Liabilities from CIRCOR",
+    "status": "CLOSED",
+    "source": "Business Wire",
+    "date": "2026-12-07T19:33:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261207194854/en/AnchorPoint-Industries-Completes-Acquisition-of-Legacy-Asbestos-Liabilities-from-CIRCOR/",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "AnchorPoint Industries",
+    "target": "CIRCOR",
+    "size_musd": null,
+    "funding": "Cash",
+    "notes": "The transaction allows CIRCOR to permanently divest its legacy asbestos liabilities, eliminating its remaining asbestos-related financial exposure."
+  },
+  {
+    "title": "Equifax Completes Acquisition of C\u00edrculo de Cr\u00e9dito",
+    "status": "CLOSED",
+    "source": "PR Newswire",
+    "date": "2026-12-07T21:15:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/equifax-completes-acquisition-of-circulo-de-credito-302959544.html"
   }
 ]
