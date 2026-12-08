@@ -4554,7 +4554,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-07T14:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/quest-products-acquires-zellies-llc-accelerating-its-leadership-in-oral-health-care-302958179.html"
+    "link": "https://www.prnewswire.com/news-releases/quest-products-acquires-zellies-llc-accelerating-its-leadership-in-oral-health-care-302958179.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Quest Products",
+    "target": "Zellie's LLC",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition strengthens Quest's oral care platform by combining Zellie's xylitol-based products with Quest's existing portfolio to accelerate growth. It also aims to expand distribution, international reach, and consumer education through the integration of the two brands."
   },
   {
     "title": "Closed Loop Private Equity-Backed Sage Sustainable Electronics Acquires Global Asset, Expanding National IT Asset Disposition Platform Into Texas",
@@ -4695,5 +4702,19 @@
     "size_musd": null,
     "funding": null,
     "notes": "Kitsch will anchor Marubeni's new beauty and personal care platform in the US. The partnership aims to combine Kitsch's innovation and consumer insights with Marubeni's global network to accelerate growth and product development."
+  },
+  {
+    "title": "Taiho Pharmaceutical Acquires Nuntius Therapeutics\u2019 mRNA Delivery Technology",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-08T08:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261208248420/en/Taiho-Pharmaceutical-Acquires-Nuntius-Therapeutics%E2%80%99-mRNA-Delivery-Technology/",
+    "industry": "Healthcare",
+    "country": "Other",
+    "acquirer": "Taiho Pharmaceutical",
+    "target": "Nuntius Therapeutics",
+    "size_musd": null,
+    "funding": null,
+    "notes": "Taiho Pharmaceutical acquired Nuntius Therapeutics to gain access to their mRNA delivery technology. This strategic acquisition is intended to enhance Taiho\u2019s capabilities in developing next-generation therapeutic modalities."
   }
 ]
