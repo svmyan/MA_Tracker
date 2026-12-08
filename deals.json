@@ -4813,7 +4813,14 @@
     "status": "CLOSED",
     "source": "PR Newswire",
     "date": "2026-12-08T13:02:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/odnb-financial-corporation-completes-merger-and-rebrands-as-national-capital-bancorp-inc-302959872.html"
+    "link": "https://www.prnewswire.com/news-releases/odnb-financial-corporation-completes-merger-and-rebrands-as-national-capital-bancorp-inc-302959872.html",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "ODNB Financial Corporation",
+    "target": "National Capital Bancorp, Inc.",
+    "size_musd": null,
+    "funding": null,
+    "notes": "Rationale not stated."
   },
   {
     "title": "Waverly Advisors Acquires Fusion Family Wealth",
@@ -4946,14 +4953,28 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-08T14:13:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261208471264/en/GuardianMD-Announces-Acquisition-of-Catalyst-Consulting-Further-Establishing-the-Company-as-the-Leader-in-Clinical-Compliance-Infrastructure/"
+    "link": "http://www.businesswire.com/news/home/20261208471264/en/GuardianMD-Announces-Acquisition-of-Catalyst-Consulting-Further-Establishing-the-Company-as-the-Leader-in-Clinical-Compliance-Infrastructure/",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Guardian Medical Direction",
+    "target": "Catalyst Consulting",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition strengthens GuardianMD's provider compliance capabilities by adding specialized expertise in credentialing, payer enrollment, and contracting. This combination allows the companies to offer a more comprehensive suite of services for healthcare organizations to manage the complexities of launching and scaling practices."
   },
   {
     "title": "VMG Health Acquires Armitage Advisors",
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-08T15:00:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261208225371/en/VMG-Health-Acquires-Armitage-Advisors/"
+    "link": "http://www.businesswire.com/news/home/20261208225371/en/VMG-Health-Acquires-Armitage-Advisors/",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "VMG Health",
+    "target": "Armitage Advisors",
+    "size_musd": null,
+    "funding": null,
+    "notes": "This acquisition expands VMG Health's health plan advisory services and adds expertise in strategy, transformation, and execution for payer markets. The deal allows VMG Health to provide a more interconnected advisory approach across the entire healthcare ecosystem."
   },
   {
     "title": "Inszone Insurance Services Acquires Joe W. McMullan Insurance, Adding 50 Years of Community Service in Bandera, Texas",
@@ -4981,7 +5002,14 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-08T16:45:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261117393159/en/Inszone-Insurance-Services-Acquires-The-Dollar-Agency-Expanding-Its-Personal-Lines-Presence-in-Texas/"
+    "link": "http://www.businesswire.com/news/home/20261117393159/en/Inszone-Insurance-Services-Acquires-The-Dollar-Agency-Expanding-Its-Personal-Lines-Presence-in-Texas/",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Inszone Insurance Services",
+    "target": "The Dollar Agency",
+    "size_musd": null,
+    "funding": null,
+    "notes": "This acquisition strengthens Inszone's personal lines presence in Texas. It allows the target to leverage the technology, marketing resources, and back-office support of a national platform."
   },
   {
     "title": "ZT Automotive Collection Expands Ultra-Luxury Portfolio with Acquisition of Twin Cities Performance Ferrari",
@@ -4996,5 +5024,26 @@
     "size_musd": null,
     "funding": null,
     "notes": "This acquisition advances the buyer's long-term strategy to build a generational portfolio of leading luxury and performance automotive brands. It also expands the collection into a new market, utilizing shared expertise in client experience and relationship management to elevate the ownership experience."
+  },
+  {
+    "title": "Tru Arrow-Chase Properties Partners Acquires Light Industrial Building in Tampa Market",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-08T20:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/tru-arrow-chase-properties-partners-acquires-light-industrial-building-in-tampa-market-302960976.html"
+  },
+  {
+    "title": "Zeta Global Completes Acquisition of Tealium",
+    "status": "CLOSED",
+    "source": "Business Wire",
+    "date": "2026-12-08T21:05:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261208686949/en/Zeta-Global-Completes-Acquisition-of-Tealium/",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Zeta Global",
+    "target": "Tealium",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition strengthens Zeta's intelligent AI infrastructure and advances its data sovereignty strategy. The deal is expected to accelerate adoption of AthenaOS and creates cross-selling opportunities by adding differentiated technology and data."
   }
 ]
