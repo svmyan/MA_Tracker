@@ -4792,7 +4792,14 @@
     "status": "CLOSED",
     "source": "PR Newswire",
     "date": "2026-12-08T13:39:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/suannutra-a-carbyne-equity-partners-portfolio-company-completes-acquisition-of-specialty-natural-ingredients-businesses-from-iff-302960603.html"
+    "link": "https://www.prnewswire.com/news-releases/suannutra-a-carbyne-equity-partners-portfolio-company-completes-acquisition-of-specialty-natural-ingredients-businesses-from-iff-302960603.html",
+    "industry": "Consumer",
+    "country": "Other",
+    "acquirer": "SuanNutra",
+    "target": "Specialty natural ingredients businesses from IFF",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition transforms SuanNutra into a diversified natural ingredients group spanning wellness, nutrition, and food enhancement. It strengthens the company's Visible Health strategy and supports the food industry's shift toward natural, clean-label alternatives."
   },
   {
     "title": "Royer Labs Acquires Mojave Audio, Expanding Its Portfolio of Premium Microphones and Recording Equipment",
@@ -4863,5 +4870,19 @@
     "source": "Business Wire",
     "date": "2026-12-08T15:15:00+00:00",
     "link": "http://www.businesswire.com/news/home/20261208064471/en/Inszone-Insurance-Services-Acquires-Joe-W.-McMullan-Insurance-Adding-50-Years-of-Community-Service-in-Bandera-Texas/"
+  },
+  {
+    "title": "Greenix Pest Control Expands into Maine with Acquisition of Insight Pest Solutions",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-08T15:28:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/greenix-pest-control-expands-into-maine-with-acquisition-of-insight-pest-solutions-302955367.html"
+  },
+  {
+    "title": "Inszone Insurance Services Acquires The Dollar Agency, Expanding Its Personal Lines Presence in Texas",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-08T16:45:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261117393159/en/Inszone-Insurance-Services-Acquires-The-Dollar-Agency-Expanding-Its-Personal-Lines-Presence-in-Texas/"
   }
 ]
