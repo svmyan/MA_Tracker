@@ -4372,7 +4372,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-07T11:30:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/ovintiv-announces-agreement-to-acquire-csv-midstream-solutions-corp-302959047.html"
+    "link": "https://www.prnewswire.com/news-releases/ovintiv-announces-agreement-to-acquire-csv-midstream-solutions-corp-302959047.html",
+    "industry": "Energy",
+    "country": "CA",
+    "acquirer": "Ovintiv",
+    "target": "CSV Midstream Solutions Corp.",
+    "size_musd": 1200.0,
+    "funding": "All cash",
+    "notes": "The acquisition is intended to unlock higher margins and operational synergies by integrating the assets into Ovintiv's existing infrastructure. It also aims to enhance the company's premium return drilling inventory and improve facility reliability."
   },
   {
     "title": "Damos acquires TrueHorizon AI to drive the future of AI-powered commerce",
@@ -4449,7 +4456,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-07T13:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/thomson-reuters-signs-agreement-to-acquire-brazilian-e-invoicing-platform-qive-302959136.html"
+    "link": "https://www.prnewswire.com/news-releases/thomson-reuters-signs-agreement-to-acquire-brazilian-e-invoicing-platform-qive-302959136.html",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "Thomson Reuters",
+    "target": "Qive",
+    "size_musd": null,
+    "funding": null,
+    "notes": "This acquisition will complement Thomson Reuters' existing tax compliance solutions by integrating Qive's e-invoice management platform. The deal aims to help customers in Brazil streamline workflows and operate with greater control and efficiency during the country's new phase of tax reform."
   },
   {
     "title": "PEF Advisors Acquires Harmony Park Apartments in Buena Park, Calif.",
@@ -4659,7 +4673,14 @@
     "status": "CLOSED",
     "source": "PR Newswire",
     "date": "2026-12-07T21:15:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/equifax-completes-acquisition-of-circulo-de-credito-302959544.html"
+    "link": "https://www.prnewswire.com/news-releases/equifax-completes-acquisition-of-circulo-de-credito-302959544.html",
+    "industry": "Financials",
+    "country": "Other",
+    "acquirer": "Equifax",
+    "target": "C\u00edrculo de Cr\u00e9dito",
+    "size_musd": 750.0,
+    "funding": null,
+    "notes": "The acquisition expands Equifax into the Mexican market and provides the target with access to Equifax's cloud-native, analytics, and fraud prevention capabilities to accelerate growth. This deal strengthens Equifax's market leadership in Latin America while supporting financial inclusion and consumer credit growth in Mexico."
   },
   {
     "title": "Marubeni Acquires Majority Interest in Kitsch as Founders Continue to Lead One of the Fastest-Growing Brands in Haircare",
