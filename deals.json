@@ -4393,7 +4393,14 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-07T12:00:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261207609715/en/Ram-Realty-Advisors-Acquires-Levels-at-LoSo-a-310-Unit-Multifamily-Community-in-Charlotte%E2%80%99s-Lower-South-End/"
+    "link": "http://www.businesswire.com/news/home/20261207609715/en/Ram-Realty-Advisors-Acquires-Levels-at-LoSo-a-310-Unit-Multifamily-Community-in-Charlotte%E2%80%99s-Lower-South-End/",
+    "industry": "Real Estate",
+    "country": "US",
+    "acquirer": "Ram Realty Advisors",
+    "target": "Levels at LoSo",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition of the 310-unit multifamily community expands the firm's portfolio in Charlotte\u2019s Lower South End. Rationale not stated."
   },
   {
     "title": "Fidus Systems Acquires Freedom CAD",
@@ -4575,7 +4582,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-07T12:00:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/07/3416176/0/en/boundless-bio-stockholders-approve-proposed-merger-with-serapha-bio-and-all-related-proposals.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/07/3416176/0/en/boundless-bio-stockholders-approve-proposed-merger-with-serapha-bio-and-all-related-proposals.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Boundless Bio",
+    "target": "Serapha Bio",
+    "size_musd": null,
+    "funding": null,
+    "notes": "Rationale not stated."
   },
   {
     "title": "Chicago Atlantic BDC, Inc. Announces Extension of Senior Secured Revolving Credit Facility and Obtains Consent to Proposed Merger with Chicago Atlantic Real Estate Finance, Inc.",
