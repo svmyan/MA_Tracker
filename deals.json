@@ -5122,5 +5122,19 @@
     "source": "PR Newswire",
     "date": "2026-12-09T10:10:00+00:00",
     "link": "https://www.prnewswire.com/news-releases/quest-global-acquires-torino-design-an-italy-based-mobility-design-and-engineering-company-302961868.html"
+  },
+  {
+    "title": "Unosquare Acquires Next Reason to Strengthen the Identity Foundation for Enterprise AI",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-09T11:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261209204073/en/Unosquare-Acquires-Next-Reason-to-Strengthen-the-Identity-Foundation-for-Enterprise-AI/",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Unosquare",
+    "target": "Next Reason",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition brings deep identity and security expertise to strengthen Unosquare's enterprise AI capabilities. It allows the company to provide identity, delegated authorization, and audit controls to help clients secure, govern, and run AI at scale."
   }
 ]
