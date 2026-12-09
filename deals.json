@@ -5240,7 +5240,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-09T13:20:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/adtech-holding-acquires-angle-agency-expands-into-apple-ads-302962065.html"
+    "link": "https://www.prnewswire.com/news-releases/adtech-holding-acquires-angle-agency-expands-into-apple-ads-302962065.html",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "AdTech Holding",
+    "target": "Angle Agency",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands AdTech Holding's portfolio into Apple Ads and adds specialized managed user acquisition services for iOS developers. By combining the agency's expertise with the acquirer's technology resources, the deal aims to scale operations and accelerate product development."
   },
   {
     "title": "TRWD Executes Definitive Agreement to Acquire Cybersecurity Firm: Deal Set to Close Friday",
@@ -5458,5 +5465,12 @@
     "size_musd": null,
     "funding": null,
     "notes": "Rationale not stated."
+  },
+  {
+    "title": "New State Capital Partners Acquires Access, Unlocking New Chapter of Growth",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-09T17:15:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/new-state-capital-partners-acquires-access-unlocking-new-chapter-of-growth-302962225.html"
   }
 ]
