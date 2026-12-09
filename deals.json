@@ -5394,7 +5394,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-09T15:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/helium-ventures-acquires-leen-the-unified-api-for-security-data-302961709.html"
+    "link": "https://www.prnewswire.com/news-releases/helium-ventures-acquires-leen-the-unified-api-for-security-data-302961709.html",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Helium Ventures",
+    "target": "Leen",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition allows Helium Ventures to add Leen's unified security data API to its software business portfolio to ensure long-term platform support and development. Helium plans to invest in new connectors, reliability, and support to enable customers to focus engineering efforts on their own products."
   },
   {
     "title": "Tenaris completes acquisition of Artrom Steel Tubes in Romania",
@@ -5500,5 +5507,68 @@
     "size_musd": null,
     "funding": null,
     "notes": "The acquisition expands the company's geographic footprint into the Southwest and advances its vision of building one of the premier restoration services businesses in the ServiceMaster Restore network."
+  },
+  {
+    "title": "Ziegler Facilitates Strategic Introduction to Discovery Senior Living Leading to the Acquisition of Senior Solutions Management Group's Management Agreements",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-09T21:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/ziegler-facilitates-strategic-introduction-to-discovery-senior-living-leading-to-the-acquisition-of-senior-solutions-management-groups-management-agreements-302961649.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Discovery Senior Living",
+    "target": "Senior Solutions Management Group",
+    "size_musd": null,
+    "funding": null,
+    "notes": "This acquisition advances Discovery's asset-light growth strategy by bringing an established operating business into its platform. The transaction complements Discovery's infrastructure with the target's operating expertise and local market capabilities."
+  },
+  {
+    "title": "Cohu Acquires Oasis Materials, Expanding Thermal Portfolio and Securing Critical Heater Supply for HPC Test Platforms",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-09T21:15:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261208616654/en/Cohu-Acquires-Oasis-Materials-Expanding-Thermal-Portfolio-and-Securing-Critical-Heater-Supply-for-HPC-Test-Platforms/",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Cohu",
+    "target": "Oasis Materials",
+    "size_musd": null,
+    "funding": "All cash",
+    "notes": "The acquisition secures a supply of critical ceramic heater technology for Cohu's Eclipse platform. It also strengthens Cohu's thermal solutions portfolio and supports the company's position in advanced package assembly and system-level test."
+  },
+  {
+    "title": "American Ocean Minerals Corporation and Odyssey Marine Exploration Complete Merger, Creating U.S.-Based Deep-Sea Critical Minerals Platform",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-09T21:15:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261209713279/en/American-Ocean-Minerals-Corporation-and-Odyssey-Marine-Exploration-Complete-Merger-Creating-U.S.-Based-Deep-Sea-Critical-Minerals-Platform/",
+    "industry": "Materials",
+    "country": "US",
+    "acquirer": "American Ocean Minerals Corporation",
+    "target": "American Ocean Minerals Corporation",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The merger combines a minerals portfolio and deep-sea expertise to create a U.S.-based platform for the exploration and recovery of critical minerals. It aims to build the scale and capital base necessary to strengthen critical minerals security and meet global demand."
+  },
+  {
+    "title": "Hayward Completes Acquisition of HydroWorx, Expanding Commercial Pool Portfolio into Hydrotherapy and Aquatic Rehabilitation",
+    "status": "CLOSED",
+    "source": "Business Wire",
+    "date": "2026-12-09T22:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261209709878/en/Hayward-Completes-Acquisition-of-HydroWorx-Expanding-Commercial-Pool-Portfolio-into-Hydrotherapy-and-Aquatic-Rehabilitation/"
+  },
+  {
+    "title": "CK Holdings Group Seeks Approval to Acquire Gill Ranch Natural Gas Storage Facility to Provide Long-Term Stability",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-09T22:06:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261209381450/en/CK-Holdings-Group-Seeks-Approval-to-Acquire-Gill-Ranch-Natural-Gas-Storage-Facility-to-Provide-Long-Term-Stability/",
+    "industry": "Energy",
+    "country": "US",
+    "acquirer": "CK Holdings Group",
+    "target": "Gill Ranch Natural Gas Storage Facility",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition seeks to provide long-term stability for the Gill Ranch Natural Gas Storage Facility. Rationale not stated beyond this goal."
   }
 ]
