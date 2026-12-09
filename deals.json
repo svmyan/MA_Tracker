@@ -5065,7 +5065,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-08T20:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/tru-arrow-chase-properties-partners-acquires-light-industrial-building-in-tampa-market-302960976.html"
+    "link": "https://www.prnewswire.com/news-releases/tru-arrow-chase-properties-partners-acquires-light-industrial-building-in-tampa-market-302960976.html",
+    "industry": "Real Estate",
+    "country": "US",
+    "acquirer": "Tru Arrow-Chase Properties Partners",
+    "target": null,
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition reflects a strategy of buying industrial properties leased to quality tenants in strong, supply-constrained markets."
   },
   {
     "title": "Zeta Global Completes Acquisition of Tealium",
@@ -5108,5 +5115,12 @@
     "size_musd": 14500.0,
     "funding": "All cash",
     "notes": "This transaction aims to build a scaled, global HVAC and mission-critical cooling platform by combining Modexus's thermal management expertise with Samsung's global scale and technology leadership. The acquisition positions Samsung to capture growing demand for data center and commercial cooling solutions."
+  },
+  {
+    "title": "Quest Global acquires Torino Design, an Italy-based mobility design and engineering company",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-09T10:10:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/quest-global-acquires-torino-design-an-italy-based-mobility-design-and-engineering-company-302961868.html"
   }
 ]
