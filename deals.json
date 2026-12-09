@@ -5338,7 +5338,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-09T14:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/aprio-expands-its-aerospace-defense-government--space-powerhouse-with-acquisition-of-fairmont-consulting-group-llc-302961537.html"
+    "link": "https://www.prnewswire.com/news-releases/aprio-expands-its-aerospace-defense-government--space-powerhouse-with-acquisition-of-fairmont-consulting-group-llc-302961537.html",
+    "industry": "Other",
+    "country": "US",
+    "acquirer": "Aprio",
+    "target": "Fairmont Consulting Group LLC",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition strengthens Aprio's Aerospace, Defense, Government & Space (ADGS) industry team by adding specialized strategy and transaction advisory capabilities. This combination creates a stronger national platform to help investors and companies in these sectors capitalize on emerging opportunities and accelerate growth."
   },
   {
     "title": "AppDirect Acquires Vatic Outsourcing, Expanding Consulting Services Portfolio",
@@ -5408,7 +5415,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-08T22:36:05+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/08/3417867/0/en/sunation-energy-inc-provides-update-on-pending-merger.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/08/3417867/0/en/sunation-energy-inc-provides-update-on-pending-merger.html",
+    "industry": "Energy",
+    "country": "US",
+    "acquirer": "SUNation Energy, Inc.",
+    "target": "Suniva, Inc.",
+    "size_musd": null,
+    "funding": null,
+    "notes": "Rationale not stated."
   },
   {
     "title": "Nexans to Acquire Viakable, Powering Up Its Electrification Pure Play Strategy in North America",
@@ -5472,5 +5486,19 @@
     "source": "PR Newswire",
     "date": "2026-12-09T17:15:00+00:00",
     "link": "https://www.prnewswire.com/news-releases/new-state-capital-partners-acquires-access-unlocking-new-chapter-of-growth-302962225.html"
+  },
+  {
+    "title": "Restoration Alliance Expands into Arizona with Acquisition of ServiceMaster Restoration by ORC",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-09T20:18:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/restoration-alliance-expands-into-arizona-with-acquisition-of-servicemaster-restoration-by-orc-302962433.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Restoration Alliance",
+    "target": "ServiceMaster Restoration by ORC",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands the company's geographic footprint into the Southwest and advances its vision of building one of the premier restoration services businesses in the ServiceMaster Restore network."
   }
 ]
