@@ -5002,7 +5002,14 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-08T15:15:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261208064471/en/Inszone-Insurance-Services-Acquires-Joe-W.-McMullan-Insurance-Adding-50-Years-of-Community-Service-in-Bandera-Texas/"
+    "link": "http://www.businesswire.com/news/home/20261208064471/en/Inszone-Insurance-Services-Acquires-Joe-W.-McMullan-Insurance-Adding-50-Years-of-Community-Service-in-Bandera-Texas/",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Inszone Insurance Services",
+    "target": "Joe W. McMullan Insurance",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands Inszone's presence in Texas with a well-established agency. Clients will gain access to the expanded markets, technology, and back-office resources of a national platform."
   },
   {
     "title": "Greenix Pest Control Expands into Maine with Acquisition of Insight Pest Solutions",
