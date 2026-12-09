@@ -5136,5 +5136,201 @@
     "size_musd": null,
     "funding": null,
     "notes": "The acquisition brings deep identity and security expertise to strengthen Unosquare's enterprise AI capabilities. It allows the company to provide identity, delegated authorization, and audit controls to help clients secure, govern, and run AI at scale."
+  },
+  {
+    "title": "Greenbriar Acquires Aero Accessories from ATL Partners",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-09T13:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261209034579/en/Greenbriar-Acquires-Aero-Accessories-from-ATL-Partners/",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Greenbriar",
+    "target": "Aero Accessories",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition supports the continued growth and capability expansion of the target's aircraft component maintenance, repair, and overhaul platform. The companies intend to invest in engineered repair solutions and proprietary in-house capabilities while expanding into additional component categories."
+  },
+  {
+    "title": "WhiteHawk Minerals Corp. Announces Acquisition of Additional Appalachia Mineral and Royalty Interests",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-09T13:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261209725346/en/WhiteHawk-Minerals-Corp.-Announces-Acquisition-of-Additional-Appalachia-Mineral-and-Royalty-Interests/",
+    "industry": "Energy",
+    "country": "US",
+    "acquirer": "WhiteHawk Minerals Corp.",
+    "target": "San Jacinto Minerals II",
+    "size_musd": 40.3,
+    "funding": "Cash on hand and borrowings",
+    "notes": "This transaction fully consolidates the company's ownership in core Appalachia acreage where it already holds significant interests."
+  },
+  {
+    "title": "PEAK ROCK CAPITAL AFFILIATE COMPLETES ACQUISITION OF ACTION INDUSTRIES",
+    "status": "CLOSED",
+    "source": "PR Newswire",
+    "date": "2026-12-09T13:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/peak-rock-capital-affiliate-completes-acquisition-of-action-industries-302961438.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Peak Rock Capital",
+    "target": "Action Industries",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to accelerate Action Industries' growth through both organic initiatives and complementary acquisitions to extend its product offerings and geographic coverage. Peak Rock Capital intends to support the company as it strengthens its position as a leading value-added distributor in the garage and overhead door industry."
+  },
+  {
+    "title": "Town Lane and Cross Ocean Partners Announce Acquisition of Block 162 in Downtown Denver",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-09T13:01:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261209195255/en/Town-Lane-and-Cross-Ocean-Partners-Announce-Acquisition-of-Block-162-in-Downtown-Denver/",
+    "industry": "Real Estate",
+    "country": "US",
+    "acquirer": "Town Lane",
+    "target": "Block 162",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition provides the firms with a premier office building featuring long-term contractual income and a strong tenant roster. The deal allows the investors to acquire the property at an attractive basis relative to new construction costs while capitalizing on the ongoing flight to quality in the office sector."
+  },
+  {
+    "title": "XiFin Acquires ImageMover to Expand Pharmacy Clinical Workflow and Medical Billing Solutions",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-09T13:01:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261209289926/en/XiFin-Acquires-ImageMover-to-Expand-Pharmacy-Clinical-Workflow-and-Medical-Billing-Solutions/",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "XiFin",
+    "target": "ImageMoverMD",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition strengthens XiFin's pharmacy offerings by extending its capabilities into clinical workflows at the point of care. This move helps pharmacies expand clinical services, streamline operations, and capture new revenue opportunities."
+  },
+  {
+    "title": "Medallion Acquires A5 Healthcare, Launches a National Delegated Network",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-09T13:10:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/medallion-acquires-a5-healthcare-launches-a-national-delegated-network-302961190.html"
+  },
+  {
+    "title": "AdTech Holding Acquires Angle Agency, Expands into Apple Ads",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-09T13:20:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/adtech-holding-acquires-angle-agency-expands-into-apple-ads-302962065.html"
+  },
+  {
+    "title": "TRWD Executes Definitive Agreement to Acquire Cybersecurity Firm: Deal Set to Close Friday",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-09T13:30:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261209118623/en/TRWD-Executes-Definitive-Agreement-to-Acquire-Cybersecurity-Firm-Deal-Set-to-Close-Friday/",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Tradewinds Universal",
+    "target": "AIO Solutions",
+    "size_musd": null,
+    "funding": "Stock",
+    "notes": "This acquisition expands the acquirer's technology portfolio and establishes a new division to offer cybersecurity services for energy systems and communications. Management aims to differentiate its energy offerings by combining cybersecurity expertise with independent power and backup solutions."
+  },
+  {
+    "title": "PureSpectrum Acquires Data Quality Co-op",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-09T13:41:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/purespectrum-acquires-data-quality-co-op-302961462.html",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "PureSpectrum",
+    "target": "Data Quality Co-op",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition strengthens PureSpectrum's data quality technology and talent by integrating Data Quality Co-op\u2019s measurement capabilities. This move aims to provide research buyers and suppliers with enhanced tools to understand and improve data reliability."
+  },
+  {
+    "title": "Rise Space Acquires Space Perspective Accelerating a $150 Million Human Spaceflight Platform to Bring Humanity to Space",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-09T14:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261209412542/en/Rise-Space-Acquires-Space-Perspective-Accelerating-a-150-Million-Human-Spaceflight-Platform-to-Bring-Humanity-to-Space/"
+  },
+  {
+    "title": "Stone Point Credit to Acquire Majority Stake in AAM, an Insurance-Focused Asset Manager with $28 Billion in AUM",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-09T14:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261209069777/en/Stone-Point-Credit-to-Acquire-Majority-Stake-in-AAM-an-Insurance-Focused-Asset-Manager-with-28-Billion-in-AUM/"
+  },
+  {
+    "title": "Corient to Acquire $21-billion WE Family Offices, Growing Total Firm Assets to More Than $600 Billion",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-09T14:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261209034797/en/Corient-to-Acquire-21-billion-WE-Family-Offices-Growing-Total-Firm-Assets-to-More-Than-600-Billion/"
+  },
+  {
+    "title": "Arcessio Acquires Castor Technologies' Patented Manufacturability IP to Reduce Mechanical Part Costs",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-09T14:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/arcessio-acquires-castor-technologies-patented-manufacturability-ip-to-reduce-mechanical-part-costs-302961076.html",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "Arcessio",
+    "target": "Castor Technologies",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition incorporates Castor Technologies' patented engineering algorithms and manufacturability software into Arcessio's AI-powered platform. This integration aims to help manufacturers identify design efficiencies, consolidate parts, and lower production costs by evaluating designs against real manufacturing constraints."
+  },
+  {
+    "title": "Aprio Expands Its Aerospace, Defense, Government & Space Powerhouse with Acquisition of Fairmont Consulting Group LLC",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-09T14:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/aprio-expands-its-aerospace-defense-government--space-powerhouse-with-acquisition-of-fairmont-consulting-group-llc-302961537.html"
+  },
+  {
+    "title": "AppDirect Acquires Vatic Outsourcing, Expanding Consulting Services Portfolio",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-09T14:05:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261208121963/en/AppDirect-Acquires-Vatic-Outsourcing-Expanding-Consulting-Services-Portfolio/"
+  },
+  {
+    "title": "Investment Group Led by Sandlot Partners and Including Nu Skin Founders to Acquire Nu Skin Enterprises",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-09T14:23:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261209588949/en/Investment-Group-Led-by-Sandlot-Partners-and-Including-Nu-Skin-Founders-to-Acquire-Nu-Skin-Enterprises/",
+    "industry": "Consumer",
+    "country": "US",
+    "acquirer": "Sandlot Partners",
+    "target": "Nu Skin Enterprises",
+    "size_musd": 320.0,
+    "funding": "All cash",
+    "notes": "The acquisition delivers significant value to stockholders and brings in a partner who shares the company's belief in its special business model. The investors aim to build on the company's global reach and legacy by empowering its sales leaders and renewing the company's founding entrepreneurial spirit."
+  },
+  {
+    "title": "LogicMonitor Acquires Openlayer to Put Trusted AI to Work",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-09T14:25:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261209803165/en/LogicMonitor-Acquires-Openlayer-to-Put-Trusted-AI-to-Work/",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "LogicMonitor",
+    "target": "Openlayer",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition adds AI observability and governance capabilities to LogicMonitor's platform to help enterprises understand AI behavior and govern agent actions. This integration aims to help organizations maintain resilience and operational risk management as they deploy autonomous systems."
+  },
+  {
+    "title": "Helium Ventures Acquires Leen, the Unified API for Security Data",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-09T15:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/helium-ventures-acquires-leen-the-unified-api-for-security-data-302961709.html"
   }
 ]
