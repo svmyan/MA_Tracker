@@ -4351,7 +4351,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-07T09:45:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/koc-holding-signs-agreement-to-acquire-a-majority-stake-in-guntner-group-302959015.html"
+    "link": "https://www.prnewswire.com/news-releases/koc-holding-signs-agreement-to-acquire-a-majority-stake-in-guntner-group-302959015.html",
+    "industry": "Industrials",
+    "country": "Other",
+    "acquirer": "Ko\u00e7 Holding",
+    "target": "G\u00fcntner Group",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to diversify Ko\u00e7 Holding's portfolio and strengthen its international presence by entering the heat exchange and cooling technologies market. The deal positions the company to capitalize on the growing demand for AI-driven data center infrastructure and energy-efficient technologies."
   },
   {
     "title": "Organigram Global Receives Clearance from German Regulatory Authority for Organigram\u2019s Acquisition of Aurora; Boards Unanimously Recommend Shareholders Vote FOR the Transaction",
@@ -4750,7 +4757,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-08T11:30:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/resonance-consultancy-acquires-jlls-global-tourism--destination-advisory-practice-forming-north-americas-leading-destination-advisory-firm-302959810.html"
+    "link": "https://www.prnewswire.com/news-releases/resonance-consultancy-acquires-jlls-global-tourism--destination-advisory-practice-forming-north-americas-leading-destination-advisory-firm-302959810.html",
+    "industry": "Other",
+    "country": "US",
+    "acquirer": "Resonance Consultancy",
+    "target": "JLL's Global Tourism & Destination Advisory practice",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition allows Resonance to combine market feasibility and investment planning with its existing destination development and branding services. This creates a single firm capable of advising clients from initial project evaluation through to market launch and activation."
   },
   {
     "title": "Kanawha Scales &amp; Systems Acquires Computer &amp; Scale Tech Services Inc.",
@@ -5121,7 +5135,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-09T10:10:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/quest-global-acquires-torino-design-an-italy-based-mobility-design-and-engineering-company-302961868.html"
+    "link": "https://www.prnewswire.com/news-releases/quest-global-acquires-torino-design-an-italy-based-mobility-design-and-engineering-company-302961868.html",
+    "industry": "Industrials",
+    "country": "Other",
+    "acquirer": "Quest Global",
+    "target": "Torino Design",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition combines Torino Design's expertise in concept design, styling, and prototype development with Quest Global's engineering services to create a more integrated vehicle development cycle. This synergy aims to help clients create distinctive products by merging creative design with engineering feasibility from the beginning."
   },
   {
     "title": "Unosquare Acquires Next Reason to Strengthen the Identity Foundation for Enterprise AI",
@@ -5254,21 +5275,42 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-09T14:00:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261209412542/en/Rise-Space-Acquires-Space-Perspective-Accelerating-a-150-Million-Human-Spaceflight-Platform-to-Bring-Humanity-to-Space/"
+    "link": "http://www.businesswire.com/news/home/20261209412542/en/Rise-Space-Acquires-Space-Perspective-Accelerating-a-150-Million-Human-Spaceflight-Platform-to-Bring-Humanity-to-Space/",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Rise Space",
+    "target": "Space Perspective",
+    "size_musd": 150.0,
+    "funding": null,
+    "notes": "The acquisition aims to accelerate the development of a human spaceflight platform to bring humanity to space. Rationale not stated."
   },
   {
     "title": "Stone Point Credit to Acquire Majority Stake in AAM, an Insurance-Focused Asset Manager with $28 Billion in AUM",
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-09T14:00:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261209069777/en/Stone-Point-Credit-to-Acquire-Majority-Stake-in-AAM-an-Insurance-Focused-Asset-Manager-with-28-Billion-in-AUM/"
+    "link": "http://www.businesswire.com/news/home/20261209069777/en/Stone-Point-Credit-to-Acquire-Majority-Stake-in-AAM-an-Insurance-Focused-Asset-Manager-with-28-Billion-in-AUM/",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Stone Point Credit",
+    "target": "AAM",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition of a majority stake in AAM is intended to enhance Stone Point Credit's asset management capabilities in the insurance sector. The partnership aims to leverage AAM's position as an insurance-focused asset manager with $28 billion in AUM."
   },
   {
     "title": "Corient to Acquire $21-billion WE Family Offices, Growing Total Firm Assets to More Than $600 Billion",
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-09T14:00:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261209034797/en/Corient-to-Acquire-21-billion-WE-Family-Offices-Growing-Total-Firm-Assets-to-More-Than-600-Billion/"
+    "link": "http://www.businesswire.com/news/home/20261209034797/en/Corient-to-Acquire-21-billion-WE-Family-Offices-Growing-Total-Firm-Assets-to-More-Than-600-Billion/",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Corient",
+    "target": "WE Family Offices",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to enhance Corient's service offerings and scale, increasing the firm's total assets to over $600 billion. The transaction integrates WE Family Offices' $21 billion in assets to strengthen the combined firm's market position."
   },
   {
     "title": "Arcessio Acquires Castor Technologies' Patented Manufacturability IP to Reduce Mechanical Part Costs",
@@ -5296,7 +5338,14 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-09T14:05:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261208121963/en/AppDirect-Acquires-Vatic-Outsourcing-Expanding-Consulting-Services-Portfolio/"
+    "link": "http://www.businesswire.com/news/home/20261208121963/en/AppDirect-Acquires-Vatic-Outsourcing-Expanding-Consulting-Services-Portfolio/",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "AppDirect",
+    "target": "Vatic Outsourcing",
+    "size_musd": null,
+    "funding": null,
+    "notes": "This acquisition augments AppDirect's back-office capabilities by adding telecom consulting support for advisors and their business customers. It aligns with AppDirect's strategy to expand its ecosystem of expertise to help companies buy, sell, and manage technology."
   },
   {
     "title": "Investment Group Led by Sandlot Partners and Including Nu Skin Founders to Acquire Nu Skin Enterprises",
@@ -5332,5 +5381,82 @@
     "source": "PR Newswire",
     "date": "2026-12-09T15:00:00+00:00",
     "link": "https://www.prnewswire.com/news-releases/helium-ventures-acquires-leen-the-unified-api-for-security-data-302961709.html"
+  },
+  {
+    "title": "Tenaris completes acquisition of Artrom Steel Tubes in Romania",
+    "status": "CLOSED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-08T21:30:55+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/08/3417796/0/en/tenaris-completes-acquisition-of-artrom-steel-tubes-in-romania.html",
+    "industry": "Industrials",
+    "country": "Other",
+    "acquirer": "Tenaris",
+    "target": "Artrom Steel Tubes",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to strengthen Tenaris\u2019s European industrial footprint and enhance its ability to serve customers in the European industrial segment. It also expands Tenaris\u2019s longstanding industrial presence in Romania."
+  },
+  {
+    "title": "SUNation Energy, Inc. Provides Update on Pending Merger",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-08T22:36:05+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/08/3417867/0/en/sunation-energy-inc-provides-update-on-pending-merger.html"
+  },
+  {
+    "title": "Nexans to Acquire Viakable, Powering Up Its Electrification Pure Play Strategy in North America",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-09T07:40:33+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/09/3417977/0/en/nexans-to-acquire-viakable-powering-up-its-electrification-pure-play-strategy-in-north-america.html",
+    "industry": "Industrials",
+    "country": "Other",
+    "acquirer": "Nexans",
+    "target": "Viakable",
+    "size_musd": 4400.0,
+    "funding": "Cash 50%, Debt 50%",
+    "notes": "The acquisition accelerates Nexans' electrification strategy and strengthens its position in the North American market by combining complementary industrial and distribution capabilities. The deal is expected to unlock significant synergies of approximately \u20ac150 million per year."
+  },
+  {
+    "title": "The Ensign Group Announces Agreement to Acquire 38 Texas Skilled Nursing Facilities and Certain Ancillary Businesses from Cantex Continuing Care Network in $1.06 Billion Transaction",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-09T14:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/09/3418266/21305/en/the-ensign-group-announces-agreement-to-acquire-38-texas-skilled-nursing-facilities-and-certain-ancillary-businesses-from-cantex-continuing-care-network-in-1-06-billion-transaction.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "The Ensign Group",
+    "target": "Cantex Continuing Care Network",
+    "size_musd": 1060.0,
+    "funding": "Cash 33%, Debt 67%",
+    "notes": "This acquisition adds 38 skilled nursing facilities in premier Texas markets to the acquirer's portfolio. The company plans to apply its operational practices to grow census and improve performance at the acquired facilities."
+  },
+  {
+    "title": "Inszone Insurance Services Acquires Green Acres Ag Insurance, Expanding Its Crop and Livestock Expertise in Western Kentucky",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-09T15:15:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261209276791/en/Inszone-Insurance-Services-Acquires-Green-Acres-Ag-Insurance-Expanding-Its-Crop-and-Livestock-Expertise-in-Western-Kentucky/",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Inszone Insurance Services",
+    "target": "Green Acres Ag Insurance, LLC",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition deepens Inszone's agricultural practice by adding specialized expertise in crop, livestock, and pasture coverage in western Kentucky. It allows the target to leverage the national platform's expanded markets, technology, and back-office resources."
+  },
+  {
+    "title": "Permanent Corp Acquires AceCo Industrial Knives",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-09T16:46:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261209736563/en/Permanent-Corp-Acquires-AceCo-Industrial-Knives/",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Permanent Corp",
+    "target": "AceCo Industrial Knives",
+    "size_musd": null,
+    "funding": null,
+    "notes": "Rationale not stated."
   }
 ]
