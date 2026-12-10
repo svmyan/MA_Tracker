@@ -5499,7 +5499,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-09T17:15:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/new-state-capital-partners-acquires-access-unlocking-new-chapter-of-growth-302962225.html"
+    "link": "https://www.prnewswire.com/news-releases/new-state-capital-partners-acquires-access-unlocking-new-chapter-of-growth-302962225.html",
+    "industry": "Other",
+    "country": "US",
+    "acquirer": "New State Capital Partners",
+    "target": "Access",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The partnership aims to support the company's continued growth, creative capabilities, and investment in its people. It also seeks to help the business pursue new destinations and advance technology to improve operational efficiency."
   },
   {
     "title": "Restoration Alliance Expands into Arizona with Acquisition of ServiceMaster Restoration by ORC",
@@ -5625,49 +5632,98 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-09T21:13:27+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/09/3418733/0/en/carriage-services-announces-acquisition-of-trahan-family-funeral-homes-in-pensacola-and-milton-florida.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/09/3418733/0/en/carriage-services-announces-acquisition-of-trahan-family-funeral-homes-in-pensacola-and-milton-florida.html",
+    "industry": "Consumer",
+    "country": "US",
+    "acquirer": "Carriage Services",
+    "target": "Trahan Family Funeral Homes",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands the company's presence in the Florida Panhandle and reflects a strategy of growing in attractive markets with well-regarded businesses."
   },
   {
     "title": "Black Forest Labs Acquires mimic robotics To Unite Frontier AI Research And Real-World Robot Deployment",
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-10T08:00:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment.html",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "Black Forest Labs",
+    "target": "mimic robotics",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition unites Black Forest Labs' frontier AI world models with mimic's robot learning research and hardware to build advanced robot-learning systems. The combined entity aims to develop general-purpose robotics foundation models and adaptable robots for industrial deployment."
   },
   {
     "title": "Factorial acquires Kenjo and Agyn to bring AI to German industry and launches the Factorial AI Lab",
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-10T08:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/factorial-acquires-kenjo-and-agyn-to-bring-ai-to-german-industry-and-launches-the-factorial-ai-lab-302962441.html"
+    "link": "https://www.prnewswire.com/news-releases/factorial-acquires-kenjo-and-agyn-to-bring-ai-to-german-industry-and-launches-the-factorial-ai-lab-302962441.html",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "Factorial",
+    "target": "Kenjo",
+    "size_musd": null,
+    "funding": null,
+    "notes": "Factorial acquired Kenjo to strengthen its HR software offerings for industrial companies with frontline workforces, particularly in Germany. This acquisition complements Factorial's existing platform and allows it to bring AI-driven solutions to repetitive HR and operations tasks."
   },
   {
     "title": "Ryan Expands European Presence with Acquisition of Leading German Indirect Tax Firm KMLZ",
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-10T08:20:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261210031836/en/Ryan-Expands-European-Presence-with-Acquisition-of-Leading-German-Indirect-Tax-Firm-KMLZ/"
+    "link": "http://www.businesswire.com/news/home/20261210031836/en/Ryan-Expands-European-Presence-with-Acquisition-of-Leading-German-Indirect-Tax-Firm-KMLZ/",
+    "industry": "Other",
+    "country": "Other",
+    "acquirer": "Ryan",
+    "target": "KMLZ",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition establishes Ryan's presence in Germany and expands its reach across continental Europe. It also strengthens the company's indirect tax capabilities to better serve multinational clients."
   },
   {
     "title": "BearingPoint strengthens Microsoft capabilities with acquisition of UK consultancy Crimson",
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-10T09:00:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261210299705/en/BearingPoint-strengthens-Microsoft-capabilities-with-acquisition-of-UK-consultancy-Crimson/"
+    "link": "http://www.businesswire.com/news/home/20261210299705/en/BearingPoint-strengthens-Microsoft-capabilities-with-acquisition-of-UK-consultancy-Crimson/",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "BearingPoint",
+    "target": "Crimson",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition strengthens BearingPoint's Microsoft business in the UK and Europe by adding specialist delivery capabilities and expertise in key public-impact sectors. It combines Crimson's specialist Microsoft delivery with BearingPoint's global scale to support clients across strategy, transformation design, and technology implementation."
   },
   {
     "title": "Bristol Myers Squibb to Acquire Halia Therapeutics",
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-10T11:00:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261209465626/en/Bristol-Myers-Squibb-to-Acquire-Halia-Therapeutics/"
+    "link": "http://www.businesswire.com/news/home/20261209465626/en/Bristol-Myers-Squibb-to-Acquire-Halia-Therapeutics/",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Bristol Myers Squibb",
+    "target": "Halia Therapeutics",
+    "size_musd": 1800.0,
+    "funding": "All cash",
+    "notes": "This acquisition adds a promising clinical-stage asset to Bristol Myers Squibb's hematology pipeline and complements its internal innovation. The deal reinforces the company's commitment to developing innovative medicines for patients with serious diseases."
   },
   {
     "title": "Kingswood Capital Management Acquires Twin Rivers Foods, Combining With Soulshine Farms to Create a Leading National Platform in Value-Added Protein",
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-10T12:00:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261210062002/en/Kingswood-Capital-Management-Acquires-Twin-Rivers-Foods-Combining-With-Soulshine-Farms-to-Create-a-Leading-National-Platform-in-Value-Added-Protein/"
+    "link": "http://www.businesswire.com/news/home/20261210062002/en/Kingswood-Capital-Management-Acquires-Twin-Rivers-Foods-Combining-With-Soulshine-Farms-to-Create-a-Leading-National-Platform-in-Value-Added-Protein/",
+    "industry": "Consumer",
+    "country": "US",
+    "acquirer": "Kingswood Capital Management",
+    "target": "Twin Rivers Foods",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition combines Twin Rivers Foods with Soulshine Farms to create a leading national platform in value-added protein. This transaction leverages complementary customer bases and capabilities across six processing facilities to provide a broader product range and greater scale."
   },
   {
     "title": "Burtech Acquisition Corp. II (Nasdaq: BRKH) and Lia Invest, LLC (To Be Renamed Power Upp Holdings, LLC) Announce a Definitive Merger Agreement to Create Power Upp Inc.",
@@ -5695,21 +5751,42 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-10T13:30:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261210428246/en/ZoomInfo-Acquires-Lavender-So-Its-GTM-AI-Agents-Know-What-Earns-an-Email-Reply/"
+    "link": "http://www.businesswire.com/news/home/20261210428246/en/ZoomInfo-Acquires-Lavender-So-Its-GTM-AI-Agents-Know-What-Earns-an-Email-Reply/",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "ZoomInfo",
+    "target": "Lavender",
+    "size_musd": null,
+    "funding": null,
+    "notes": "ZoomInfo acquired Lavender to integrate its AI email intelligence models into its GTM Context Graph. This acquisition aims to help ZoomInfo\u2019s AI agents and sellers understand not just who to reach, but how to craft messages that earn recipient replies."
   },
   {
     "title": "MySize (Nasdaq: MYSZ) Signs Definitive Agreement to Acquire Guardian Autonomy Solutions, Entering Autonomous and Unmanned Systems Market",
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-10T13:30:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/mysize-nasdaq-mysz-signs-definitive-agreement-to-acquire-guardian-autonomy-solutions-entering-autonomous-and-unmanned-systems-market-302963372.html"
+    "link": "https://www.prnewswire.com/news-releases/mysize-nasdaq-mysz-signs-definitive-agreement-to-acquire-guardian-autonomy-solutions-entering-autonomous-and-unmanned-systems-market-302963372.html",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "MySize",
+    "target": "Guardian Autonomy Solutions",
+    "size_musd": null,
+    "funding": "Cash 100%",
+    "notes": "The acquisition serves as the first transaction under MySize\u2019s new defense technology strategy to build a commercialization platform for autonomous and unmanned systems. By leveraging existing technology capabilities, the company aims to accelerate commercialization while reducing upfront capital requirements."
   },
   {
     "title": "Pioneer to Acquire Champlain Bank Corporation",
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-10T13:35:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261210702607/en/Pioneer-to-Acquire-Champlain-Bank-Corporation/"
+    "link": "http://www.businesswire.com/news/home/20261210702607/en/Pioneer-to-Acquire-Champlain-Bank-Corporation/",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Pioneer Bancorp, Inc.",
+    "target": "Champlain Bank Corporation",
+    "size_musd": 63.0,
+    "funding": "All cash",
+    "notes": "This acquisition serves as a natural geographic expansion of Pioneer's footprint into the North Country of Upstate New York. The merger unites two community-focused banks while providing Champlain customers access to Pioneer's broader range of banking and financial services."
   },
   {
     "title": "TRG Acquires Hasar Mexico's Enterprise Mobility and Hardware Solutions Unit",
@@ -5723,14 +5800,28 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-10T13:57:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/trucordia-acquires-assets-of-eastern-michigan-agencies-and-three-sixty-safety-expanding-commercial-insurance-and-workplace-safety-capabilities-302962546.html"
+    "link": "https://www.prnewswire.com/news-releases/trucordia-acquires-assets-of-eastern-michigan-agencies-and-three-sixty-safety-expanding-commercial-insurance-and-workplace-safety-capabilities-302962546.html",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Trucordia",
+    "target": "Eastern Michigan Agencies and Three Sixty Safety",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition combines commercial insurance and workplace safety services to help employers manage risk, prevent injuries, and reduce workers' compensation costs. Trucordia aims to leverage its resources and national reach to support the continued growth of the acquired businesses."
   },
   {
     "title": "Citrine Investment Group Affiliate Acquires Chandler Hall Senior Living Community in Newtown, Pennsylvania",
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-10T14:02:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/citrine-investment-group-affiliate-acquires-chandler-hall-senior-living-community-in-newtown-pennsylvania-302962979.html"
+    "link": "https://www.prnewswire.com/news-releases/citrine-investment-group-affiliate-acquires-chandler-hall-senior-living-community-in-newtown-pennsylvania-302962979.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Citrine Investment Group",
+    "target": "Chandler Hall",
+    "size_musd": null,
+    "funding": null,
+    "notes": "Citrine Investment Group acquired the community to carry out a phased investment plan that includes renovating residences, upgrading dining spaces, and adding new independent living apartments. The firm aims to elevate the resident experience while preserving the quality of care and continuing to offer all existing levels of care."
   },
   {
     "title": "Blackstone Energy Transition Partners Acquires a Majority Stake in Eckart",
@@ -5758,6 +5849,34 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-10T16:25:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261210703456/en/Medvelle-the-Inventory-Concierge-Acquires-Aesthetic-Experts-a-Network-of-50-Leading-Physicians/"
+    "link": "http://www.businesswire.com/news/home/20261210703456/en/Medvelle-the-Inventory-Concierge-Acquires-Aesthetic-Experts-a-Network-of-50-Leading-Physicians/",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Medvelle",
+    "target": "Aesthetic Experts",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition allows Medvelle to integrate the clinical and business expertise of leading aesthetic physicians into its technology platform. This partnership aims to enhance Medvelle's service offerings while providing network members with advanced inventory management solutions."
+  },
+  {
+    "title": "Curaleaf Acquires Option to Purchase Treevana Remedy's Medical Cannabis License in Georgia",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-10T18:27:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/curaleaf-acquires-option-to-purchase-treevana-remedys-medical-cannabis-license-in-georgia-302963775.html"
+  },
+  {
+    "title": "GoEngineer Acquires CADWORKS",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-10T19:08:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261210304148/en/GoEngineer-Acquires-CADWORKS/",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "GoEngineer",
+    "target": "CADWORKS",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition strengthens GoEngineer's presence in the Brazilian manufacturing market and broadens its engineering, shop-floor, and manufacturing execution capabilities. It allows the combined entity to offer customers a wider portfolio of solutions and a deeper bench of technical specialists."
   }
 ]
