@@ -5625,7 +5625,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-09T21:05:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/09/3418716/0/en/j-star-holding-announces-definitive-agreement-to-acquire-houston-manufacturing-facility-for-us-5-3-million.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/09/3418716/0/en/j-star-holding-announces-definitive-agreement-to-acquire-houston-manufacturing-facility-for-us-5-3-million.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "J-Star Holding",
+    "target": null,
+    "size_musd": 5.3,
+    "funding": "Cash 30%, Debt 70%",
+    "notes": "The facility will house automated production cells for manufacturing carbon fiber airframes for drones. This acquisition aims to provide U.S. UAV companies with a reliable supply of airframes while leveraging the region's engineering workforce."
   },
   {
     "title": "Carriage Services Announces Acquisition of Trahan Family Funeral Homes in Pensacola and Milton, Florida",
@@ -5730,21 +5737,42 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-10T12:11:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261210955066/en/Burtech-Acquisition-Corp.-II-Nasdaq-BRKH-and-Lia-Invest-LLC-To-Be-Renamed-Power-Upp-Holdings-LLC-Announce-a-Definitive-Merger-Agreement-to-Create-Power-Upp-Inc./"
+    "link": "http://www.businesswire.com/news/home/20261210955066/en/Burtech-Acquisition-Corp.-II-Nasdaq-BRKH-and-Lia-Invest-LLC-To-Be-Renamed-Power-Upp-Holdings-LLC-Announce-a-Definitive-Merger-Agreement-to-Create-Power-Upp-Inc./",
+    "industry": "Energy",
+    "country": "Other",
+    "acquirer": "Burtech Acquisition Corp. II",
+    "target": "Lia Invest, LLC",
+    "size_musd": 1560.0,
+    "funding": "Stock",
+    "notes": "The merger aims to create a public power producer that combines established energy generation assets with a U.S. platform for data center power supply. This integration seeks to address the high demand for reliable power in the artificial intelligence data center economy."
   },
   {
     "title": "Bausch Health Announces Proposal to Acquire Vanda Pharmaceuticals for $7.00 Per Share in an All-Cash Transaction",
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-10T13:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/bausch-health-announces-proposal-to-acquire-vanda-pharmaceuticals-for-7-00-per-share-in-an-all-cash-transaction-302962703.html"
+    "link": "https://www.prnewswire.com/news-releases/bausch-health-announces-proposal-to-acquire-vanda-pharmaceuticals-for-7-00-per-share-in-an-all-cash-transaction-302962703.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Bausch Health",
+    "target": "Vanda Pharmaceuticals",
+    "size_musd": null,
+    "funding": "All cash",
+    "notes": "Bausch Health aims to leverage its commercial infrastructure to maximize the potential of Vanda's pipeline, specifically the BYSANTI launch. The acquisition is intended to de-risk Vanda's investment for shareholders and provide immediate value while addressing execution and funding challenges."
   },
   {
     "title": "Mesh Acquires Aurex to Connect Stablecoins and Pix in Brazil",
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-10T13:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/mesh-acquires-aurex-to-connect-stablecoins-and-pix-in-brazil-302961030.html"
+    "link": "https://www.prnewswire.com/news-releases/mesh-acquires-aurex-to-connect-stablecoins-and-pix-in-brazil-302961030.html",
+    "industry": "Financials",
+    "country": "Other",
+    "acquirer": "Mesh",
+    "target": "Aurex",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition establishes an onshore presence for Mesh in Brazil to connect stablecoins with local payment infrastructure. It aims to enable seamless money movement between stablecoins and Pix for users and businesses."
   },
   {
     "title": "ZoomInfo Acquires Lavender So Its GTM AI Agents Know What Earns an Email Reply",
@@ -5842,7 +5870,14 @@
     "status": "CLOSED",
     "source": "PR Newswire",
     "date": "2026-12-10T15:55:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/alimentation-couche-tard-completes-acquisition-of-controlling-stake-in-abka-group-302963594.html"
+    "link": "https://www.prnewswire.com/news-releases/alimentation-couche-tard-completes-acquisition-of-controlling-stake-in-abka-group-302963594.html",
+    "industry": "Consumer",
+    "country": "Other",
+    "acquirer": "Alimentation Couche-Tard",
+    "target": "\u017babka Group",
+    "size_musd": null,
+    "funding": "Cash and Debt",
+    "notes": "The acquisition strengthens the acquirer's position in Europe and advances its growth strategy by combining two complementary convenience retail businesses. The companies aim to learn from one another's strengths in areas such as food, digital engagement, and supply chain."
   },
   {
     "title": "Medvelle, the Inventory Concierge, Acquires Aesthetic Experts, a Network of 50 Leading Physicians",
@@ -5878,5 +5913,12 @@
     "size_musd": null,
     "funding": null,
     "notes": "The acquisition strengthens GoEngineer's presence in the Brazilian manufacturing market and broadens its engineering, shop-floor, and manufacturing execution capabilities. It allows the combined entity to offer customers a wider portfolio of solutions and a deeper bench of technical specialists."
+  },
+  {
+    "title": "Future Standard Announces Proposed Merger of FS Credit Opportunities Corp. and FS Specialty Lending Fund",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-10T21:15:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/future-standard-announces-proposed-merger-of-fs-credit-opportunities-corp-and-fs-specialty-lending-fund-302963912.html"
   }
 ]
