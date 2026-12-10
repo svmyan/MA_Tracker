@@ -5590,6 +5590,27 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-09T22:43:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/maroone-usa-acquires-freeway-ford-302962566.html"
+    "link": "https://www.prnewswire.com/news-releases/maroone-usa-acquires-freeway-ford-302962566.html",
+    "industry": "Consumer",
+    "country": "US",
+    "acquirer": "Maroone USA",
+    "target": "Freeway Ford",
+    "size_musd": null,
+    "funding": null,
+    "notes": "Adding a second Ford dealership on the Front Range is described as a natural next step for the group's growth. The acquisition aligns with the company's culture and builds upon the existing portfolio in the Colorado market."
+  },
+  {
+    "title": "Consertus Acquires Group PMX to Expand Project and Construction Management Capabilities in the Northeast",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-10T00:27:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261209993574/en/Consertus-Acquires-Group-PMX-to-Expand-Project-and-Construction-Management-Capabilities-in-the-Northeast/",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Consertus",
+    "target": "Group PMX",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to strengthen Consertus' presence in the Northeast and expand its project and construction management capabilities. It combines Group PMX's expertise in risk management and capital program delivery with Consertus' integrated advisory and digital solutions."
   }
 ]
