@@ -5233,7 +5233,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-09T13:10:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/medallion-acquires-a5-healthcare-launches-a-national-delegated-network-302961190.html"
+    "link": "https://www.prnewswire.com/news-releases/medallion-acquires-a5-healthcare-launches-a-national-delegated-network-302961190.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Medallion",
+    "target": "A5 Healthcare",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition enables Medallion to launch a national delegated credentialing network by integrating the Primoris Credentialing Network, which A5 Healthcare owns. This allows healthcare organizations to enroll providers with payers in weeks rather than months."
   },
   {
     "title": "AdTech Holding Acquires Angle Agency, Expands into Apple Ads",
@@ -5555,7 +5562,14 @@
     "status": "CLOSED",
     "source": "Business Wire",
     "date": "2026-12-09T22:00:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261209709878/en/Hayward-Completes-Acquisition-of-HydroWorx-Expanding-Commercial-Pool-Portfolio-into-Hydrotherapy-and-Aquatic-Rehabilitation/"
+    "link": "http://www.businesswire.com/news/home/20261209709878/en/Hayward-Completes-Acquisition-of-HydroWorx-Expanding-Commercial-Pool-Portfolio-into-Hydrotherapy-and-Aquatic-Rehabilitation/",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Hayward",
+    "target": "HydroWorx",
+    "size_musd": null,
+    "funding": "All cash",
+    "notes": "This acquisition advances Hayward's strategy to expand its commercial product portfolio and capitalize on growth opportunities in the health and wellness market. The company aims to combine HydroWorx's products with its own technology, sales, and service capabilities to offer comprehensive solutions."
   },
   {
     "title": "CK Holdings Group Seeks Approval to Acquire Gill Ranch Natural Gas Storage Facility to Provide Long-Term Stability",
@@ -5570,5 +5584,12 @@
     "size_musd": null,
     "funding": null,
     "notes": "The acquisition seeks to provide long-term stability for the Gill Ranch Natural Gas Storage Facility. Rationale not stated beyond this goal."
+  },
+  {
+    "title": "Maroone USA acquires Freeway Ford",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-09T22:43:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/maroone-usa-acquires-freeway-ford-302962566.html"
   }
 ]
