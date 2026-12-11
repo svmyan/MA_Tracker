@@ -4953,7 +4953,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-08T14:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/seal-shield-acquires-uv360-and-steribin-establishing-the-most-comprehensive-uv-c-disinfection-patent-portfolio-302958326.html"
+    "link": "https://www.prnewswire.com/news-releases/seal-shield-acquires-uv360-and-steribin-establishing-the-most-comprehensive-uv-c-disinfection-patent-portfolio-302958326.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Seal Shield",
+    "target": "UV360 and Steribin",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisitions strengthen Seal Shield's UV-C patent portfolio and suite of hygienic healthcare solutions designed to combat hospital-acquired infections. Additionally, the acquisition of Steribin supports the expansion of the company's government business with industrial UV-C solutions."
   },
   {
     "title": "Beach House Group Acquires Majority Stake in Australian Sunscreen Brand Standard Procedure",
@@ -5912,7 +5919,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-10T18:27:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/curaleaf-acquires-option-to-purchase-treevana-remedys-medical-cannabis-license-in-georgia-302963775.html"
+    "link": "https://www.prnewswire.com/news-releases/curaleaf-acquires-option-to-purchase-treevana-remedys-medical-cannabis-license-in-georgia-302963775.html",
+    "industry": "Consumer",
+    "country": "US",
+    "acquirer": "Curaleaf",
+    "target": "Treevana Remedy",
+    "size_musd": 60.0,
+    "funding": "Cash 50%, Notes 50%",
+    "notes": "The transaction allows Curaleaf to establish a presence in the emerging Georgia medical cannabis market and serve its growing patient population. This acquisition aligns with the company's strategy to apply its operating experience in markets with long-term potential."
   },
   {
     "title": "GoEngineer Acquires CADWORKS",
