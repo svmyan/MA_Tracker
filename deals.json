@@ -5996,21 +5996,42 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-11T11:00:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261211717131/en/PRO-SET-Formulated-Resin-Systems-Expands-into-Asia-Pacific-with-Acquisition-of-ATL-Composites-and-Adhesive-Technologies/"
+    "link": "http://www.businesswire.com/news/home/20261211717131/en/PRO-SET-Formulated-Resin-Systems-Expands-into-Asia-Pacific-with-Acquisition-of-ATL-Composites-and-Adhesive-Technologies/",
+    "industry": "Materials",
+    "country": "Other",
+    "acquirer": "PRO-SET Formulated Resin Systems LLC",
+    "target": "ATL Composites and Adhesive Technologies",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands the company's global footprint into the Asia-Pacific region and strengthens its platform for coatings, adhesives, sealants, and composite resins. It aims to provide customers with access to the resources of a global group while maintaining local expertise and service."
   },
   {
     "title": "Strawberry Fields REIT Announces Acquisition of Skilled Nursing Facility in Indiana",
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-11T11:06:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/11/3419800/0/en/strawberry-fields-reit-announces-acquisition-of-skilled-nursing-facility-in-indiana.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/11/3419800/0/en/strawberry-fields-reit-announces-acquisition-of-skilled-nursing-facility-in-indiana.html",
+    "industry": "Real Estate",
+    "country": "US",
+    "acquirer": "Strawberry Fields REIT",
+    "target": null,
+    "size_musd": 15.0,
+    "funding": "Cash 93.3%, Stock 6.7%",
+    "notes": "The acquisition increases the company's annual rents by $1.5 million. The facility is leased to an existing tenant, reinforcing the company's confidence in the regulatory and operating environment of Indiana."
   },
   {
     "title": "Artiva Biotherapeutics and Pinnacle Medicines Announce Merger Agreement to Advance a Pipeline of Oral Macrocyclic Peptide Medicines for Chronic Diseases",
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-11T11:30:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/11/3419805/0/en/artiva-biotherapeutics-and-pinnacle-medicines-announce-merger-agreement-to-advance-a-pipeline-of-oral-macrocyclic-peptide-medicines-for-chronic-diseases.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/11/3419805/0/en/artiva-biotherapeutics-and-pinnacle-medicines-announce-merger-agreement-to-advance-a-pipeline-of-oral-macrocyclic-peptide-medicines-for-chronic-diseases.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Artiva Biotherapeutics",
+    "target": "Pinnacle Medicines",
+    "size_musd": null,
+    "funding": "All stock",
+    "notes": "The companies are merging to focus on advancing Pinnacle\u2019s pipeline of oral macrocyclic peptide medicines designed to deliver biologic-level activity with the convenience of oral dosing. The combined company aims to unlock the potential of its platform across a broad pipeline of oral peptide programs."
   },
   {
     "title": "Arthur J. Gallagher & Co. Acquires Robins Row Insurance Holdings",
@@ -6101,13 +6122,62 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-11T14:30:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/norton-packaging-to-merge-with-mm-industries-302964611.html"
+    "link": "https://www.prnewswire.com/news-releases/norton-packaging-to-merge-with-mm-industries-302964611.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Norton Packaging",
+    "target": "M&M Industries",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The merger aims to create a North American rigid plastic packaging platform with a broader product offering and expanded geographic footprint. It seeks to drive operational efficiencies and leverage complementary products and manufacturing capabilities to support long-term growth."
   },
   {
     "title": "Journey Financial Group, Inc. Completes Acquisition of Lone Star Bank",
     "status": "CLOSED",
     "source": "Business Wire",
     "date": "2026-12-11T14:45:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261211094820/en/Journey-Financial-Group-Inc.-Completes-Acquisition-of-Lone-Star-Bank/"
+    "link": "http://www.businesswire.com/news/home/20261211094820/en/Journey-Financial-Group-Inc.-Completes-Acquisition-of-Lone-Star-Bank/",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Journey Financial Group, Inc.",
+    "target": "Lone Star Bank",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to leverage Lone Star's strong foundation to deepen existing relationships and forge new ones, creating a leading community bank in Houston. Additionally, the partnership will enable the bank to continue serving customer needs with greater capital resources and relationships."
+  },
+  {
+    "title": "ISS Recommends Shareholders Vote \u201cFOR\u201d the Proposed Acquisition of Varonis by Proofpoint",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-11T14:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/11/3419929/33473/en/iss-recommends-shareholders-vote-for-the-proposed-acquisition-of-varonis-by-proofpoint.html",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Proofpoint",
+    "target": "Varonis",
+    "size_musd": null,
+    "funding": "All cash",
+    "notes": "The transaction provides shareholders with premium, certain, and immediate value following a comprehensive and competitive process. The acquisition is intended to deliver value by combining the companies after extensive strategic review and negotiations."
+  },
+  {
+    "title": "BLP Acquires Long-Term Fully Leased Acquisition in Broward County, FL",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-11T14:13:50+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/11/3419948/0/en/blp-acquires-long-term-fully-leased-acquisition-in-broward-county-fl.html"
+  },
+  {
+    "title": "Oura Completes Acquisition of Counsel Health",
+    "status": "CLOSED",
+    "source": "Business Wire",
+    "date": "2026-12-11T17:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261211979296/en/Oura-Completes-Acquisition-of-Counsel-Health/",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Oura",
+    "target": "Counsel Health",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to bridge the gap between health insights and clinical care by integrating Counsel\u2019s AI-native primary care model with Oura\u2019s platform. This partnership is expected to deepen member engagement, improve retention, and increase membership value."
   }
 ]
