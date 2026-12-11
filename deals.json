@@ -5961,7 +5961,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-10T21:27:07+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/10/3419648/0/en/passport-global-a-global-e-company-extends-its-capabilities-and-footprint-to-the-uk-and-eu-with-acquisition-of-uk-based-cross-border-delivery-company-starlinks-global.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/10/3419648/0/en/passport-global-a-global-e-company-extends-its-capabilities-and-footprint-to-the-uk-and-eu-with-acquisition-of-uk-based-cross-border-delivery-company-starlinks-global.html",
+    "industry": "Industrials",
+    "country": "Other",
+    "acquirer": "Passport Global",
+    "target": "Starlinks Global",
+    "size_musd": null,
+    "funding": "All cash",
+    "notes": "The acquisition will enhance Passport Global's UK and EU outbound standard logistics offering and extend non-MoR services to merchants in these regions. The combined solution aims to provide Global-e merchants with an enhanced suite of standard logistics solutions and value-added services."
   },
   {
     "title": "Intermex Granted Temporary Restraining Order by Delaware Court of Chancery in Merger Transaction Suit Against The Western Union Company",
@@ -6031,7 +6038,14 @@
     "status": "CLOSED",
     "source": "PR Newswire",
     "date": "2026-12-11T13:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/genierx-completes-acquisition-of-omnicare-302964095.html"
+    "link": "https://www.prnewswire.com/news-releases/genierx-completes-acquisition-of-omnicare-302964095.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "GenieRx",
+    "target": "Omnicare",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to ensure continuity and reliability for pharmacy services in the long-term care industry. GenieRx intends to invest in the company's people and capabilities to strengthen its position as a leading provider of care."
   },
   {
     "title": "Agilysys To Acquire Kappture POS UK To Broaden Global Market Opportunity In Sports and Entertainment",
@@ -6081,5 +6095,19 @@
     "size_musd": null,
     "funding": null,
     "notes": "The acquisition aims to consolidate insurance distribution in Latin America and establish a top 10 insurance broker in Mexico. This strategic expansion provides the combined entity with enhanced market access, technology, and specialized expertise while maintaining personal client attention."
+  },
+  {
+    "title": "Norton Packaging to Merge with M&M Industries",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-11T14:30:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/norton-packaging-to-merge-with-mm-industries-302964611.html"
+  },
+  {
+    "title": "Journey Financial Group, Inc. Completes Acquisition of Lone Star Bank",
+    "status": "CLOSED",
+    "source": "Business Wire",
+    "date": "2026-12-11T14:45:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261211094820/en/Journey-Financial-Group-Inc.-Completes-Acquisition-of-Lone-Star-Bank/"
   }
 ]
