@@ -6073,7 +6073,14 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-11T13:05:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261211852503/en/Agilysys-To-Acquire-Kappture-POS-UK-To-Broaden-Global-Market-Opportunity-In-Sports-and-Entertainment/"
+    "link": "http://www.businesswire.com/news/home/20261211852503/en/Agilysys-To-Acquire-Kappture-POS-UK-To-Broaden-Global-Market-Opportunity-In-Sports-and-Entertainment/",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "Agilysys",
+    "target": "Kappture",
+    "size_musd": null,
+    "funding": "All cash",
+    "notes": "The acquisition is intended to expand Agilysys's presence in the global sports and entertainment market by leveraging Kappture's purpose-built technology and European operations. It aims to create new growth opportunities by serving professional sports organizations, arenas, and other live-event venues."
   },
   {
     "title": "TRWD Successfully Completes Acquisition of Cybersecurity Firm Amid Growing Global Cyber Threats",
@@ -6164,7 +6171,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-11T14:13:50+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/11/3419948/0/en/blp-acquires-long-term-fully-leased-acquisition-in-broward-county-fl.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/11/3419948/0/en/blp-acquires-long-term-fully-leased-acquisition-in-broward-county-fl.html",
+    "industry": "Real Estate",
+    "country": "US",
+    "acquirer": "BLP",
+    "target": "South Florida Distribution Center \u2013 Building B",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition adds a high-quality, fully leased distribution facility to BLP\u2019s South Florida portfolio. The firm aims to deepen its presence in the supply-constrained market by acquiring infill, Class-A assets capable of meeting tenant demand."
   },
   {
     "title": "Oura Completes Acquisition of Counsel Health",
@@ -6199,6 +6213,34 @@
     "status": "CLOSED",
     "source": "GlobeNewswire",
     "date": "2026-12-11T19:05:47+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/11/3420222/0/en/avere-therapeutics-completes-closing-of-merger-with-nextcure-inc-and-previously-announced-private-placements-totaling-820-million.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/11/3420222/0/en/avere-therapeutics-completes-closing-of-merger-with-nextcure-inc-and-previously-announced-private-placements-totaling-820-million.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Avere Therapeutics",
+    "target": "NextCure, Inc.",
+    "size_musd": 820.0,
+    "funding": "Private placements",
+    "notes": "The merger allows the combined company to advance its lead asset, an oral IL-23 receptor antagonist, into Phase 2 clinical trials for inflammatory diseases. The deal is supported by a strong financial position to fund operating plans through 2029."
+  },
+  {
+    "title": "Independent Proxy Advisor ISS Supports the Issuance of Shares for the Merger of Saba Capital Income &amp; Opportunities Fund (BRW) and Saba Capital Income &amp; Opportunities Fund II (SABA)",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-11T19:45:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261211132728/en/Independent-Proxy-Advisor-ISS-Supports-the-Issuance-of-Shares-for-the-Merger-of-Saba-Capital-Income-Opportunities-Fund-BRW-and-Saba-Capital-Income-Opportunities-Fund-II-SABA/",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Saba Capital Income & Opportunities Fund",
+    "target": "Saba Capital Income & Opportunities Fund II",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The merger is intended to combine the funds, with ISS supporting the issuance of shares for the transaction. Rationale not stated."
+  },
+  {
+    "title": "Kaixin Holdings Announces Acquisition of Shizong County Yida Natural Gas Co., Ltd.",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-11T21:01:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/11/3420246/0/en/kaixin-holdings-announces-acquisition-of-shizong-county-yida-natural-gas-co-ltd.html"
   }
 ]
