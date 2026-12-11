@@ -5975,7 +5975,14 @@
     "status": "CLOSED",
     "source": "GlobeNewswire",
     "date": "2026-12-11T00:24:20+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/11/3419708/11167/en/franklin-electric-completes-acquisition-of-challenge-pumps.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/11/3419708/11167/en/franklin-electric-completes-acquisition-of-challenge-pumps.html",
+    "industry": "Industrials",
+    "country": "Other",
+    "acquirer": "Franklin Electric",
+    "target": "Challenge Pumps",
+    "size_musd": 170.0,
+    "funding": null,
+    "notes": "The acquisition strengthens Franklin Electric's mineral extraction platform and expands its presence in mission-critical mine water-management applications. It also adds specialized mine dewatering technology and increases recurring aftermarket revenue."
   },
   {
     "title": "PRO-SET Formulated Resin Systems Expands into Asia-Pacific with Acquisition of ATL Composites and Adhesive Technologies",
@@ -6004,5 +6011,75 @@
     "source": "PR Newswire",
     "date": "2026-12-11T11:45:00+00:00",
     "link": "https://www.prnewswire.com/news-releases/arthur-j-gallagher--co-acquires-robins-row-insurance-holdings-302962420.html"
+  },
+  {
+    "title": "OceanaGold Closes Acquisition of Ausgold",
+    "status": "CLOSED",
+    "source": "PR Newswire",
+    "date": "2026-12-11T12:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/oceanagold-closes-acquisition-of-ausgold-885310828.html",
+    "industry": "Materials",
+    "country": "Other",
+    "acquirer": "OceanaGold",
+    "target": "Ausgold",
+    "size_musd": 129.0,
+    "funding": "Stock and cash",
+    "notes": "The acquisition adds a fifth asset, the Katanning Gold Project, to OceanaGold's portfolio. The company intends to advance the project through drilling, optimization, and construction toward first gold production in 2029."
+  },
+  {
+    "title": "GenieRx Completes Acquisition of Omnicare",
+    "status": "CLOSED",
+    "source": "PR Newswire",
+    "date": "2026-12-11T13:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/genierx-completes-acquisition-of-omnicare-302964095.html"
+  },
+  {
+    "title": "Agilysys To Acquire Kappture POS UK To Broaden Global Market Opportunity In Sports and Entertainment",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-11T13:05:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261211852503/en/Agilysys-To-Acquire-Kappture-POS-UK-To-Broaden-Global-Market-Opportunity-In-Sports-and-Entertainment/"
+  },
+  {
+    "title": "TRWD Successfully Completes Acquisition of Cybersecurity Firm Amid Growing Global Cyber Threats",
+    "status": "CLOSED",
+    "source": "Business Wire",
+    "date": "2026-12-11T13:30:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261211194099/en/TRWD-Successfully-Completes-Acquisition-of-Cybersecurity-Firm-Amid-Growing-Global-Cyber-Threats/",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Tradewinds Universal",
+    "target": "AIO Solutions",
+    "size_musd": null,
+    "funding": "Stock",
+    "notes": "The company acquired AIO Solutions to enter the cybersecurity sector and integrate these capabilities into its energy initiatives. This acquisition serves to address growing global cyber threats while allowing the company to pursue independent commercial opportunities."
+  },
+  {
+    "title": "Sun Pharma Completes Acquisition of Organon, Creating a Top 25 Global Pharmaceutical Company",
+    "status": "CLOSED",
+    "source": "PR Newswire",
+    "date": "2026-12-11T13:57:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/sun-pharma-completes-acquisition-of-organon-creating-a-top-25-global-pharmaceutical-company-302964592.html"
+  },
+  {
+    "title": "WJ Group acquires Stormtec and takes the Stormtec name across Canada",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-11T14:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/wj-group-acquires-stormtec-and-takes-the-stormtec-name-across-canada-302964092.html"
+  },
+  {
+    "title": "Grupo ilao Acquires Seven Leading Insurance Brokers in Mexico, Becoming a Top 10 Broker in the Country",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-11T14:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/grupo-ilao-acquires-seven-leading-insurance-brokers-in-mexico-becoming-a-top-10-broker-in-the-country-302963982.html",
+    "industry": "Financials",
+    "country": "Other",
+    "acquirer": "Grupo ilao",
+    "target": "Seven insurance brokers",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to consolidate insurance distribution in Latin America and establish a top 10 insurance broker in Mexico. This strategic expansion provides the combined entity with enhanced market access, technology, and specialized expertise while maintaining personal client attention."
   }
 ]
