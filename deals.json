@@ -6101,7 +6101,14 @@
     "status": "CLOSED",
     "source": "PR Newswire",
     "date": "2026-12-11T13:57:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/sun-pharma-completes-acquisition-of-organon-creating-a-top-25-global-pharmaceutical-company-302964592.html"
+    "link": "https://www.prnewswire.com/news-releases/sun-pharma-completes-acquisition-of-organon-creating-a-top-25-global-pharmaceutical-company-302964592.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Sun Pharma",
+    "target": "Organon",
+    "size_musd": null,
+    "funding": "All cash",
+    "notes": "The acquisition combines complementary skills and capabilities to solve unmet healthcare needs and grow businesses. The deal aims to leverage global commercial platforms and create a top 25 global pharmaceutical company."
   },
   {
     "title": "WJ Group acquires Stormtec and takes the Stormtec name across Canada",
