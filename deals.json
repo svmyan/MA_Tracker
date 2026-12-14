@@ -5975,7 +5975,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-10T21:30:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/10/3419652/0/en/intermex-granted-temporary-restraining-order-by-delaware-court-of-chancery-in-merger-transaction-suit-against-the-western-union-company.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/10/3419652/0/en/intermex-granted-temporary-restraining-order-by-delaware-court-of-chancery-in-merger-transaction-suit-against-the-western-union-company.html",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "The Western Union Company",
+    "target": "International Money Express, Inc.",
+    "size_musd": null,
+    "funding": "All cash",
+    "notes": "Rationale not stated."
   },
   {
     "title": "Franklin Electric Completes Acquisition of Challenge Pumps",
@@ -6263,5 +6270,26 @@
     "size_musd": null,
     "funding": "All cash",
     "notes": "Rationale not stated."
+  },
+  {
+    "title": "Expro to Acquire Baker Hughes\u2019 Subsea &amp; Flexibles Businesses, Creating a New Global Leader in Integrated Offshore and Subsea Solutions",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-14T00:30:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261213101003/en/Expro-to-Acquire-Baker-Hughes%E2%80%99-Subsea-Flexibles-Businesses-Creating-a-New-Global-Leader-in-Integrated-Offshore-and-Subsea-Solutions/"
+  },
+  {
+    "title": "Solidion Technology (NASDAQ: STI) to Acquire Expion Energy's (NASDAQ: XPON) Lithium Iron Phosphate Battery Business in All-Cash Deal",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-14T09:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/solidion-technology-nasdaq-sti-to-acquire-expion-energys-nasdaq-xpon-lithium-iron-phosphate-battery-business-in-all-cash-deal-302966300.html",
+    "industry": "Energy",
+    "country": "US",
+    "acquirer": "Solidion Technology",
+    "target": "Expion Energy",
+    "size_musd": 2.0,
+    "funding": "All cash",
+    "notes": "This acquisition provides Solidion with an established commercial battery platform, including customers, distribution, and infrastructure, to support its transition from technology development to commercialization. The deal allows Expion Energy to focus on its strategic pivot into the oil and gas sector."
   }
 ]
