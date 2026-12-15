@@ -4624,7 +4624,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-07T17:18:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/graymatter-acquires-guardian-manufacturing-expanding-industrial-automation-and-aerospace-expertise-302959418.html"
+    "link": "https://www.prnewswire.com/news-releases/graymatter-acquires-guardian-manufacturing-expanding-industrial-automation-and-aerospace-expertise-302959418.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "GrayMatter",
+    "target": "Guardian Manufacturing",
+    "size_musd": null,
+    "funding": null,
+    "notes": "This acquisition strengthens GrayMatter's capabilities in the controls and engineering layer while expanding its aerospace and industrial automation expertise. The deal combines Guardian's turnkey integration services with GrayMatter's broader industrial technology platform to better serve complex enterprise operations."
   },
   {
     "title": "Boundless Bio Stockholders Approve Proposed Merger with Serapha Bio and All Related Proposals",
@@ -6276,7 +6283,14 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-14T00:30:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261213101003/en/Expro-to-Acquire-Baker-Hughes%E2%80%99-Subsea-Flexibles-Businesses-Creating-a-New-Global-Leader-in-Integrated-Offshore-and-Subsea-Solutions/"
+    "link": "http://www.businesswire.com/news/home/20261213101003/en/Expro-to-Acquire-Baker-Hughes%E2%80%99-Subsea-Flexibles-Businesses-Creating-a-New-Global-Leader-in-Integrated-Offshore-and-Subsea-Solutions/",
+    "industry": "Energy",
+    "country": "Other",
+    "acquirer": "Expro",
+    "target": "Baker Hughes\u2019 Subsea & Flexibles Businesses",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to create a global leader in integrated offshore and subsea solutions by combining the companies' complementary portfolios. The deal is expected to enhance Expro's capabilities and expand its offering in the subsea and offshore energy sectors."
   },
   {
     "title": "Solidion Technology (NASDAQ: STI) to Acquire Expion Energy's (NASDAQ: XPON) Lithium Iron Phosphate Battery Business in All-Cash Deal",
@@ -6291,5 +6305,271 @@
     "size_musd": 2.0,
     "funding": "All cash",
     "notes": "This acquisition provides Solidion with an established commercial battery platform, including customers, distribution, and infrastructure, to support its transition from technology development to commercialization. The deal allows Expion Energy to focus on its strategic pivot into the oil and gas sector."
+  },
+  {
+    "title": "IDENTOS Acquires 2Keys Corporation",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-14T11:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261214741555/en/IDENTOS-Acquires-2Keys-Corporation/",
+    "industry": "Technology",
+    "country": "CA",
+    "acquirer": "IDENTOS",
+    "target": "2Keys Corporation",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition unites the two companies to cover the full digital access lifecycle, from secure sign-in through to authorization and consent. This transaction accelerates the company's mission to secure data with sovereign technology solutions across enterprise, government, and healthcare sectors."
+  },
+  {
+    "title": "Highlander Health Acquires Lightship, Adding Clinical Trial Delivery to Its Evidence Generation Portfolio",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-14T12:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261214749295/en/Highlander-Health-Acquires-Lightship-Adding-Clinical-Trial-Delivery-to-Its-Evidence-Generation-Portfolio/",
+    "industry": "Healthcare",
+    "country": "Other",
+    "acquirer": "Highlander Health",
+    "target": "Lightship",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to add clinical trial delivery capabilities to Highlander Health's evidence generation portfolio. By combining trial delivery with longitudinal data and analytic methods, the firm intends to cut the time required to bring new therapies to patients."
+  },
+  {
+    "title": "Marcus Hotels &amp; Resorts Forms Joint Venture with PGSA Hospitality to Acquire Hotel Paseo in Palm Desert, CA",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-14T12:45:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261214493344/en/Marcus-Hotels-Resorts-Forms-Joint-Venture-with-PGSA-Hospitality-to-Acquire-Hotel-Paseo-in-Palm-Desert-CA/",
+    "industry": "Consumer",
+    "country": "US",
+    "acquirer": "Marcus Hotels & Resorts",
+    "target": "Hotel Paseo",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to extend the company's presence in Southern California and deepen its portfolio of experiential lifestyle properties. The partnership also intends to drive value through strategic reinvestments and enhanced guest experiences at the property."
+  },
+  {
+    "title": "SRX Global and CER 1236 LLC Complete Acquisition of CERo Therapeutics",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-14T13:30:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/14/3420696/0/en/srx-global-and-cer-1236-llc-complete-acquisition-of-cero-therapeutics.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "SRX Global",
+    "target": "CERo Therapeutics",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition adds a clinical-stage cellular immunotherapy program to the acquirer's portfolio of operating companies. It provides the target with a stable platform to continue advancing its lead investigational product candidate."
+  },
+  {
+    "title": "Atlanticus Announces Agreement to Acquire Axiom Bank",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-14T13:30:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/14/3420704/0/en/atlanticus-announces-agreement-to-acquire-axiom-bank.html",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Atlanticus Holdings Corporation",
+    "target": "Axiom Bancshares, Inc.",
+    "size_musd": null,
+    "funding": "All-stock",
+    "notes": "The acquisition aims to combine Atlanticus' technology and analytics infrastructure with Axiom's banking platform to expand access to a broader suite of financial services. The deal is expected to provide the combined entity with diversified funding sources and greater flexibility to support customer offerings."
+  },
+  {
+    "title": "HK Power Expands Pennsylvania Footprint with Acquisition of 27 MWdc Net Energy Metering Solar Portfolio from Prospect14",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-14T14:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/hk-power-expands-pennsylvania-footprint-with-acquisition-of-27-mwdc-net-energy-metering-solar-portfolio-from-prospect14-302966644.html"
+  },
+  {
+    "title": "DataSpring acquires Baton Health, uniting the nation's largest clinician dataset with continuous primary-source verification",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-14T14:14:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/dataspring-acquires-baton-health-uniting-the-nations-largest-clinician-dataset-with-continuous-primary-source-verification-302966066.html"
+  },
+  {
+    "title": "J.F. Lehman & Company Completes Acquisition of BNL Industries",
+    "status": "CLOSED",
+    "source": "PR Newswire",
+    "date": "2026-12-14T14:15:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/jf-lehman--company-completes-acquisition-of-bnl-industries-302965977.html"
+  },
+  {
+    "title": "Civista Bancshares, Inc. and Farmers Financial Corporation Announce Agreement for Civista to Acquire The Farmers Bank of Milton",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-14T14:15:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/civista-bancshares-inc-and-farmers-financial-corporation-announce-agreement-for-civista-to-acquire-the-farmers-bank-of-milton-302966650.html",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Civista Bancshares",
+    "target": "Farmers Financial Corporation",
+    "size_musd": 33.8,
+    "funding": "All cash",
+    "notes": "The acquisition will strengthen Civista's presence in Indiana and expand its reach into Northern Kentucky. Civista intends to bring its enhanced commercial lending platform to the target's strong markets to drive growth."
+  },
+  {
+    "title": "NeOnc CEO Acquires Final Shares from Pre-IPO Seller as NEO212 Advances Toward a Potential FDA Pathway",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-14T14:30:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/14/3420821/0/en/neonc-ceo-acquires-final-shares-from-pre-ipo-seller-as-neo212-advances-toward-a-potential-fda-pathway.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Amir Heshmatpour",
+    "target": "NeOnc Technologies Holdings",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition prevents shares from entering the public market, reducing potential selling pressure and limiting the supply available to short sellers."
+  },
+  {
+    "title": "CFRA to Acquire Ned Davis Research",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-14T15:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/cfra-to-acquire-ned-davis-research-302966643.html"
+  },
+  {
+    "title": "BGL Announces the Acquisition of Middleby Outdoor by Turnspire Capital Partners",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-14T15:23:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/bgl-announces-the-acquisition-of-middleby-outdoor-by-turnspire-capital-partners-302966703.html",
+    "industry": "Consumer",
+    "country": "US",
+    "acquirer": "Turnspire Capital Partners",
+    "target": "Middleby Outdoor",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The merger creates a global four-season consumer living business that combines premium indoor and outdoor brands. Turnspire expects the combination to strengthen retail distribution, expand international presence, and create opportunities to serve consumers year-round."
+  },
+  {
+    "title": "Functional Devices, Inc., Backed by L Squared Capital Partners, Acquires Signtex Lighting, Inc.",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-14T15:30:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261214531587/en/Functional-Devices-Inc.-Backed-by-L-Squared-Capital-Partners-Acquires-Signtex-Lighting-Inc./"
+  },
+  {
+    "title": "SAKAR INTERNATIONAL EXPANDS GLOBAL BRAND PORTFOLIO WITH ACQUISITION OF HOMEDICS, HOUSE OF MARLEY, MOTORDAYZ, REVAMP AND MORE!",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-14T15:47:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/sakar-international-expands-global-brand-portfolio-with-acquisition-of-homedics-house-of-marley-motordayz-revamp-and-more-302966741.html"
+  },
+  {
+    "title": "Vireo Growth Inc. Completes Acquisition of Planet 13 Holdings Inc.",
+    "status": "CLOSED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-14T17:02:31+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/14/3421068/0/en/vireo-growth-inc-completes-acquisition-of-planet-13-holdings-inc.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Vireo Growth Inc.",
+    "target": "Planet 13 Holdings Inc.",
+    "size_musd": null,
+    "funding": "Stock",
+    "notes": "The acquisition adds retail dispensaries and cultivation assets to expand the company's footprint in Nevada, Florida, and Illinois. The deal is intended to leverage combined operating expertise and drive performance across these markets."
+  },
+  {
+    "title": "Form Technologies to Acquire Castingpar Group, Expanding Global Aerospace & Defense Investment Casting Capabilities",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-14T18:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/form-technologies-to-acquire-castingpar-group-expanding-global-aerospace--defense-investment-casting-capabilities-302966786.html",
+    "industry": "Industrials",
+    "country": "Other",
+    "acquirer": "Form Technologies",
+    "target": "Castingpar Group",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to expand the company's European manufacturing footprint and strengthen its aerospace and defense capabilities. It combines Castingpar's titanium and steel investment casting expertise with the acquirer's global resources to better support customers with high-performance components."
+  },
+  {
+    "title": "Arbor Alliance Expands Into South Georgia Through Acquisition of Neel &amp; Son&apos;s Tree Service",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-14T18:18:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261214206100/en/Arbor-Alliance-Expands-Into-South-Georgia-Through-Acquisition-of-Neel-Sons-Tree-Service/",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Arbor Alliance",
+    "target": "Neel & Son's Tree Service",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to strengthen the company's presence in key geographic markets. The target was selected for its expertise and loyal customer base."
+  },
+  {
+    "title": "Unlikely Collaborators Acquires SIY Global Expanding Perception Box Leadership Development",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-14T19:53:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/unlikely-collaborators-acquires-siy-global-expanding-perception-box-leadership-development-302966946.html"
+  },
+  {
+    "title": "Pinnacle Mergers & Acquisitions Facilitates Sale of Oregon's Largest Volume Buick/GMC and Kia Dealerships",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-14T20:25:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/pinnacle-mergers--acquisitions-facilitates-sale-of-oregons-largest-volume-buickgmc-and-kia-dealerships-302966961.html"
+  },
+  {
+    "title": "Slate Medicines Announces Closing of Merger with Fulcrum Therapeutics and Previously Announced Concurrent $245 Million Private Placement Financing",
+    "status": "CLOSED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-14T21:05:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/14/3421183/0/en/slate-medicines-announces-closing-of-merger-with-fulcrum-therapeutics-and-previously-announced-concurrent-245-million-private-placement-financing.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Slate Medicines",
+    "target": "Fulcrum Therapeutics",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The merger combines the two companies to advance Slate's portfolio of potentially differentiated therapeutics for migraine. The combined entity aims to leverage an experienced team and capital to reach clinical milestones through 2029."
+  },
+  {
+    "title": "North Haven Private Income Fund LLC Closes Merger with North Haven Private Income Fund A LLC (the \u201cMerger\u201d)",
+    "status": "CLOSED",
+    "source": "Business Wire",
+    "date": "2026-12-14T21:05:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261214048335/en/North-Haven-Private-Income-Fund-LLC-Closes-Merger-with-North-Haven-Private-Income-Fund-A-LLC-the-%E2%80%9CMerger%E2%80%9D/"
+  },
+  {
+    "title": "Trump Media & Technology Group Shareholders Approve the Proposed Merger with TAE Technologies",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-14T22:10:54+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/14/3421223/0/en/trump-media-technology-group-shareholders-approve-the-proposed-merger-with-tae-technologies.html",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Trump Media & Technology Group",
+    "target": "TAE Technologies",
+    "size_musd": null,
+    "funding": null,
+    "notes": "Rationale not stated."
+  },
+  {
+    "title": "LegalZoom Acquires Nav to Bring Business Credit and Funding Readiness to Small Businesses",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-14T22:37:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/14/3421230/0/en/legalzoom-acquires-nav-to-bring-business-credit-and-funding-readiness-to-small-businesses.html"
+  },
+  {
+    "title": "AstraZeneca to acquire Rhythm Pharmaceuticals, expanding its rare disease platform to rare obesity",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-15T07:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/15/3421308/0/en/astrazeneca-to-acquire-rhythm-pharmaceuticals-expanding-its-rare-disease-platform-to-rare-obesity.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "AstraZeneca",
+    "target": "Rhythm Pharmaceuticals",
+    "size_musd": 10100.0,
+    "funding": "All cash",
+    "notes": "The acquisition complements AstraZeneca\u2019s rare disease platform by adding a new franchise focused on rare obesity. It expands AstraZeneca's portfolio with Rhythm's approved treatments and pipeline assets for rare melanocortin-4 receptor pathway diseases."
   }
 ]
