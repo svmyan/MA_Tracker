@@ -6129,7 +6129,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-11T14:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/wj-group-acquires-stormtec-and-takes-the-stormtec-name-across-canada-302964092.html"
+    "link": "https://www.prnewswire.com/news-releases/wj-group-acquires-stormtec-and-takes-the-stormtec-name-across-canada-302964092.html",
+    "industry": "Industrials",
+    "country": "CA",
+    "acquirer": "WJ Group",
+    "target": "Stormtec Water Management",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition combines WJ's engineered dewatering and groundwater control with Stormtec's water treatment and bypass pumping to provide a complete package for customers. It also creates a national brand in Canada to serve as a base for expansion across North America."
   },
   {
     "title": "Grupo ilao Acquires Seven Leading Insurance Brokers in Mexico, Becoming a Top 10 Broker in the Country",
@@ -6262,7 +6269,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-11T21:01:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/11/3420246/0/en/kaixin-holdings-announces-acquisition-of-shizong-county-yida-natural-gas-co-ltd.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/11/3420246/0/en/kaixin-holdings-announces-acquisition-of-shizong-county-yida-natural-gas-co-ltd.html",
+    "industry": "Energy",
+    "country": "Other",
+    "acquirer": "Kaixin Holdings",
+    "target": "Shizong County Yida Natural Gas Co., Ltd.",
+    "size_musd": 25.0,
+    "funding": "Stock",
+    "notes": "The acquisition allows Kaixin to expand its business scope into the energy and utility sectors by leveraging the target's 25-year exclusive gas distribution permit. The company expects the move to drive significant growth in revenues and margins."
   },
   {
     "title": "Perion Announces Expiration of \u201cGo-Shop\u201d Period Under Merger Agreement with Affle",
@@ -6465,7 +6479,14 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-14T15:30:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261214531587/en/Functional-Devices-Inc.-Backed-by-L-Squared-Capital-Partners-Acquires-Signtex-Lighting-Inc./"
+    "link": "http://www.businesswire.com/news/home/20261214531587/en/Functional-Devices-Inc.-Backed-by-L-Squared-Capital-Partners-Acquires-Signtex-Lighting-Inc./",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Functional Devices, Inc.",
+    "target": "Signtex Lighting, Inc.",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands the acquirer's product offerings and strengthens its position in building automation and life safety. It also aims to provide additional resources to support the target's growth through new product innovation and expanded commercial reach."
   },
   {
     "title": "SAKAR INTERNATIONAL EXPANDS GLOBAL BRAND PORTFOLIO WITH ACQUISITION OF HOMEDICS, HOUSE OF MARLEY, MOTORDAYZ, REVAMP AND MORE!",
@@ -6521,7 +6542,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-14T19:53:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/unlikely-collaborators-acquires-siy-global-expanding-perception-box-leadership-development-302966946.html"
+    "link": "https://www.prnewswire.com/news-releases/unlikely-collaborators-acquires-siy-global-expanding-perception-box-leadership-development-302966946.html",
+    "industry": "Other",
+    "country": "Other",
+    "acquirer": "Unlikely Collaborators",
+    "target": "SIY Global",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to expand the application of the Perception Box framework in leadership development. It provides SIY Global with additional resources and infrastructure to scale its emotional intelligence programs for organizations worldwide."
   },
   {
     "title": "Pinnacle Mergers & Acquisitions Facilitates Sale of Oregon's Largest Volume Buick/GMC and Kia Dealerships",
@@ -6843,14 +6871,28 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-15T19:21:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261215603237/en/R.E.-Chaix-Associates-Acquires-I.B.-Green-Associates-Adding-Over-90-Years-of-Florida-Mobile-Home-Insurance-Experience-and-Expanding-Southeast-Presence/"
+    "link": "http://www.businesswire.com/news/home/20261215603237/en/R.E.-Chaix-Associates-Acquires-I.B.-Green-Associates-Adding-Over-90-Years-of-Florida-Mobile-Home-Insurance-Experience-and-Expanding-Southeast-Presence/",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "R.E. Chaix & Associates",
+    "target": "I.B. Green & Associates",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition strengthens the acquirer's presence in the Southeast and adds expertise in mobile and manufactured home insurance. The target sought a partner to provide additional markets and technology to support its continued growth."
   },
   {
     "title": "Thompson Acquires ICS Fire Systems, Expanding Specialized Fire Protection Capabilities in New England",
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-15T20:29:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/thompson-acquires-ics-fire-systems-expanding-specialized-fire-protection-capabilities-in-new-england-302968359.html"
+    "link": "https://www.prnewswire.com/news-releases/thompson-acquires-ics-fire-systems-expanding-specialized-fire-protection-capabilities-in-new-england-302968359.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Thompson",
+    "target": "ICS Fire Systems",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to advance Thompson's national growth strategy by expanding its technical expertise and regional service capabilities across New England. It also deepens their expertise in special hazard and clean-agent suppression systems while strengthening their presence in the Greater Boston market."
   },
   {
     "title": "GulfStar Group Announces the Acquisition of Gajeske by Core & Main",
@@ -6899,7 +6941,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-15T21:28:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/briar-capital-management-acquires-232-million-summit-portfolio-956-class-a-apartments-in-lexington-and-hampton-roads-302968407.html"
+    "link": "https://www.prnewswire.com/news-releases/briar-capital-management-acquires-232-million-summit-portfolio-956-class-a-apartments-in-lexington-and-hampton-roads-302968407.html",
+    "industry": "Real Estate",
+    "country": "US",
+    "acquirer": "Briar Capital Management",
+    "target": "Summit Portfolio",
+    "size_musd": 232.0,
+    "funding": null,
+    "notes": "Briar Capital Management acquired the portfolio to secure best-in-class assets in supply-constrained markets at a discount to replacement cost. The firm aims to capitalize on favorable supply-demand fundamentals in Lexington and Hampton Roads."
   },
   {
     "title": "HomeTrust Bancshares, Inc. and Blue Ridge Bankshares, Inc. Announce Receipt of Shareholder and Regulatory Approvals for Proposed Merger and Appointment of Two New Directors",
@@ -6928,5 +6977,250 @@
     "source": "PR Newswire",
     "date": "2026-12-16T02:00:00+00:00",
     "link": "https://www.prnewswire.com/news-releases/royal-bank-of-canada-completes-acquisition-of-yarra-capital-management-302968550.html"
+  },
+  {
+    "title": "Accenture to Acquire Global Security Experts in Japan",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-16T04:45:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261215425189/en/Accenture-to-Acquire-Global-Security-Experts-in-Japan/",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "Accenture",
+    "target": "Global Security Experts Inc.",
+    "size_musd": 667.0,
+    "funding": "All cash",
+    "notes": "This acquisition aims to strengthen threat intelligence, AI capabilities, and cyber talent in Japan. It combines the target's local cybersecurity expertise with the acquirer's global reach to provide advanced, end-to-end security services to Japanese organizations."
+  },
+  {
+    "title": "Bureau Veritas Acquires a Leading Technical Due Diligence and Advisory Platform Strengthening the Renewables Stronghold",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-16T06:30:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261215036212/en/Bureau-Veritas-Acquires-a-Leading-Technical-Due-Diligence-and-Advisory-Platform-Strengthening-the-Renewables-Stronghold/",
+    "industry": "Industrials",
+    "country": "Other",
+    "acquirer": "Bureau Veritas",
+    "target": null,
+    "size_musd": null,
+    "funding": null,
+    "notes": "Bureau Veritas acquired a technical due diligence and advisory platform to strengthen its position in the renewables market. This acquisition enhances the company's service offerings in the energy transition sector."
+  },
+  {
+    "title": "AROBS signed an agreement to acquire Carl Zeiss Digital Innovation GmbH, strengthening its DACH footprint in MedTech, semiconductors, pharma and industrial manufacturing",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-16T12:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/16/3422448/0/en/arobs-signed-an-agreement-to-acquire-carl-zeiss-digital-innovation-gmbh-strengthening-its-dach-footprint-in-medtech-semiconductors-pharma-and-industrial-manufacturing.html",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "AROBS",
+    "target": "Carl Zeiss Digital Innovation GmbH",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition provides AROBS with a solid foothold in Germany and strengthens its footprint in sectors such as MedTech, semiconductors, and pharma. The deal combines AROBS' technological capabilities with industry-specific expertise from the target."
+  },
+  {
+    "title": "Harmony Biosciences To Acquire Neurelis, Establishing Commercial Epilepsy Franchise With Market-Leading Acute Seizure Therapy",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-16T12:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/16/3422465/0/en/harmony-biosciences-to-acquire-neurelis-establishing-commercial-epilepsy-franchise-with-market-leading-acute-seizure-therapy.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Harmony Biosciences",
+    "target": "Neurelis",
+    "size_musd": 585.0,
+    "funding": "All cash",
+    "notes": "The acquisition establishes a commercial epilepsy franchise by adding a market-leading seizure medication to Harmony's existing CNS portfolio. It also helps diversify Harmony's revenue and provides a foundation for future business development in epilepsy."
+  },
+  {
+    "title": "Almadex Acquires District Scale Porphyry Lithocap Project in Arizona",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-16T12:30:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/16/3422494/0/en/almadex-acquires-district-scale-porphyry-lithocap-project-in-arizona.html",
+    "industry": "Materials",
+    "country": "US",
+    "acquirer": "Almadex Minerals Ltd.",
+    "target": "Jackpot porphyry lithocap project",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition is part of the company's regional exploration program to identify new porphyry lithocap targets. The company plans to conduct further exploration, including mapping and geophysical surveys, to define drill targets for future testing."
+  },
+  {
+    "title": "Axiom GRC acquires VeraSafe, accelerating its journey to become an international leader in cybersecurity, data privacy, AI risk and compliance management",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-16T13:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/axiom-grc-acquires-verasafe-accelerating-its-journey-to-become-an-international-leader-in-cybersecurity-data-privacy-ai-risk-and-compliance-management-302968649.html",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Axiom GRC",
+    "target": "VeraSafe",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition strengthens Axiom's US presence and global proposition in data privacy, AI compliance, and cybersecurity. It enables the combined entity to offer broader end-to-end GRC capabilities and deep expertise to their respective client bases."
+  },
+  {
+    "title": "CTERA Acquires ITsMine to Extend Cyberstorage Protection to Data Theft, and Double/Triple Ransomware Extortion",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-16T13:04:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/16/3422549/0/en/ctera-acquires-itsmine-to-extend-cyberstorage-protection-to-data-theft-and-double-triple-ransomware-extortion.html"
+  },
+  {
+    "title": "AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash to Accelerate Growth of Consumer Advertising Business",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-16T13:05:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261216900641/en/AppLovin-Submits-Binding-Offer-to-Acquire-Criteo-for-27.50-Per-Share-in-Cash-to-Accelerate-Growth-of-Consumer-Advertising-Business/"
+  },
+  {
+    "title": "Sysco Completes Acquisition of Jetro Restaurant Depot",
+    "status": "CLOSED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-16T13:30:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/16/3422574/2867/en/sysco-completes-acquisition-of-jetro-restaurant-depot.html",
+    "industry": "Consumer",
+    "country": "US",
+    "acquirer": "Sysco",
+    "target": "Jetro Restaurant Depot",
+    "size_musd": 21600.0,
+    "funding": "Cash 96% and Stock 4%",
+    "notes": "The acquisition creates a leading multi-channel foodservice distribution platform by combining two complementary industry leaders. It is expected to generate $250 million in annualized net cost synergies through improved product procurement and supply chain efficiencies."
+  },
+  {
+    "title": "Cuprina (Nasdaq: CUPR) Completes Acquisition of Seven-Clinic Singapore Healthcare Group and Begins Expansion into Medical Services",
+    "status": "CLOSED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-16T13:30:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/16/3422575/0/en/cuprina-nasdaq-cupr-completes-acquisition-of-seven-clinic-singapore-healthcare-group-and-begins-expansion-into-medical-services.html"
+  },
+  {
+    "title": "Cellebrite Acquires Leading Web Intelligence Firm Vetric",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-16T13:30:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/cellebrite-acquires-leading-web-intelligence-firm-vetric-302969082.html"
+  },
+  {
+    "title": "Honey Badger Acquires Fior Data to Bring UK Identity Data Directly Into Its Risk Platform",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-16T13:37:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/honey-badger-acquires-fior-data-to-bring-uk-identity-data-directly-into-its-risk-platform-302968727.html"
+  },
+  {
+    "title": "Bel Fuse Completes Acquisition of Remaining 20% Stake in Enercon",
+    "status": "CLOSED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-16T13:50:25+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/16/3422599/0/en/bel-fuse-completes-acquisition-of-remaining-20-stake-in-enercon.html"
+  },
+  {
+    "title": "ACT Acquires Creare and ThermAvant",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-16T14:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/act-acquires-creare-and-thermavant-302968850.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Advanced Cooling Technologies",
+    "target": "Creare and ThermAvant",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisitions strengthen the acquirer's capabilities in thermal management solutions for space, defense, and industrial applications. This move positions the combined company to serve increasingly complex and mission-critical systems in a growing market."
+  },
+  {
+    "title": "Tidal Cyber Acquires Detecteam to Advance Threat-Led Defense Through AI-Assisted Detection Engineering",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-16T14:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/tidal-cyber-acquires-detecteam-to-advance-threat-led-defense-through-ai-assisted-detection-engineering-302968774.html",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "Tidal Cyber",
+    "target": "Detecteam",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to advance Tidal Cyber's Threat-Led Defense vision by integrating AI-assisted detection engineering. This technology will help security teams create, refine, and validate detection rules with reduced manual effort and expertise."
+  },
+  {
+    "title": "FORM Agrees to Acquire France-based EasyPicky to Advance Mobile Retail Execution Capabilities Globally",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-16T14:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/form-agrees-to-acquire-france-based-easypicky-to-advance-mobile-retail-execution-capabilities-globally-302969311.html"
+  },
+  {
+    "title": "Lockmasters Announces Acquisition of Mayflower",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-16T14:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/lockmasters-announces-acquisition-of-mayflower-302968654.html"
+  },
+  {
+    "title": "GA GROUP ANNOUNCES ACQUISITION OF NARDELLA & TAYLOR FIELD EXAMINATIONS",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-16T14:21:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/ga-group-announces-acquisition-of-nardella--taylor-field-examinations-302968834.html"
+  },
+  {
+    "title": "Creative Planning Acquires San Jose-Based Potentia Wealth, Expanding Integrated Wealth Management for Bay Area Families",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-16T14:33:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/creative-planning-acquires-san-jose-based-potentia-wealth-expanding-integrated-wealth-management-for-bay-area-families-302969394.html"
+  },
+  {
+    "title": "Cloudastructure to Acquire Independently Evaluated Helium Portfolio to Supply Critical Technology End Markets Including Semiconductor Manufacturing, AI, Space and Medical Technologies",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-16T15:30:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/16/3422826/0/en/cloudastructure-to-acquire-independently-evaluated-helium-portfolio-to-supply-critical-technology-end-markets-including-semiconductor-manufacturing-ai-space-and-medical-technologie.html"
+  },
+  {
+    "title": "Washington Harbour Partners Acquires Foxtrot to Scale Mission-Critical AI",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-16T15:30:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/washington-harbour-partners-acquires-foxtrot-to-scale-mission-critical-ai-302968426.html",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Washington Harbour Partners",
+    "target": "Foxtrot Professional Services",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to accelerate Foxtrot's growth and scale its AI engineering capabilities across commercial and federal markets. By leveraging Washington Harbour Partners' federal market expertise, the partnership seeks to turn operational expertise into integrated, production-ready AI systems for mission-critical operations."
+  },
+  {
+    "title": "SKF to acquire Dynamox; accelerating growth in services and AI-driven predictive maintenance",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-16T15:50:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/skf-to-acquire-dynamox-accelerating-growth-in-services-and-ai-driven-predictive-maintenance-302969482.html"
+  },
+  {
+    "title": "Objectway Completes the Acquisition of SLIB, Expanding Its Presence in Capital Markets and Strengthening Its Pan-European Position",
+    "status": "CLOSED",
+    "source": "Business Wire",
+    "date": "2026-12-16T15:53:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261216085117/en/Objectway-Completes-the-Acquisition-of-SLIB-Expanding-Its-Presence-in-Capital-Markets-and-Strengthening-Its-Pan-European-Position/",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "Objectway",
+    "target": "SLIB",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition broadens Objectway's capabilities across the financial services value chain by adding specialized expertise in capital markets such as securities processing and risk management. It also strengthens Objectway's operational footprint in France and extends its presence into the Iberian Peninsula."
+  },
+  {
+    "title": "MAJORS MANAGEMENT ANNOUNCES THE ACQUISITION OF SUMMIT DISTRIBUTING'S CONVENIENCE STORES AND WHOLESALE FUEL BUSINESS IN NEW ENGLAND",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-16T16:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/majors-management-announces-the-acquisition-of-summit-distributings-convenience-stores-and-wholesale-fuel-business-in-new-england-302968897.html"
   }
 ]
