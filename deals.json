@@ -6570,7 +6570,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-14T20:25:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/pinnacle-mergers--acquisitions-facilitates-sale-of-oregons-largest-volume-buickgmc-and-kia-dealerships-302966961.html"
+    "link": "https://www.prnewswire.com/news-releases/pinnacle-mergers--acquisitions-facilitates-sale-of-oregons-largest-volume-buickgmc-and-kia-dealerships-302966961.html",
+    "industry": "Other",
+    "country": "US",
+    "acquirer": "Gee Automotive Companies",
+    "target": "Power Buick GMC of Salem and Power Kia",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands Gee Automotive Companies' presence in Oregon and allows the buyer to represent the Buick, GMC, and Kia brands in the Salem market. The sale enables the seller to focus on opportunities outside the automotive industry."
   },
   {
     "title": "Slate Medicines Announces Closing of Merger with Fulcrum Therapeutics and Previously Announced Concurrent $245 Million Private Placement Financing",
@@ -7102,7 +7109,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-16T13:04:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/16/3422549/0/en/ctera-acquires-itsmine-to-extend-cyberstorage-protection-to-data-theft-and-double-triple-ransomware-extortion.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/16/3422549/0/en/ctera-acquires-itsmine-to-extend-cyberstorage-protection-to-data-theft-and-double-triple-ransomware-extortion.html",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "CTERA",
+    "target": "ITsMine",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition extends CTERA's Cyberstorage protection to include data theft and ransomware extortion by tracking and controlling files even after they leave the organization. It also enables secure collaboration and enhances AI safety by preventing sensitive data from being ingested by unauthorized AI tools."
   },
   {
     "title": "AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash to Accelerate Growth of Consumer Advertising Business",
@@ -7214,7 +7228,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-16T14:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/form-agrees-to-acquire-france-based-easypicky-to-advance-mobile-retail-execution-capabilities-globally-302969311.html"
+    "link": "https://www.prnewswire.com/news-releases/form-agrees-to-acquire-france-based-easypicky-to-advance-mobile-retail-execution-capabilities-globally-302969311.html",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "FORM",
+    "target": "EasyPicky",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to strengthen FORM's presence in Europe and broaden its technology offering for consumer packaged goods brands, retailers, and distributors globally. EasyPicky\u2019s AI video recognition technology will add new capabilities to FORM's existing retail execution software portfolio."
   },
   {
     "title": "Lockmasters Announces Acquisition of Mayflower",
@@ -7494,7 +7515,14 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-17T06:30:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261216069249/en/Maurel-Prom-Completion-of-the-Acquisition-of-Gran-Tierra%E2%80%99s-Assets-in-Colombia-and-Ecuador/"
+    "link": "http://www.businesswire.com/news/home/20261216069249/en/Maurel-Prom-Completion-of-the-Acquisition-of-Gran-Tierra%E2%80%99s-Assets-in-Colombia-and-Ecuador/",
+    "industry": "Energy",
+    "country": "Other",
+    "acquirer": "Maurel & Prom",
+    "target": "Gran Tierra Energy Inc.",
+    "size_musd": null,
+    "funding": "All cash",
+    "notes": "This is a transformative acquisition for M&P to expand its presence in Colombia and enter Ecuador. The company aims to realize the full potential of these high-quality assets through operational excellence and synergies."
   },
   {
     "title": "Trace One Expands Retailer and Supplier Collaboration with the Acquisition of EDI and E-Invoicing Provider @GP",
@@ -7551,5 +7579,313 @@
     "size_musd": null,
     "funding": null,
     "notes": "The acquisition secures access to precision fermentation technology to establish a stable DHA supply independent of fish oil. It also allows the companies to combine expertise in microalgae-derived DHA with product formulation and application capabilities to expand into new markets."
+  },
+  {
+    "title": "Destination XL Group Board Continues to Recommend Against the FullBeauty Merger",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-17T12:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/17/3423390/0/en/destination-xl-group-board-continues-to-recommend-against-the-fullbeauty-merger.html",
+    "industry": "Consumer",
+    "country": "US",
+    "acquirer": "FullBeauty",
+    "target": "Destination XL Group",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The DXL Board continues to recommend against the merger due to concerns over FullBeauty\u2019s indebtedness, declining business performance, and unreliable forecasts. They believe the merger would result in substantial economic dilution to DXL stockholders."
+  },
+  {
+    "title": "LeMaitre Vascular Acquires Wexler Surgical",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-17T13:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/17/3423447/10507/en/lemaitre-vascular-acquires-wexler-surgical.html"
+  },
+  {
+    "title": "ServiceNow Consultancy Naitiv Acquires MavenNext, Secures New Funding",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-17T13:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/17/3423469/0/en/servicenow-consultancy-naitiv-acquires-mavennext-secures-new-funding.html"
+  },
+  {
+    "title": "Independent Proxy Advisor ISS Supports the Merger of Saba Capital Income &amp; Opportunities Fund (BRW) and Saba Capital Income &amp; Opportunities Fund II (SABA)",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-17T13:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261217403241/en/Independent-Proxy-Advisor-ISS-Supports-the-Merger-of-Saba-Capital-Income-Opportunities-Fund-BRW-and-Saba-Capital-Income-Opportunities-Fund-II-SABA/"
+  },
+  {
+    "title": "ClearOne Provides Update on Pending Merger with Cortigent",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-17T13:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261217552424/en/ClearOne-Provides-Update-on-Pending-Merger-with-Cortigent/",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "ClearOne",
+    "target": "Cortigent",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The merger is part of ClearOne's strategy to evaluate and pursue strategic alternatives following the divestiture of its former business. The combined company intends to focus on developing targeted neurostimulation systems to enable patients to recover critical body functions."
+  },
+  {
+    "title": "F2 Strategy Acquires Olmstead Associates, Expanding Asset Management Capabilities",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-17T13:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261217653690/en/F2-Strategy-Acquires-Olmstead-Associates-Expanding-Asset-Management-Capabilities/",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "F2 Strategy",
+    "target": "Olmstead Associates",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands F2's Asset Management practice by adding expertise in technology, data management, artificial intelligence, and investment operations. This move allows the firm to broaden its capabilities and support a wider range of investment management needs."
+  },
+  {
+    "title": "Go.AI to Acquire Choji.ai, Adding AI Agent Technology and Engineering Talent to Accelerate Go.OS",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-17T13:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261217860925/en/Go.AI-to-Acquire-Choji.ai-Adding-AI-Agent-Technology-and-Engineering-Talent-to-Accelerate-Go.OS/",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "Go.AI",
+    "target": "Choji.ai",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition adds Choji.ai's agent technology and engineering team to Go.AI to accelerate the development of its AI operating system. This move aims to deliver intelligent automation to clients while reducing the operational burden on IT and engineering teams."
+  },
+  {
+    "title": "QIC realizes its investment in Renewa as La Caisse acquires the stake",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-17T13:01:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/qic-realizes-its-investment-in-renewa-as-la-caisse-acquires-the-stake-302970026.html"
+  },
+  {
+    "title": "Cetera Acquires Financial Directions Group Overseeing Approximately $580 Million in AUA, Expanding Cetera's Employee-Advisor RIA",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-17T13:05:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/cetera-acquires-financial-directions-group-overseeing-approximately-580-million-in-aua-expanding-ceteras-employee-advisor-ria-302970022.html"
+  },
+  {
+    "title": "Newmark Expands Canadian Brokerage Business with Acquisition of ENCOR Advisors",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-17T13:45:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/newmark-expands-canadian-brokerage-business-with-acquisition-of-encor-advisors-302969961.html"
+  },
+  {
+    "title": "Presidio Expands Enterprise Cybersecurity Capabilities with Acquisition of EverSec",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-17T14:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/17/3423539/0/en/presidio-expands-enterprise-cybersecurity-capabilities-with-acquisition-of-eversec.html",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Presidio",
+    "target": "EverSec",
+    "size_musd": null,
+    "funding": null,
+    "notes": "This acquisition expands Presidio's cybersecurity practice and deepens its expertise across security technologies. The deal also strengthens Presidio's relationships with enterprise clients in highly regulated industries."
+  },
+  {
+    "title": "SPX Technologies Announces Acquisition of Aries Industries",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-17T14:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/17/3423565/0/en/spx-technologies-announces-acquisition-of-aries-industries.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "SPX Technologies",
+    "target": "Aries Industries",
+    "size_musd": 61.0,
+    "funding": "All cash",
+    "notes": "The acquisition expands SPX Technologies\u2019 Location and Inspection platform with complementary underground infrastructure equipment and capabilities. It also broadens customer and channel coverage through combined dealer networks and relationships."
+  },
+  {
+    "title": "Transmit Security Acquires RainGuard AI and Launches Transmit Agentic Labs",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-17T14:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261217948272/en/Transmit-Security-Acquires-RainGuard-AI-and-Launches-Transmit-Agentic-Labs/",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "Transmit Security",
+    "target": "RainGuard AI",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to integrate RainGuard's specialized research and technology into Transmit Security's platform to enhance agent detection capabilities. This will help the company better identify and profile offensive AI agents and emerging threats to consumer-facing applications."
+  },
+  {
+    "title": "Ninety Acquires Adva Solutions to Scale AI Adoption for Small and Mid-Sized Businesses",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-17T14:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/ninety-acquires-adva-solutions-to-scale-ai-adoption-for-small-and-mid-sized-businesses-302970255.html"
+  },
+  {
+    "title": "Xplor Technologies to Acquire Golf Genius, Expanding Its Golf & Club Technology Portfolio",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-17T14:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/xplor-technologies-to-acquire-golf-genius-expanding-its-golf--club-technology-portfolio-302970678.html"
+  },
+  {
+    "title": "Pathstone Expands Texas Presence Through Acquisition of Meridian Wealth Advisors",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-17T14:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/pathstone-expands-texas-presence-through-acquisition-of-meridian-wealth-advisors-302970824.html"
+  },
+  {
+    "title": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-17T14:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "Palo Alto Networks",
+    "target": "Clutch Security",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to integrate Clutch Security's non-human identity discovery and management capabilities into Palo Alto Networks' Prisma AIRS platform. This will help enterprises identify AI agents, govern their lifecycles, and protect against shadow AI and identity-based threats."
+  },
+  {
+    "title": "Rosemont Pharmaceuticals completes acquisition of Aytu BioPharma to accelerate US expansion",
+    "status": "CLOSED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-17T14:08:11+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/17/3423598/0/en/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Rosemont Pharmaceuticals",
+    "target": "Aytu BioPharma",
+    "size_musd": null,
+    "funding": "All cash",
+    "notes": "The acquisition aims to accelerate Rosemont\u2019s US growth strategy by adding an established ADHD portfolio and an emerging major depressive disorder asset. It also strengthens Rosemont\u2019s position in the specialty pharmaceutical market by bringing together complementary portfolios and commercial capabilities."
+  },
+  {
+    "title": "Cerberus Completes Acquisition of Airbus' U.S. Space Systems Business and Becomes Republic Space",
+    "status": "CLOSED",
+    "source": "PR Newswire",
+    "date": "2026-12-17T14:30:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/cerberus-completes-acquisition-of-airbus-us-space-systems-business-and-becomes-republic-space-302970747.html"
+  },
+  {
+    "title": "UrgentIQ Acquires Cowork Health to Expand Its Occupational Medicine Offering",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-17T14:47:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/urgentiq-acquires-cowork-health-to-expand-its-occupational-medicine-offering-302970896.html"
+  },
+  {
+    "title": "BGL Announces the Acquisition of Behrens Metalware by Friedman Industries",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-17T14:48:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/bgl-announces-the-acquisition-of-behrens-metalware-by-friedman-industries-302970804.html"
+  },
+  {
+    "title": "MLG Capital Announces Acquisition of Franklin Distribution Center in Indianapolis MSA",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-17T15:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/17/3423702/0/en/mlg-capital-announces-acquisition-of-franklin-distribution-center-in-indianapolis-msa.html",
+    "industry": "Real Estate",
+    "country": "US",
+    "acquirer": "MLG Capital",
+    "target": "Franklin Distribution Center",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to create value by leasing existing vacancy and renewing tenants at market rents. The property serves as a functional industrial asset well-positioned to attract tenants due to its location and competitive rental rates."
+  },
+  {
+    "title": "Langan Acquires Airport Design Consultants, Inc",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-17T15:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/langan-acquires-airport-design-consultants-inc-302970400.html"
+  },
+  {
+    "title": "Lightspeed DMS Acquires Winboats, Strengthening Its Leadership in the Marine Industry",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-17T15:04:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/17/3423714/0/en/lightspeed-dms-acquires-winboats-strengthening-its-leadership-in-the-marine-industry.html",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Lightspeed DMS",
+    "target": "Winboats",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition combines marine-specific technology and expertise to deliver greater value to marine dealers. Lightspeed plans to use the acquisition to accelerate innovation and strengthen its leadership in the marine industry."
+  },
+  {
+    "title": "PHE, INC. EXPANDS SEXUAL WELLNESS PORTFOLIO WITH ACQUISITION OF OHMIBOD",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-17T15:07:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/phe-inc-expands-sexual-wellness-portfolio-with-acquisition-of-ohmibod-302970918.html"
+  },
+  {
+    "title": "Inszone Insurance Services Enters Minnesota with Acquisition of Empire Insurance Group",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-17T15:15:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261217673818/en/Inszone-Insurance-Services-Enters-Minnesota-with-Acquisition-of-Empire-Insurance-Group/"
+  },
+  {
+    "title": "Velocity Completes Acquisition of Toorak\u2019s Operating Platform",
+    "status": "CLOSED",
+    "source": "Business Wire",
+    "date": "2026-12-17T15:21:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261216169023/en/Velocity-Completes-Acquisition-of-Toorak%E2%80%99s-Operating-Platform/",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Velocity Financial, Inc.",
+    "target": "Toorak Capital LLC",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition increases the scale of Velocity's origination and servicing platform and broadens its product suite. It also adds a direct retail origination channel and extends the company's market reach into the United Kingdom."
+  },
+  {
+    "title": "Cherry Hill Mortgage Investment Corporation Stockholders Approve Merger With TPG Mortgage Investment Trust, Inc.",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-17T15:30:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261217719131/en/Cherry-Hill-Mortgage-Investment-Corporation-Stockholders-Approve-Merger-With-TPG-Mortgage-Investment-Trust-Inc./",
+    "industry": "Real Estate",
+    "country": "US",
+    "acquirer": "TPG Mortgage Investment Trust, Inc.",
+    "target": "Cherry Hill Mortgage Investment Corporation",
+    "size_musd": null,
+    "funding": "Stock and Cash",
+    "notes": "Rationale not stated."
+  },
+  {
+    "title": "Aramark\u2019s Avendra International Acquires Spanish-Based Coperama",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-17T15:35:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261216238575/en/Aramark%E2%80%99s-Avendra-International-Acquires-Spanish-Based-Coperama/"
+  },
+  {
+    "title": "Deloitte Acquires Thinktiv, Expanding Product and Commercial Due Diligence and Growth-Focused Strategy Capabilities",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-17T15:35:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/deloitte-acquires-thinktiv-expanding-product-and-commercial-due-diligence-and-growth-focused-strategy-capabilities-302970917.html"
+  },
+  {
+    "title": "Biocodex Acquires Spasfon\u00ae, Vogal\u00e8ne\u00ae, and Vogalib\u00ae From Teva Sant\u00e9",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-17T16:05:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261217654242/en/Biocodex-Acquires-Spasfon%C2%AE-Vogal%C3%A8ne%C2%AE-and-Vogalib%C2%AE-From-Teva-Sant%C3%A9/"
   }
 ]
