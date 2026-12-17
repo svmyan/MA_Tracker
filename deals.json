@@ -7599,7 +7599,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-17T13:00:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/17/3423447/10507/en/lemaitre-vascular-acquires-wexler-surgical.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/17/3423447/10507/en/lemaitre-vascular-acquires-wexler-surgical.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "LeMaitre Vascular",
+    "target": "Wexler Surgical",
+    "size_musd": 31.8,
+    "funding": null,
+    "notes": "The acquisition expands LeMaitre\u2019s vascular and cardiac surgery offerings. It creates a stronger platform to support surgeons and drive innovation across cardiovascular care."
   },
   {
     "title": "ServiceNow Consultancy Naitiv Acquires MavenNext, Secures New Funding",
@@ -7613,7 +7620,14 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-17T13:00:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261217403241/en/Independent-Proxy-Advisor-ISS-Supports-the-Merger-of-Saba-Capital-Income-Opportunities-Fund-BRW-and-Saba-Capital-Income-Opportunities-Fund-II-SABA/"
+    "link": "http://www.businesswire.com/news/home/20261217403241/en/Independent-Proxy-Advisor-ISS-Supports-the-Merger-of-Saba-Capital-Income-Opportunities-Fund-BRW-and-Saba-Capital-Income-Opportunities-Fund-II-SABA/",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Saba Capital Income & Opportunities Fund",
+    "target": "Saba Capital Income & Opportunities Fund II",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The merger is intended to reorganize the funds, with shareholders of the target receiving shares of the acquiring fund on a NAV-for-NAV basis. The strategy is not expected to change as a result of the transaction."
   },
   {
     "title": "ClearOne Provides Update on Pending Merger with Cortigent",
@@ -7676,7 +7690,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-17T13:45:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/newmark-expands-canadian-brokerage-business-with-acquisition-of-encor-advisors-302969961.html"
+    "link": "https://www.prnewswire.com/news-releases/newmark-expands-canadian-brokerage-business-with-acquisition-of-encor-advisors-302969961.html",
+    "industry": "Real Estate",
+    "country": "CA",
+    "acquirer": "Newmark Group, Inc.",
+    "target": "ENCOR Advisors",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition enhances Newmark's occupier services capabilities in Canada and expands its presence in the Ontario market. It combines ENCOR's tenant representation expertise and local relationships with Newmark's global platform and resources."
   },
   {
     "title": "Presidio Expands Enterprise Cybersecurity Capabilities with Acquisition of EverSec",
@@ -7732,14 +7753,28 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-17T14:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/xplor-technologies-to-acquire-golf-genius-expanding-its-golf--club-technology-portfolio-302970678.html"
+    "link": "https://www.prnewswire.com/news-releases/xplor-technologies-to-acquire-golf-genius-expanding-its-golf--club-technology-portfolio-302970678.html",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Xplor Technologies",
+    "target": "Golf Genius",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition combines Golf Genius's technology for golf operations with Xplor's club management business to help industry participants operate more efficiently. The deal aims to streamline connections between club management and golf operations while enabling Golf Genius to scale its investment in AI."
   },
   {
     "title": "Pathstone Expands Texas Presence Through Acquisition of Meridian Wealth Advisors",
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-17T14:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/pathstone-expands-texas-presence-through-acquisition-of-meridian-wealth-advisors-302970824.html"
+    "link": "https://www.prnewswire.com/news-releases/pathstone-expands-texas-presence-through-acquisition-of-meridian-wealth-advisors-302970824.html",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Pathstone",
+    "target": "Meridian Wealth Advisors",
+    "size_musd": null,
+    "funding": null,
+    "notes": "This acquisition aligns with Pathstone's strategic plan of expanding across existing geographies and capitalizing on growth opportunities in Texas. The deal combines the firms to leverage Pathstone's scale and resources while maintaining a boutique, high-touch approach for clients."
   },
   {
     "title": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
@@ -7781,7 +7816,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-17T14:47:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/urgentiq-acquires-cowork-health-to-expand-its-occupational-medicine-offering-302970896.html"
+    "link": "https://www.prnewswire.com/news-releases/urgentiq-acquires-cowork-health-to-expand-its-occupational-medicine-offering-302970896.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "UrgentIQ",
+    "target": "Cowork Health",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands UrgentIQ's platform into occupational medicine, allowing clinics to manage both urgent care and occupational medicine under one roof. The deal aims to provide urgent care operators with a modern partner that improves billing efficiency and employer communication."
   },
   {
     "title": "BGL Announces the Acquisition of Behrens Metalware by Friedman Industries",
@@ -7837,7 +7879,14 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-17T15:15:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261217673818/en/Inszone-Insurance-Services-Enters-Minnesota-with-Acquisition-of-Empire-Insurance-Group/"
+    "link": "http://www.businesswire.com/news/home/20261217673818/en/Inszone-Insurance-Services-Enters-Minnesota-with-Acquisition-of-Empire-Insurance-Group/",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Inszone Insurance Services",
+    "target": "Empire Insurance Group",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition marks Inszone Insurance Services' entry into the Minnesota market. The target will gain access to the acquirer's expanded markets, technology, and back-office resources to help scale the agency."
   },
   {
     "title": "Velocity Completes Acquisition of Toorak\u2019s Operating Platform",
@@ -7872,7 +7921,14 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-17T15:35:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261216238575/en/Aramark%E2%80%99s-Avendra-International-Acquires-Spanish-Based-Coperama/"
+    "link": "http://www.businesswire.com/news/home/20261216238575/en/Aramark%E2%80%99s-Avendra-International-Acquires-Spanish-Based-Coperama/",
+    "industry": "Other",
+    "country": "Other",
+    "acquirer": "Avendra International",
+    "target": "Coperama",
+    "size_musd": null,
+    "funding": null,
+    "notes": "Rationale not stated."
   },
   {
     "title": "Deloitte Acquires Thinktiv, Expanding Product and Commercial Due Diligence and Growth-Focused Strategy Capabilities",
@@ -7886,6 +7942,76 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-17T16:05:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261217654242/en/Biocodex-Acquires-Spasfon%C2%AE-Vogal%C3%A8ne%C2%AE-and-Vogalib%C2%AE-From-Teva-Sant%C3%A9/"
+    "link": "http://www.businesswire.com/news/home/20261217654242/en/Biocodex-Acquires-Spasfon%C2%AE-Vogal%C3%A8ne%C2%AE-and-Vogalib%C2%AE-From-Teva-Sant%C3%A9/",
+    "industry": "Healthcare",
+    "country": "Other",
+    "acquirer": "Biocodex",
+    "target": "Spasfon, Vogal\u00e8ne, and Vogalib",
+    "size_musd": null,
+    "funding": null,
+    "notes": "This transaction will strengthen Biocodex's business in France and its portfolio of consumer healthcare medicines. The acquired brands complement the company's expertise in gastroenterology and women's health."
+  },
+  {
+    "title": "Veridian Healthcare Acquires HealthSmart International",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-17T16:49:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/veridian-healthcare-acquires-healthsmart-international-302971023.html"
+  },
+  {
+    "title": "CohnReznick Completes Acquisition of Aldrich Group of Companies, Expanding West Coast Presence and Wealth Advisory Capabilities",
+    "status": "CLOSED",
+    "source": "Business Wire",
+    "date": "2026-12-17T17:33:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261217312444/en/CohnReznick-Completes-Acquisition-of-Aldrich-Group-of-Companies-Expanding-West-Coast-Presence-and-Wealth-Advisory-Capabilities/"
+  },
+  {
+    "title": "P5 Infra Acquires Hudson Tank Terminal",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-17T18:49:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/p5-infra-acquires-hudson-tank-terminal-302971149.html"
+  },
+  {
+    "title": "Thomasville Bancshares, Inc. Announces Acquisition of Cypress Capital",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-17T20:15:41+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/17/3424022/0/en/thomasville-bancshares-inc-announces-acquisition-of-cypress-capital.html",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Thomasville Bancshares, Inc.",
+    "target": "Cypress Capital",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to expand the company's financial services businesses and strengthen its presence in the Tallahassee market. It combines Cypress Capital\u2019s client relationships and investment expertise with the resources of Thomasville National Bank."
+  },
+  {
+    "title": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-17T21:01:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/17/3424039/0/en/werewolf-therapeutics-stockholders-approve-all-proposals-related-to-proposed-merger-with-ambros-therapeutics.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Werewolf Therapeutics",
+    "target": "Ambros Therapeutics",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The merger allows Werewolf Therapeutics stockholders to participate in the future of the combined company. Additionally, contingent value rights preserve the opportunity for stockholders to share in potential value from legacy INDUKINE programs."
+  },
+  {
+    "title": "TPG Mortgage Investment Trust Stockholders Approve Common Stock Issuance In Merger With Cherry Hill Mortgage Investment Corporation",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-17T21:05:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261217383995/en/TPG-Mortgage-Investment-Trust-Stockholders-Approve-Common-Stock-Issuance-In-Merger-With-Cherry-Hill-Mortgage-Investment-Corporation/",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "TPG Mortgage Investment Trust",
+    "target": "Cherry Hill Mortgage Investment Corporation",
+    "size_musd": null,
+    "funding": "Stock",
+    "notes": "The companies are merging, with the deal involving a common stock issuance approved by TPG Mortgage Investment Trust stockholders. The merger is intended to combine the two entities."
   }
 ]
