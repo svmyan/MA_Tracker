@@ -7004,7 +7004,14 @@
     "status": "CLOSED",
     "source": "PR Newswire",
     "date": "2026-12-15T22:30:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/alimentation-couche-tard-announces-the-closing-of-its-acquisition-of-irving-oils-retail-fuel-and-cardlock-assets-in-quebec-and-ontario-302968451.html"
+    "link": "https://www.prnewswire.com/news-releases/alimentation-couche-tard-announces-the-closing-of-its-acquisition-of-irving-oils-retail-fuel-and-cardlock-assets-in-quebec-and-ontario-302968451.html",
+    "industry": "Energy",
+    "country": "CA",
+    "acquirer": "Alimentation Couche-Tard",
+    "target": "Irving Oil",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition allows the company to continue serving customers in Qu\u00e9bec and Ontario while maintaining service for existing Irving Oil fleet customers. It also simplifies operations by acquiring assets that the company was already operating under a previous alliance."
   },
   {
     "title": "Royal Bank of Canada completes acquisition of Yarra Capital Management",
@@ -7179,7 +7186,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-16T13:37:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/honey-badger-acquires-fior-data-to-bring-uk-identity-data-directly-into-its-risk-platform-302968727.html"
+    "link": "https://www.prnewswire.com/news-releases/honey-badger-acquires-fior-data-to-bring-uk-identity-data-directly-into-its-risk-platform-302968727.html",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "Honey Badger",
+    "target": "Fior Data",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition brings Fior Data's network of UK data partners into the Honey Badger platform to strengthen identity, fraud, and age verification capabilities. This integration expands Honey Badger's UK data coverage and supports its broader strategy to grow its global data partner network."
   },
   {
     "title": "Bel Fuse Completes Acquisition of Remaining 20% Stake in Enercon",
@@ -7445,7 +7459,14 @@
     "status": "CLOSED",
     "source": "PR Newswire",
     "date": "2026-12-16T21:05:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/the-andersons-inc-completes-acquisition-of-harvestone-low-carbon-partners-302969813.html"
+    "link": "https://www.prnewswire.com/news-releases/the-andersons-inc-completes-acquisition-of-harvestone-low-carbon-partners-302969813.html",
+    "industry": "Energy",
+    "country": "US",
+    "acquirer": "The Andersons, Inc.",
+    "target": "Harvestone Low Carbon Partners",
+    "size_musd": null,
+    "funding": "Debt",
+    "notes": "The acquisition expands the company's renewables platform and provides access to premium low-carbon fuel markets. It is expected to be immediately accretive to earnings per share and cash flows by leveraging integrated grain origination, merchandising, and operational capabilities."
   },
   {
     "title": "American Water and Essential Utilities Proposed Merger Progresses with Approval from the NJ Board of Public Utilities",
@@ -7613,7 +7634,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-17T13:00:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/17/3423469/0/en/servicenow-consultancy-naitiv-acquires-mavennext-secures-new-funding.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/17/3423469/0/en/servicenow-consultancy-naitiv-acquires-mavennext-secures-new-funding.html",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "Naitiv",
+    "target": "MavenNext",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition adds delivery depth and a broad enterprise account portfolio to Naitiv. It also provides more practitioners to serve customers and additional accounts in which to apply Naitiv\u2019s advisory-led approach."
   },
   {
     "title": "Independent Proxy Advisor ISS Supports the Merger of Saba Capital Income &amp; Opportunities Fund (BRW) and Saba Capital Income &amp; Opportunities Fund II (SABA)",
@@ -7970,7 +7998,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-17T18:49:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/p5-infra-acquires-hudson-tank-terminal-302971149.html"
+    "link": "https://www.prnewswire.com/news-releases/p5-infra-acquires-hudson-tank-terminal-302971149.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "P5 Infra",
+    "target": "Hudson Tank Terminal",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to support the safe operations and reliable service of the terminal's bulk liquid storage and distribution. The partners intend to further support and grow the operations of this infrastructure asset at the Port of New York & New Jersey."
   },
   {
     "title": "Thomasville Bancshares, Inc. Announces Acquisition of Cypress Capital",
@@ -8013,5 +8048,75 @@
     "size_musd": null,
     "funding": "Stock",
     "notes": "The companies are merging, with the deal involving a common stock issuance approved by TPG Mortgage Investment Trust stockholders. The merger is intended to combine the two entities."
+  },
+  {
+    "title": "Arthur J. Gallagher & Co. Acquires Gorst & Compass Insurance",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-17T21:30:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/arthur-j-gallagher--co-acquires-gorst--compass-insurance-302971139.html"
+  },
+  {
+    "title": "Allient to Acquire MICRONIX USA, Adding Patented Piezo Technology for Quantum Computing and Other High-Growth Markets",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-17T21:35:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261217779156/en/Allient-to-Acquire-MICRONIX-USA-Adding-Patented-Piezo-Technology-for-Quantum-Computing-and-Other-High-Growth-Markets/"
+  },
+  {
+    "title": "Perficient Acquires Full Spectrum Software, Deepening Healthcare and Medical Device Expertise",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-17T21:45:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261217316564/en/Perficient-Acquires-Full-Spectrum-Software-Deepening-Healthcare-and-Medical-Device-Expertise/",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Perficient",
+    "target": "Full Spectrum Software",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition strengthens Perficient's healthcare and medical technology expertise by adding systems engineering, product development, and regulatory capabilities. Together, the companies aim to help clients accelerate the design, development, and commercialization of complex, regulated medical products."
+  },
+  {
+    "title": "StorageVault to Acquire $58 Million of Storage Assets, Fixed Interest Rate on $212 Million of Debt and Grants Stock Options",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-17T22:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/17/3424099/0/en/storagevault-to-acquire-58-million-of-storage-assets-fixed-interest-rate-on-212-million-of-debt-and-grants-stock-options.html"
+  },
+  {
+    "title": "OXIO Completes Acquisition of Movistar Mexico",
+    "status": "CLOSED",
+    "source": "Business Wire",
+    "date": "2026-12-17T22:22:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261217524929/en/OXIO-Completes-Acquisition-of-Movistar-Mexico/",
+    "industry": "Telecom & Media",
+    "country": "Other",
+    "acquirer": "OXIO",
+    "target": "Movistar Mexico",
+    "size_musd": 450.0,
+    "funding": null,
+    "notes": "This acquisition combines Movistar Mexico's established brand and customer base with OXIO's cloud-native technology to enable faster service development and more personalized customer experiences. The deal aims to support Movistar's evolution into a software-driven mobile operator."
+  },
+  {
+    "title": "Byline Bancorp, Inc. and F.N.B.C. of La Grange, Inc. Announce Definitive Merger Agreement",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-17T22:55:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261217695115/en/Byline-Bancorp-Inc.-and-F.N.B.C.-of-La-Grange-Inc.-Announce-Definitive-Merger-Agreement/",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Byline Bancorp, Inc.",
+    "target": "F.N.B.C. of La Grange, Inc.",
+    "size_musd": 66.5,
+    "funding": "All stock",
+    "notes": "The transaction enhances Byline's presence in the Chicago market by expanding customer relationships and adding a stable core deposit base. It also strengthens the company's wealth management platform and increases market density across key communities."
+  },
+  {
+    "title": "HASA Inc. Acquires Recreational Water Mini-Bulk Business in North Texas from PVS Chemicals",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-18T01:14:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/hasa-inc-acquires-recreational-water-mini-bulk-business-in-north-texas-from-pvs-chemicals-302971358.html"
   }
 ]
