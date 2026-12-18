@@ -6836,7 +6836,14 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-15T16:15:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261211922206/en/Accenture-Acquires-Indigo-Consulting-to-Expand-Identity-Cybersecurity-Capabilities-in-Canada/"
+    "link": "http://www.businesswire.com/news/home/20261211922206/en/Accenture-Acquires-Indigo-Consulting-to-Expand-Identity-Cybersecurity-Capabilities-in-Canada/",
+    "industry": "Technology",
+    "country": "CA",
+    "acquirer": "Accenture",
+    "target": "Indigo Consulting",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands Accenture's identity cybersecurity capabilities by adding specialized talent and expertise in customer identity, digital trust, and AI-enabled identity security. This will help clients build and operate secure digital services and scale AI with confidence."
   },
   {
     "title": "IEQ Capital Announces Acquisition of RiskBridge Advisors",
@@ -7774,7 +7781,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-17T14:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/ninety-acquires-adva-solutions-to-scale-ai-adoption-for-small-and-mid-sized-businesses-302970255.html"
+    "link": "https://www.prnewswire.com/news-releases/ninety-acquires-adva-solutions-to-scale-ai-adoption-for-small-and-mid-sized-businesses-302970255.html",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "Ninety",
+    "target": "Adva Solutions",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to scale AI adoption for small and mid-sized businesses by integrating AI solutions into Ninety's business operating system. The Adva Solutions team will join Ninety's leadership to lead new AI platform innovation and help customers improve operational results."
   },
   {
     "title": "Xplor Technologies to Acquire Golf Genius, Expanding Its Golf & Club Technology Portfolio",
@@ -7858,7 +7872,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-17T14:48:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/bgl-announces-the-acquisition-of-behrens-metalware-by-friedman-industries-302970804.html"
+    "link": "https://www.prnewswire.com/news-releases/bgl-announces-the-acquisition-of-behrens-metalware-by-friedman-industries-302970804.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Friedman Industries",
+    "target": "Behrens Metalware",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to diversify product offerings, expand value-added manufacturing capabilities, and capture downstream margin opportunities. It also reflects a strategy to pursue vertical integration to capture a greater share of the value chain."
   },
   {
     "title": "MLG Capital Announces Acquisition of Franklin Distribution Center in Indianapolis MSA",
@@ -7984,14 +8005,28 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-17T16:49:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/veridian-healthcare-acquires-healthsmart-international-302971023.html"
+    "link": "https://www.prnewswire.com/news-releases/veridian-healthcare-acquires-healthsmart-international-302971023.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Veridian Healthcare",
+    "target": "HealthSmart International",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition strengthens Veridian's market position by adding approximately 1,200 products across new categories and expanding its customer base in the home health market. The deal combines HealthSmart's established brands and relationships with Veridian's sourcing and retail strength to better serve the growing demand for home-based care."
   },
   {
     "title": "CohnReznick Completes Acquisition of Aldrich Group of Companies, Expanding West Coast Presence and Wealth Advisory Capabilities",
     "status": "CLOSED",
     "source": "Business Wire",
     "date": "2026-12-17T17:33:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261217312444/en/CohnReznick-Completes-Acquisition-of-Aldrich-Group-of-Companies-Expanding-West-Coast-Presence-and-Wealth-Advisory-Capabilities/"
+    "link": "http://www.businesswire.com/news/home/20261217312444/en/CohnReznick-Completes-Acquisition-of-Aldrich-Group-of-Companies-Expanding-West-Coast-Presence-and-Wealth-Advisory-Capabilities/",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "CohnReznick",
+    "target": "Aldrich Group of Companies",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands CohnReznick's geographic presence on the West Coast and adds a wealth management platform to its service offerings. It also deepens the firm's capabilities across several key industries."
   },
   {
     "title": "P5 Infra Acquires Hudson Tank Terminal",
@@ -8082,7 +8117,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-17T22:00:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/17/3424099/0/en/storagevault-to-acquire-58-million-of-storage-assets-fixed-interest-rate-on-212-million-of-debt-and-grants-stock-options.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/17/3424099/0/en/storagevault-to-acquire-58-million-of-storage-assets-fixed-interest-rate-on-212-million-of-debt-and-grants-stock-options.html",
+    "industry": "Real Estate",
+    "country": "CA",
+    "acquirer": "StorageVault",
+    "target": null,
+    "size_musd": 42.3,
+    "funding": "Cash and first mortgage financing",
+    "notes": "Rationale not stated."
   },
   {
     "title": "OXIO Completes Acquisition of Movistar Mexico",
@@ -8118,5 +8160,19 @@
     "source": "PR Newswire",
     "date": "2026-12-18T01:14:00+00:00",
     "link": "https://www.prnewswire.com/news-releases/hasa-inc-acquires-recreational-water-mini-bulk-business-in-north-texas-from-pvs-chemicals-302971358.html"
+  },
+  {
+    "title": "Renesas to Acquire Aras to Connect Product Data from Design to Manufacturing Through Digital Thread",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-18T03:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261217172695/en/Renesas-to-Acquire-Aras-to-Connect-Product-Data-from-Design-to-Manufacturing-Through-Digital-Thread/",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Renesas",
+    "target": "Aras",
+    "size_musd": 2250.0,
+    "funding": "All cash",
+    "notes": "The acquisition aims to connect product data from design to manufacturing and expand the acquirer's software portfolio into industrial enterprise markets. It also intends to accelerate the company's digitalization vision by extending electronics design capabilities across the broader product lifecycle."
   }
 ]
