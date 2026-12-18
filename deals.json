@@ -7858,7 +7858,14 @@
     "status": "CLOSED",
     "source": "PR Newswire",
     "date": "2026-12-17T14:30:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/cerberus-completes-acquisition-of-airbus-us-space-systems-business-and-becomes-republic-space-302970747.html"
+    "link": "https://www.prnewswire.com/news-releases/cerberus-completes-acquisition-of-airbus-us-space-systems-business-and-becomes-republic-space-302970747.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Cerberus",
+    "target": "Airbus' U.S. Space Systems business",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition establishes Republic Space as an independent, U.S.-owned satellite platform to serve national security and commercial missions. The company plans to invest in engineering innovation and production capabilities to support demand for resilient, proliferated space architectures."
   },
   {
     "title": "UrgentIQ Acquires Cowork Health to Expand Its Occupational Medicine Offering",
@@ -7991,7 +7998,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-17T15:35:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/deloitte-acquires-thinktiv-expanding-product-and-commercial-due-diligence-and-growth-focused-strategy-capabilities-302970917.html"
+    "link": "https://www.prnewswire.com/news-releases/deloitte-acquires-thinktiv-expanding-product-and-commercial-due-diligence-and-growth-focused-strategy-capabilities-302970917.html",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Deloitte",
+    "target": "Thinktiv",
+    "size_musd": null,
+    "funding": null,
+    "notes": "This acquisition expands Deloitte's capabilities in product and commercial due diligence and growth-focused strategy for private equity clients. It aims to help software and technology-enabled companies turn diligence insights into actionable product and AI-centered commercial growth strategies."
   },
   {
     "title": "Biocodex Acquires Spasfon\u00ae, Vogal\u00e8ne\u00ae, and Vogalib\u00ae From Teva Sant\u00e9",
@@ -8103,7 +8117,14 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-17T21:35:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261217779156/en/Allient-to-Acquire-MICRONIX-USA-Adding-Patented-Piezo-Technology-for-Quantum-Computing-and-Other-High-Growth-Markets/"
+    "link": "http://www.businesswire.com/news/home/20261217779156/en/Allient-to-Acquire-MICRONIX-USA-Adding-Patented-Piezo-Technology-for-Quantum-Computing-and-Other-High-Growth-Markets/",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Allient",
+    "target": "MICRONIX",
+    "size_musd": null,
+    "funding": "Cash and stock",
+    "notes": "The acquisition adds patented piezoelectric motor technology and compact, high-precision positioning solutions to Allient's portfolio. It expands Allient's presence in high-growth markets, including quantum computing, semiconductor, and photonics industries."
   },
   {
     "title": "Perficient Acquires Full Spectrum Software, Deepening Healthcare and Medical Device Expertise",
@@ -8391,5 +8412,12 @@
     "source": "PR Newswire",
     "date": "2026-12-18T15:47:00+00:00",
     "link": "https://www.prnewswire.com/news-releases/jencap-group-to-acquire-tysers-live-302971758.html"
+  },
+  {
+    "title": "GulfStar Group Announces the Acquisition of Barnhart Bolt by AFC Industries",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-18T20:32:28+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/18/3424652/0/en/gulfstar-group-announces-the-acquisition-of-barnhart-bolt-by-afc-industries.html"
   }
 ]
