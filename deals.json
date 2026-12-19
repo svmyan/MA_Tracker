@@ -6661,7 +6661,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-15T12:00:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/15/3421422/0/en/fg-communities-holdings-provides-update-on-its-investment-in-fg-communities-inc-following-the-acquisition-of-two-charlotte-area-communities.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/15/3421422/0/en/fg-communities-holdings-provides-update-on-its-investment-in-fg-communities-inc-following-the-acquisition-of-two-charlotte-area-communities.html",
+    "industry": "Real Estate",
+    "country": "US",
+    "acquirer": "FG Communities, Inc.",
+    "target": "Two manufactured housing communities",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition adds two fully occupied communities to the company's portfolio in a market it knows well."
   },
   {
     "title": "Brimar Acquires 5S Supplies, Adding Fast-Turn, Custom Facility Organization Solutions to Its Safety Compliance Portfolio",
@@ -6857,7 +6864,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-15T17:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/ieq-capital-announces-acquisition-of-riskbridge-advisors-302967365.html"
+    "link": "https://www.prnewswire.com/news-releases/ieq-capital-announces-acquisition-of-riskbridge-advisors-302967365.html",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "IEQ Capital",
+    "target": "RiskBridge Advisors",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition adds specialized institutional investment expertise and OCIO solutions to IEQ's wealth management platform. This move aims to enhance IEQ's research and advisory capabilities to better serve ultra-high-net-worth families and institutions."
   },
   {
     "title": "Inszone Insurance Services Acquires Santana Insurance, Adding Specialized Passenger Transportation and Home Health Expertise in the Pacific Northwest",
@@ -7515,14 +7529,28 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-16T21:30:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/energy-services-of-america-announces-agreement-to-acquire-pritchard-electric-302969839.html"
+    "link": "https://www.prnewswire.com/news-releases/energy-services-of-america-announces-agreement-to-acquire-pritchard-electric-302969839.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Energy Services of America",
+    "target": "Pritchard Electric",
+    "size_musd": 10.0,
+    "funding": "Stock 100%",
+    "notes": "The acquisition expands the acquirer's industrial electrical contracting capabilities and complements the operations of its subsidiary, Nitro Construction Services. The company believes the target's workforce and customer relationships will enhance its ability to serve industrial customers in the Huntington, WV region."
   },
   {
     "title": "Conectiv Expands Licensing and Manufacturing-on-Demand Capabilities Through Acquisition of Allied Vaughn",
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-16T23:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/conectiv-expands-licensing-and-manufacturing-on-demand-capabilities-through-acquisition-of-allied-vaughn-302969905.html"
+    "link": "https://www.prnewswire.com/news-releases/conectiv-expands-licensing-and-manufacturing-on-demand-capabilities-through-acquisition-of-allied-vaughn-302969905.html",
+    "industry": "Telecom & Media",
+    "country": "US",
+    "acquirer": "Conectiv",
+    "target": "Allied Vaughn",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition strengthens Conectiv's licensing and demand-driven production capabilities within the media and entertainment sectors. It supports a strategic shift toward a more flexible, demand-driven, and licensing-enabled model to reduce complexity and increase business resilience."
   },
   {
     "title": "Consertus Acquires Cracknell, a Landscape Architecture and Design Practice with More Than 2,000 Projects Across the Middle East",
@@ -8278,7 +8306,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-18T13:07:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/addtronics-expands-packaging-automation-capabilities-with-acquisition-of-starview-packaging-machinery-302971348.html"
+    "link": "https://www.prnewswire.com/news-releases/addtronics-expands-packaging-automation-capabilities-with-acquisition-of-starview-packaging-machinery-302971348.html",
+    "industry": "Industrials",
+    "country": "Other",
+    "acquirer": "Addtronics",
+    "target": "Starview Packaging Machinery",
+    "size_musd": null,
+    "funding": null,
+    "notes": "Starview's expertise in medical device and pharmaceutical packaging aligns with Addtronics' life sciences focus. The acquisition aims to provide resources and support to accelerate innovation and growth across Starview's packaging systems."
   },
   {
     "title": "Wolters Kluwer acquires Dutch legal AI provider Zeno",
@@ -8369,7 +8404,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-18T14:02:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/cenexel-expands-south-florida-footprint-with-acquisition-of-optimusu-establishing-cenexel-miami-302971146.html"
+    "link": "https://www.prnewswire.com/news-releases/cenexel-expands-south-florida-footprint-with-acquisition-of-optimusu-establishing-cenexel-miami-302971146.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "CenExel Clinical Research",
+    "target": "OptimusU Clinical Research",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to expand CenExel's South Florida footprint and clinical research capacity by integrating OptimusU\u2019s therapeutic expertise and specialized infrastructure. This move strengthens the company's ability to support complex clinical development programs in areas such as Alzheimer's disease and liver disease."
   },
   {
     "title": "The Pinebrook Group Acquires Taconic Sport & Racquet in Hopewell Junction",
@@ -8439,7 +8481,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-18T15:47:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/jencap-group-to-acquire-tysers-live-302971758.html"
+    "link": "https://www.prnewswire.com/news-releases/jencap-group-to-acquire-tysers-live-302971758.html",
+    "industry": "Financials",
+    "country": "Other",
+    "acquirer": "Jencap Group",
+    "target": "Tysers Live",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands Jencap's global entertainment insurance capabilities and builds on its existing UK presence. It also aligns with AUB Group's strategy of focusing investment on its core businesses."
   },
   {
     "title": "GulfStar Group Announces the Acquisition of Barnhart Bolt by AFC Industries",
@@ -8453,13 +8502,34 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-18T21:30:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/18/3424704/0/en/oatey-acquires-brasscraft-manufacturing-company-expanding-its-product-portfolio-and-manufacturing-capabilities.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/18/3424704/0/en/oatey-acquires-brasscraft-manufacturing-company-expanding-its-product-portfolio-and-manufacturing-capabilities.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Oatey",
+    "target": "BrassCraft Manufacturing Company",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands Oatey\u2019s product portfolio and enhances its domestic manufacturing capabilities. The combination aims to leverage complementary strengths to drive growth and deliver increased value to customers."
   },
   {
     "title": "Gencom Acquires Sheraton Grand Chicago Riverwalk",
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-18T22:25:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261218642398/en/Gencom-Acquires-Sheraton-Grand-Chicago-Riverwalk/"
+    "link": "http://www.businesswire.com/news/home/20261218642398/en/Gencom-Acquires-Sheraton-Grand-Chicago-Riverwalk/",
+    "industry": "Real Estate",
+    "country": "US",
+    "acquirer": "Gencom",
+    "target": "Sheraton Grand Chicago Riverwalk",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to expand the company's Chicago portfolio and leverage the property's prime riverfront location. Gencom plans to invest in the property through renovations and operational upgrades to enhance the guest experience."
+  },
+  {
+    "title": "OTTAWA BANCORP, INC. DECLARES SPECIAL DIVIDEND IN CONNECTION WITH PROPOSED MERGER WITH PONTIAC BANCORP, INC.",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-19T00:58:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/19/3424761/0/en/ottawa-bancorp-inc-declares-special-dividend-in-connection-with-proposed-merger-with-pontiac-bancorp-inc.html"
   }
 ]
