@@ -8299,7 +8299,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-18T13:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+    "link": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
+    "industry": "Materials",
+    "country": "US",
+    "acquirer": "Olin",
+    "target": "Huntsman",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The merger combines complementary businesses within a larger scale, vertically integrated operating model to better serve customers and generate stronger cash flow. The combined company expects to achieve over $400 million in synergies through cost reductions, organizational simplification, and operating efficiencies."
   },
   {
     "title": "Addtronics Expands Packaging Automation Capabilities with Acquisition of Starview Packaging Machinery",
@@ -8530,6 +8537,20 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-19T00:58:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/19/3424761/0/en/ottawa-bancorp-inc-declares-special-dividend-in-connection-with-proposed-merger-with-pontiac-bancorp-inc.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/19/3424761/0/en/ottawa-bancorp-inc-declares-special-dividend-in-connection-with-proposed-merger-with-pontiac-bancorp-inc.html",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Ottawa Bancorp, Inc.",
+    "target": "Pontiac Bancorp, Inc.",
+    "size_musd": null,
+    "funding": null,
+    "notes": "Rationale not stated."
+  },
+  {
+    "title": "Acquisition of SFR: Bouygues Telecom, Free-iliad Group and Orange sign a binding agreement with Altice France and a collective agreement with trade unions",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-19T07:45:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/19/3424769/0/en/acquisition-of-sfr-bouygues-telecom-free-iliad-group-and-orange-sign-a-binding-agreement-with-altice-france-and-a-collective-agreement-with-trade-unions.html"
   }
 ]
