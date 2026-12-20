@@ -6059,7 +6059,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-11T11:45:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/arthur-j-gallagher--co-acquires-robins-row-insurance-holdings-302962420.html"
+    "link": "https://www.prnewswire.com/news-releases/arthur-j-gallagher--co-acquires-robins-row-insurance-holdings-302962420.html",
+    "industry": "Financials",
+    "country": "Other",
+    "acquirer": "Arthur J. Gallagher & Co.",
+    "target": "Robins Row Insurance Holdings",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition is described as an excellent strategic fit with the acquirer's existing niche brokerage operations in the UK. The target will become part of the acquirer's UK & Ireland retail operations."
   },
   {
     "title": "OceanaGold Closes Acquisition of Ausgold",
@@ -6899,7 +6906,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-15T17:16:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/the-tel-aviv-stock-exchange-tase-entry-into-agreements-for-the-acquisition-of-shares-in-bank-clearing-center-ltd-302968151.html"
+    "link": "https://www.prnewswire.com/news-releases/the-tel-aviv-stock-exchange-tase-entry-into-agreements-for-the-acquisition-of-shares-in-bank-clearing-center-ltd-302968151.html",
+    "industry": "Financials",
+    "country": "Other",
+    "acquirer": "The Tel-Aviv Stock Exchange Ltd.",
+    "target": "Bank Clearing Center Ltd.",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition is part of the company's strategic plan to expand into adjacent areas of activity that possess synergistic advantages. This move leverages the company's strengths in managing trading platforms, clearing, and financial information distribution."
   },
   {
     "title": "Acquisition of 50% stake in Westfield UTC makes US largest retail exposure of Westfield Group",
@@ -8243,7 +8257,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-18T01:14:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/hasa-inc-acquires-recreational-water-mini-bulk-business-in-north-texas-from-pvs-chemicals-302971358.html"
+    "link": "https://www.prnewswire.com/news-releases/hasa-inc-acquires-recreational-water-mini-bulk-business-in-north-texas-from-pvs-chemicals-302971358.html",
+    "industry": "Materials",
+    "country": "US",
+    "acquirer": "HASA Inc.",
+    "target": "PVS DX, Inc. and PVS Minibulk, Inc.",
+    "size_musd": null,
+    "funding": null,
+    "notes": "This acquisition expands HASA's mini-bulk footprint in North Texas, adding route density and an established customer base. It also allows HASA to make fuller use of its current Dallas facility while allowing PVS to focus on its core chemical distribution business."
   },
   {
     "title": "Renesas to Acquire Aras to Connect Product Data from Design to Manufacturing Through Digital Thread",
