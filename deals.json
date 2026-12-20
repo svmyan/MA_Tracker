@@ -6717,7 +6717,14 @@
     "status": "CLOSED",
     "source": "GlobeNewswire",
     "date": "2026-12-15T13:05:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/15/3421535/0/en/fg-communities-completes-acquisition-of-two-communities-in-the-charlotte-region.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/15/3421535/0/en/fg-communities-completes-acquisition-of-two-communities-in-the-charlotte-region.html",
+    "industry": "Real Estate",
+    "country": "US",
+    "acquirer": "FG Communities",
+    "target": null,
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands the company\u2019s presence in the greater Charlotte region by adding two manufactured housing communities. The company aims to preserve these communities as a source of affordable housing while investing in improvements for residents."
   },
   {
     "title": "Elio Mortgage Acquires Lendid and Names Founder Trey Bolen Chief Strategy Officer",
@@ -8334,7 +8341,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-18T13:00:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/18/3424321/0/en/aifu-announces-proposed-acquisition-of-ty-management-expanding-into-the-mobile-charging-robot-business.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/18/3424321/0/en/aifu-announces-proposed-acquisition-of-ty-management-expanding-into-the-mobile-charging-robot-business.html",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "AIFU Inc.",
+    "target": "TY Management Company Limited",
+    "size_musd": 11.9,
+    "funding": "All stock",
+    "notes": "This acquisition aims to expand the company's presence in the intelligent manufacturing and robotics sectors. It also serves to diversify the group's technology business portfolio and explore applications of intelligent technologies in the new energy sector."
   },
   {
     "title": "Sterling Announces Agreement to Acquire Birdsong Construction Company",
@@ -8608,5 +8622,19 @@
     "source": "GlobeNewswire",
     "date": "2026-12-19T07:45:00+00:00",
     "link": "https://www.globenewswire.com/en/news-release/2026/12/19/3424769/0/en/acquisition-of-sfr-bouygues-telecom-free-iliad-group-and-orange-sign-a-binding-agreement-with-altice-france-and-a-collective-agreement-with-trade-unions.html"
+  },
+  {
+    "title": "Perion Announces Next Steps in Merger with Affle",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-20T11:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261220703453/en/Perion-Announces-Next-Steps-in-Merger-with-Affle/",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "Affle 3IL Ltd.",
+    "target": "Perion Network Ltd.",
+    "size_musd": null,
+    "funding": "All cash",
+    "notes": "Rationale not stated."
   }
 ]
