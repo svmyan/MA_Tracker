@@ -8643,5 +8643,26 @@
     "source": "PR Newswire",
     "date": "2026-12-21T00:00:00+00:00",
     "link": "https://www.prnewswire.com/news-releases/innovent-announces-strategic-acquisition-of-puhe-biopharma-to-strengthen-small-molecule-rd-capabilities-and-build-a-cutting-edge-pipeline-portfolio-302972317.html"
+  },
+  {
+    "title": "SPIE acquires SIGMA Technology & Energy Solutions,  expanding into electric vehicle charging infrastructure in Poland",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-21T07:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/21/3424878/0/en/spie-acquires-sigma-technology-energy-solutions-expanding-into-electric-vehicle-charging-infrastructure-in-poland.html"
+  },
+  {
+    "title": "STMicroelectronics expands silicon-photonics design and development capabilities with closing of the acquisition of PICadvanced",
+    "status": "CLOSED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-21T07:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/21/3424879/0/en/stmicroelectronics-expands-silicon-photonics-design-and-development-capabilities-with-closing-of-the-acquisition-of-picadvanced.html",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "STMicroelectronics",
+    "target": "PICadvanced",
+    "size_musd": null,
+    "funding": null,
+    "notes": "This acquisition strengthens ST's position in optical engines by adding expertise in photonic and electronic integrated circuit design. It aims to accelerate the development of next-generation optical-connectivity solutions and support faster, more efficient AI interconnect."
   }
 ]
