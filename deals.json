@@ -8642,7 +8642,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-21T00:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/innovent-announces-strategic-acquisition-of-puhe-biopharma-to-strengthen-small-molecule-rd-capabilities-and-build-a-cutting-edge-pipeline-portfolio-302972317.html"
+    "link": "https://www.prnewswire.com/news-releases/innovent-announces-strategic-acquisition-of-puhe-biopharma-to-strengthen-small-molecule-rd-capabilities-and-build-a-cutting-edge-pipeline-portfolio-302972317.html",
+    "industry": "Healthcare",
+    "country": "Other",
+    "acquirer": "Innovent Biologics",
+    "target": "Puhe Biopharma",
+    "size_musd": null,
+    "funding": "Cash 100%",
+    "notes": "This acquisition strengthens Innovent's small-molecule R&D capabilities and pipeline in oncology and chronic diseases. It also provides Innovent with a differentiated small-molecule technology platform and an experienced R&D team to build a more diversified therapeutic asset portfolio."
   },
   {
     "title": "SPIE acquires SIGMA Technology & Energy Solutions,  expanding into electric vehicle charging infrastructure in Poland",
@@ -8664,5 +8671,299 @@
     "size_musd": null,
     "funding": null,
     "notes": "This acquisition strengthens ST's position in optical engines by adding expertise in photonic and electronic integrated circuit design. It aims to accelerate the development of next-generation optical-connectivity solutions and support faster, more efficient AI interconnect."
+  },
+  {
+    "title": "Partex.AI Acquires Altibbi, MENA's Largest Digital Health Platform",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-21T10:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/partexai-acquires-altibbi-menas-largest-digital-health-platform-302972651.html",
+    "industry": "Healthcare",
+    "country": "Other",
+    "acquirer": "Partex.AI",
+    "target": "Altibbi",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The companies aim to integrate advanced AI into Arabic-language digital healthcare to support doctor-led consultations and provide second opinions. The acquisition intends to enhance patient journeys by leveraging Partex.AI's life sciences knowledge to assist in triage and treatment decisions."
+  },
+  {
+    "title": "DuPont to Acquire Nelipak\u00ae Healthcare Packaging",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-21T11:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/dupont-to-acquire-nelipak-healthcare-packaging-302972350.html"
+  },
+  {
+    "title": "Corebridge Financial and Equitable Holdings Receive All Required Approvals and Consents; Merger Transaction Expected to Close on January 1, 2027",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-21T11:45:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261221004962/en/Corebridge-Financial-and-Equitable-Holdings-Receive-All-Required-Approvals-and-Consents-Merger-Transaction-Expected-to-Close-on-January-1-2027/"
+  },
+  {
+    "title": "Marex to acquire Brazilian execution and clearing provider Nova Futura, expanding South America presence",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-21T12:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/21/3425032/0/en/marex-to-acquire-brazilian-execution-and-clearing-provider-nova-futura-expanding-south-america-presence.html",
+    "industry": "Financials",
+    "country": "Other",
+    "acquirer": "Marex",
+    "target": "Nova Futura",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands Marex's presence in South America and provides direct access to the Brazilian Exchange (B3). Additionally, Marex gains a new, well-established local client base and plans to offer Nova Futura\u2019s clients access to its wider suite of services."
+  },
+  {
+    "title": "Airo Mechanical Expands Capabilities and Florida Presence with Acquisition of Express Plumbing",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-21T12:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261217352359/en/Airo-Mechanical-Expands-Capabilities-and-Florida-Presence-with-Acquisition-of-Express-Plumbing/",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Airo Mechanical",
+    "target": "Express Plumbing",
+    "size_musd": null,
+    "funding": null,
+    "notes": "This transaction aims to augment Airo's operations and capabilities in Florida while solidifying its position in the complex commercial plumbing market. It also allows the company to diversify its customer base and enter the growing hospitality, student housing, and senior living sectors."
+  },
+  {
+    "title": "Blackstone Digital Infrastructure Trust Completes $5 Billion Acquisition of Stabilized Data Center Portfolio",
+    "status": "CLOSED",
+    "source": "Business Wire",
+    "date": "2026-12-21T12:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261220175251/en/Blackstone-Digital-Infrastructure-Trust-Completes-5-Billion-Acquisition-of-Stabilized-Data-Center-Portfolio/",
+    "industry": "Real Estate",
+    "country": "US",
+    "acquirer": "Blackstone Digital Infrastructure Trust",
+    "target": "Stabilized Data Center Portfolio",
+    "size_musd": 5000.0,
+    "funding": null,
+    "notes": "The acquisition advances the company's strategy of owning high-quality, stabilized data centers leased to leading tenants. This investment is designed to generate stable, long-term cash flows and deliver current income to shareholders."
+  },
+  {
+    "title": "CORE Industrial Partners Portfolio Company Cohere Beauty Acquires Velocity Production and Packaging",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-21T12:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261221127096/en/CORE-Industrial-Partners-Portfolio-Company-Cohere-Beauty-Acquires-Velocity-Production-and-Packaging/"
+  },
+  {
+    "title": "IM Cannabis Completes Acquisition of 51% of Space Defense Innovations for Approximately US$3.27 Million, Based on US$6.4 Million Valuation; SDI Operates in the European Tactical UAS Market",
+    "status": "CLOSED",
+    "source": "PR Newswire",
+    "date": "2026-12-21T12:06:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/im-cannabis-completes-acquisition-of-51-of-space-defense-innovations-for-approximately-us3-27-million-based-on-us6-4-million-valuation-sdi-operates-in-the-european-tactical-uas-market-302972740.html",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "IM Cannabis",
+    "target": "Space Defense Innovations",
+    "size_musd": 3.3,
+    "funding": "Stock 100%",
+    "notes": "The acquisition aligns with the company's objective to build technology-driven businesses beyond its core medical cannabis operations. It expands the company's involvement into the European tactical unmanned aerial systems market."
+  },
+  {
+    "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-21T12:33:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261220830146/en/Trane-Technologies-to-Acquire-Baltimore-Aircoil-Company-Expanding-Leadership-in-Comprehensive-Thermal-Management-Solutions-for-Commercial-Industrial-and-Data-Center-Markets/",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Trane Technologies",
+    "target": "Baltimore Aircoil Company",
+    "size_musd": 6750.0,
+    "funding": "Cash and debt",
+    "notes": "The acquisition expands the company's end-to-end thermal management capabilities and enhances its ability to support growing demand for smart, hybrid cooling solutions. It also increases the company's presence in high-growth verticals such as data centers and industrial refrigeration."
+  },
+  {
+    "title": "MaxCyte Completes Acquisition of Akron Bio",
+    "status": "CLOSED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-21T13:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/21/3425080/0/en/maxcyte-completes-acquisition-of-akron-bio.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "MaxCyte",
+    "target": "Akron Bio",
+    "size_musd": 157.6,
+    "funding": "Cash 66.6%, Stock 20.7%, Deferred 12.7%",
+    "notes": "The acquisition integrates Akron Bio\u2019s reagents and materials into MaxCyte\u2019s platform, expanding its offerings across the cell therapy workflow. This combination is expected to nearly double MaxCyte\u2019s revenue base and accelerate its path to profitability."
+  },
+  {
+    "title": "Volaris Group Acquires Digital Life Sciences, a Provider of Document and Quality Management Software for Regulated Industries",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-21T13:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/21/3425086/0/en/volaris-group-acquires-digital-life-sciences-a-provider-of-document-and-quality-management-software-for-regulated-industries.html",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "Volaris Group",
+    "target": "Digital Life Sciences",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands Volaris Group\u2019s German portfolio in regulated industries and provides the target with access to expertise in product development and artificial intelligence. This move also supports the target company's long-term investment in AI-enabled quality management."
+  },
+  {
+    "title": "Capital One to Acquire Cars.com",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-21T13:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261221129816/en/Capital-One-to-Acquire-Cars.com/",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Capital One",
+    "target": "Cars.com",
+    "size_musd": 993.0,
+    "funding": "All cash",
+    "notes": "This acquisition pairs Capital One's real-time financing technology with the target's automotive marketplace to provide consumers with earlier access to vehicle selection and customized financing. It also aims to provide dealers with higher-converting, pre-qualified leads and new growth opportunities."
+  },
+  {
+    "title": "Antenna Research Associates Announces Merger with Cornet Technology to Extend Its Integrated RF Platform From Antenna to Network",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-21T13:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261221320491/en/Antenna-Research-Associates-Announces-Merger-with-Cornet-Technology-to-Extend-Its-Integrated-RF-Platform-From-Antenna-to-Network/"
+  },
+  {
+    "title": "Tentarix Announces Gilead\u2019s Exercise of Option to Acquire Immuno-Oncology Program",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-21T13:05:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261221142156/en/Tentarix-Announces-Gilead%E2%80%99s-Exercise-of-Option-to-Acquire-Immuno-Oncology-Program/"
+  },
+  {
+    "title": "BridgeBio Acquires Long-Term Interest in Uncapped Worldwide Acoramidis Royalty",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-21T13:15:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/21/3425115/0/en/bridgebio-acquires-long-term-interest-in-uncapped-worldwide-acoramidis-royalty.html"
+  },
+  {
+    "title": "TerraCap Management Acquires ~65k SF Industrial Property in Fort Lauderdale, FL",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-21T13:37:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/terracap-management-acquires-65k-sf-industrial-property-in-fort-lauderdale-fl-302972096.html",
+    "industry": "Real Estate",
+    "country": "US",
+    "acquirer": "TerraCap Management",
+    "target": "Fort Lauderdale Resource Center",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The firm acquired the property to expand its industrial footprint in Southeast Florida and capitalize on the asset's functional design in a supply-constrained submarket. They plan to unlock value through focused leasing, targeted capital improvements, and operational enhancements."
+  },
+  {
+    "title": "Arctic Wolf Announces Intent to Acquire RAD Security to Help Organizations Secure Agentic AI",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-21T13:55:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/21/3425164/0/en/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai.html"
+  },
+  {
+    "title": "Northrim BanCorp, Inc. and PBCO Financial Corporation Announce Regulatory Approvals and Anticipated Merger Closing Date",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-21T14:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/21/3425178/8875/en/northrim-bancorp-inc-and-pbco-financial-corporation-announce-regulatory-approvals-and-anticipated-merger-closing-date.html"
+  },
+  {
+    "title": "K-12 Merger Provides Districts with a Seamless Connection Between Classroom Practice and College Readiness",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-21T14:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/k-12-merger-provides-districts-with-a-seamless-connection-between-classroom-practice-and-college-readiness-302972360.html"
+  },
+  {
+    "title": "PureStar Announces Acquisition of CORE Linen Services, Strengthening Healthcare Capabilities and Expanding Geographic Coverage",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-21T14:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/purestar-announces-acquisition-of-core-linen-services-strengthening-healthcare-capabilities-and-expanding-geographic-coverage-302972734.html"
+  },
+  {
+    "title": "CodeRabbit Acquires Cardinal, Bringing Observability to Autonomous Software Delivery",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-21T14:05:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261221867042/en/CodeRabbit-Acquires-Cardinal-Bringing-Observability-to-Autonomous-Software-Delivery/",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "CodeRabbit",
+    "target": "Cardinal",
+    "size_musd": null,
+    "funding": null,
+    "notes": "CodeRabbit acquired Cardinal to integrate its observability technology into its platform, enabling AI agents to query and act on production telemetry directly. This acquisition aims to close the loop between shipping and repairing software, providing the evidence needed to trust autonomous software development guardrails."
+  },
+  {
+    "title": "TPG Mortgage Investment Trust Completes Acquisition of Cherry Hill Mortgage Investment Corporation",
+    "status": "CLOSED",
+    "source": "Business Wire",
+    "date": "2026-12-21T14:23:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261221436937/en/TPG-Mortgage-Investment-Trust-Completes-Acquisition-of-Cherry-Hill-Mortgage-Investment-Corporation/"
+  },
+  {
+    "title": "AE Industrial Acquires Lake Shore Systems and Establishes New Maritime Engineered Technologies Platform, Pelion Defense",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-21T15:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261221715924/en/AE-Industrial-Acquires-Lake-Shore-Systems-and-Establishes-New-Maritime-Engineered-Technologies-Platform-Pelion-Defense/"
+  },
+  {
+    "title": "Speedball Art Products Announces Acquisition of Borden & Riley\u00ae, Clearprint\u00ae, Higgins\u00ae, Koh-I-Noor\u00ae USA, and Turpenoid\u00ae Brands and Related Assets",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-21T15:21:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/speedball-art-products-announces-acquisition-of-borden--riley-clearprint-higgins-koh-i-noor-usa-and-turpenoid-brands-and-related-assets-302972867.html"
+  },
+  {
+    "title": "S\u00e9ch\u00e9 Environnement: Proposed acquisition of Flamme Group",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-21T16:45:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261221737511/en/S%C3%A9ch%C3%A9-Environnement-Proposed-acquisition-of-Flamme-Group/",
+    "industry": "Industrials",
+    "country": "Other",
+    "acquirer": "S\u00e9ch\u00e9 Environnement",
+    "target": "Flamme Group",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to strengthen S\u00e9ch\u00e9 Environnement\u2019s position in the hazardous waste management market. It is expected to create industrial and commercial synergies by combining the companies' expertise and geographical footprints."
+  },
+  {
+    "title": "micro1 Acquires OpenHands",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-21T16:45:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261221824553/en/micro1-Acquires-OpenHands/",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "micro1",
+    "target": "OpenHands",
+    "size_musd": 100.0,
+    "funding": null,
+    "notes": "The acquisition enables the integration of OpenHands with micro1 Cortex to create a unified platform for enterprises to deploy, evaluate, and improve AI agents. The combination creates a continuous improvement loop that leverages real-world agent data to enhance the performance of frontier AI models."
+  },
+  {
+    "title": "Valmet establishes new share-based incentive plans for key employees and acquires own shares",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-21T17:08:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/valmet-establishes-new-share-based-incentive-plans-for-key-employees-and-acquires-own-shares-302972974.html"
+  },
+  {
+    "title": "BKF Acquires Otak, Creating Premier Western AEC Firm and Anchoring Transformational Year of Strategic Growth",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-21T17:13:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/bkf-acquires-otak-creating-premier-western-aec-firm-and-anchoring-transformational-year-of-strategic-growth-302972979.html"
+  },
+  {
+    "title": "Sunbelt Solomon Acquires IOM Components, Adding Systems Integration and Engineered Power Distribution Capabilities",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-21T17:56:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/sunbelt-solomon-acquires-iom-components-adding-systems-integration-and-engineered-power-distribution-capabilities-302973013.html"
   }
 ]
