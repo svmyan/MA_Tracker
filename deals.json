@@ -8334,7 +8334,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-18T13:00:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/18/3424310/0/en/tilray-brands-to-acquire-carlsberg-s-canadian-business-becoming-canada-s-fourth-largest-brewer-and-growing-its-global-beverage-business-to-over-us-500-million-in-expected-annualize.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/18/3424310/0/en/tilray-brands-to-acquire-carlsberg-s-canadian-business-becoming-canada-s-fourth-largest-brewer-and-growing-its-global-beverage-business-to-over-us-500-million-in-expected-annualize.html",
+    "industry": "Consumer",
+    "country": "CA",
+    "acquirer": "Tilray Brands",
+    "target": "Carlsberg Canada",
+    "size_musd": 73.0,
+    "funding": null,
+    "notes": "The acquisition expands Tilray's beverage portfolio with established Canadian brands and secures licensing rights to iconic global brands in Canada. The deal aims to create a North American hub for the brand portfolio while allowing Tilray to realize cost synergies and operational efficiencies through supply chain integration."
   },
   {
     "title": "AIFU Announces Proposed Acquisition of TY Management, Expanding into the Mobile Charging Robot Business",
@@ -8754,7 +8761,14 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-21T12:00:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261221127096/en/CORE-Industrial-Partners-Portfolio-Company-Cohere-Beauty-Acquires-Velocity-Production-and-Packaging/"
+    "link": "http://www.businesswire.com/news/home/20261221127096/en/CORE-Industrial-Partners-Portfolio-Company-Cohere-Beauty-Acquires-Velocity-Production-and-Packaging/",
+    "industry": "Consumer",
+    "country": "US",
+    "acquirer": "Cohere Beauty",
+    "target": "Velocity Production and Packaging",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition strengthens Cohere's presence in Arizona and expands its reach into the emerging beauty brand segment. It also provides Velocity's customers with access to broader research, development, and manufacturing capabilities."
   },
   {
     "title": "IM Cannabis Completes Acquisition of 51% of Space Defense Innovations for Approximately US$3.27 Million, Based on US$6.4 Million Valuation; SDI Operates in the European Tactical UAS Market",
@@ -8887,7 +8901,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-21T14:00:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/21/3425178/8875/en/northrim-bancorp-inc-and-pbco-financial-corporation-announce-regulatory-approvals-and-anticipated-merger-closing-date.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/21/3425178/8875/en/northrim-bancorp-inc-and-pbco-financial-corporation-announce-regulatory-approvals-and-anticipated-merger-closing-date.html",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Northrim BanCorp",
+    "target": "PBCO Financial Corporation",
+    "size_musd": null,
+    "funding": "All stock",
+    "notes": "The merger brings together two organizations that share a commitment to community banking, exceptional customer service, and strong local relationships."
   },
   {
     "title": "K-12 Merger Provides Districts with a Seamless Connection Between Classroom Practice and College Readiness",
@@ -9027,6 +9048,62 @@
     "status": "CLOSED",
     "source": "Business Wire",
     "date": "2026-12-22T01:18:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261217833402/en/EIGs-MidOcean-Energy-Completes-Acquisition-of-Additional-Gorgon-LNG-Interest-from-JERA/"
+    "link": "http://www.businesswire.com/news/home/20261217833402/en/EIGs-MidOcean-Energy-Completes-Acquisition-of-Additional-Gorgon-LNG-Interest-from-JERA/",
+    "industry": "Energy",
+    "country": "Other",
+    "acquirer": "MidOcean Energy",
+    "target": "JERA Gorgon Pty Ltd",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aligns with the company's strategy of acquiring minority interests in high-quality LNG assets globally while expanding its exposure to Australia's LNG sector. Additionally, it brings uncontracted LNG volumes into the company's portfolio to provide greater flexibility in marketing and managing LNG supply."
+  },
+  {
+    "title": "Trident Maritime Systems Announces Strategic Divestiture of Lake Shore Systems",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-22T02:16:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/trident-maritime-systems-announces-strategic-divestiture-of-lake-shore-systems-302973250.html"
+  },
+  {
+    "title": "Care Options for Kids Acquires Home to Stay, Expanding Home Nursing for Adults and Children",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-22T07:15:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/care-options-for-kids-acquires-home-to-stay-expanding-home-nursing-for-adults-and-children-302972786.html"
+  },
+  {
+    "title": "Copenhagen Infrastructure Partners acquires 50% stake in 1.4 GW Scottish offshore wind project from SSE",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-22T07:24:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse-302973439.html"
+  },
+  {
+    "title": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment to Deliver Autonomous Enterprise Planning",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-22T07:30:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "SAP",
+    "target": "Pigment",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to integrate Pigment's AI-native enterprise planning platform into SAP to enable autonomous enterprise planning. This move is designed to connect planning across finance, supply chain, and HR to help organizations anticipate changes and act decisively."
+  },
+  {
+    "title": "HSE Conseils, a TIC Holding Schweiz group company, acquires Dexys",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-22T08:30:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/22/3425767/0/en/hse-conseils-a-tic-holding-schweiz-group-company-acquires-dexys.html",
+    "industry": "Industrials",
+    "country": "Other",
+    "acquirer": "HSE Conseils",
+    "target": "Dexys",
+    "size_musd": null,
+    "funding": null,
+    "notes": "This acquisition strengthens the acquirer's presence in building pollutant diagnostics in northern Vaud. The companies anticipate commercial and operational synergies, as they serve similar client groups and already share laboratory workflows."
   }
 ]
