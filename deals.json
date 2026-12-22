@@ -8698,7 +8698,14 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-21T11:45:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261221004962/en/Corebridge-Financial-and-Equitable-Holdings-Receive-All-Required-Approvals-and-Consents-Merger-Transaction-Expected-to-Close-on-January-1-2027/"
+    "link": "http://www.businesswire.com/news/home/20261221004962/en/Corebridge-Financial-and-Equitable-Holdings-Receive-All-Required-Approvals-and-Consents-Merger-Transaction-Expected-to-Close-on-January-1-2027/",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Corebridge Financial",
+    "target": "Equitable Holdings",
+    "size_musd": null,
+    "funding": "Stock 100%",
+    "notes": "Rationale not stated."
   },
   {
     "title": "Marex to acquire Brazilian execution and clearing provider Nova Futura, expanding South America presence",
@@ -8824,7 +8831,14 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-21T13:00:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261221320491/en/Antenna-Research-Associates-Announces-Merger-with-Cornet-Technology-to-Extend-Its-Integrated-RF-Platform-From-Antenna-to-Network/"
+    "link": "http://www.businesswire.com/news/home/20261221320491/en/Antenna-Research-Associates-Announces-Merger-with-Cornet-Technology-to-Extend-Its-Integrated-RF-Platform-From-Antenna-to-Network/",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Antenna Research Associates",
+    "target": "Cornet Technology",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The merger combines Antenna Research Associates' RF and antenna expertise with Cornet Technology's secure networking solutions to create an integrated platform. This strategic combination aims to deliver comprehensive hardware and communications solutions from antenna to network for defense, space, and national security missions."
   },
   {
     "title": "Tentarix Announces Gilead\u2019s Exercise of Option to Acquire Immuno-Oncology Program",
@@ -8838,7 +8852,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-21T13:15:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/21/3425115/0/en/bridgebio-acquires-long-term-interest-in-uncapped-worldwide-acoramidis-royalty.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/21/3425115/0/en/bridgebio-acquires-long-term-interest-in-uncapped-worldwide-acoramidis-royalty.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "BridgeBio Pharma",
+    "target": null,
+    "size_musd": 25.0,
+    "funding": null,
+    "notes": "This investment reflects BridgeBio's conviction in the long-term sales potential of acoramidis. It allows BridgeBio to receive future royalty payments after the counterparty achieves a specified internal rate of return."
   },
   {
     "title": "TerraCap Management Acquires ~65k SF Industrial Property in Fort Lauderdale, FL",
@@ -8880,7 +8901,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-21T14:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/purestar-announces-acquisition-of-core-linen-services-strengthening-healthcare-capabilities-and-expanding-geographic-coverage-302972734.html"
+    "link": "https://www.prnewswire.com/news-releases/purestar-announces-acquisition-of-core-linen-services-strengthening-healthcare-capabilities-and-expanding-geographic-coverage-302972734.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "PureStar",
+    "target": "CORE Linen Services",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition strengthens PureStar's healthcare capabilities and creates a nationally scaled plant footprint. The combination leverages a diversified platform across hospitality and healthcare to enhance service capacity and geographic reach."
   },
   {
     "title": "CodeRabbit Acquires Cardinal, Bringing Observability to Autonomous Software Delivery",
@@ -8901,14 +8929,28 @@
     "status": "CLOSED",
     "source": "Business Wire",
     "date": "2026-12-21T14:23:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261221436937/en/TPG-Mortgage-Investment-Trust-Completes-Acquisition-of-Cherry-Hill-Mortgage-Investment-Corporation/"
+    "link": "http://www.businesswire.com/news/home/20261221436937/en/TPG-Mortgage-Investment-Trust-Completes-Acquisition-of-Cherry-Hill-Mortgage-Investment-Corporation/",
+    "industry": "Real Estate",
+    "country": "US",
+    "acquirer": "TPG Mortgage Investment Trust",
+    "target": "Cherry Hill Mortgage Investment Corporation",
+    "size_musd": null,
+    "funding": "Stock 0.3063 shares per share and Cash $0.93 per share",
+    "notes": "The acquisition is intended to build a larger, more efficient residential mortgage platform with complementary assets and greater earnings power. The company expects to realize operating efficiencies and drive accretive earnings growth through this transaction."
   },
   {
     "title": "AE Industrial Acquires Lake Shore Systems and Establishes New Maritime Engineered Technologies Platform, Pelion Defense",
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-21T15:00:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261221715924/en/AE-Industrial-Acquires-Lake-Shore-Systems-and-Establishes-New-Maritime-Engineered-Technologies-Platform-Pelion-Defense/"
+    "link": "http://www.businesswire.com/news/home/20261221715924/en/AE-Industrial-Acquires-Lake-Shore-Systems-and-Establishes-New-Maritime-Engineered-Technologies-Platform-Pelion-Defense/",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "AE Industrial",
+    "target": "Lake Shore Systems",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to establish a new maritime engineered technologies platform to support U.S. naval shipbuilding and fleet sustainment. AE Industrial intends to grow the platform by adding manufacturing capacity across the maritime supply chain."
   },
   {
     "title": "Speedball Art Products Announces Acquisition of Borden & Riley\u00ae, Clearprint\u00ae, Higgins\u00ae, Koh-I-Noor\u00ae USA, and Turpenoid\u00ae Brands and Related Assets",
@@ -8965,5 +9007,26 @@
     "source": "PR Newswire",
     "date": "2026-12-21T17:56:00+00:00",
     "link": "https://www.prnewswire.com/news-releases/sunbelt-solomon-acquires-iom-components-adding-systems-integration-and-engineered-power-distribution-capabilities-302973013.html"
+  },
+  {
+    "title": "Harbour Group's Symmons Acquires Seachrome",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-21T19:17:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/harbour-groups-symmons-acquires-seachrome-302972994.html"
+  },
+  {
+    "title": "Advantage Services Group Expands Mid-Atlantic Footprint with Acquisition of Cool Breeze",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-21T21:10:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/advantage-services-group-expands-mid-atlantic-footprint-with-acquisition-of-cool-breeze-302973095.html"
+  },
+  {
+    "title": "EIG&apos;s MidOcean Energy Completes Acquisition of Additional Gorgon LNG Interest from JERA",
+    "status": "CLOSED",
+    "source": "Business Wire",
+    "date": "2026-12-22T01:18:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261217833402/en/EIGs-MidOcean-Energy-Completes-Acquisition-of-Additional-Gorgon-LNG-Interest-from-JERA/"
   }
 ]
