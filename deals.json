@@ -8859,7 +8859,14 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-21T13:05:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261221142156/en/Tentarix-Announces-Gilead%E2%80%99s-Exercise-of-Option-to-Acquire-Immuno-Oncology-Program/"
+    "link": "http://www.businesswire.com/news/home/20261221142156/en/Tentarix-Announces-Gilead%E2%80%99s-Exercise-of-Option-to-Acquire-Immuno-Oncology-Program/",
+    "industry": "Healthcare",
+    "country": "Other",
+    "acquirer": "Gilead",
+    "target": "Tentarix",
+    "size_musd": null,
+    "funding": null,
+    "notes": "Gilead is exercising its option to acquire a specific immuno-oncology program from Tentarix. The acquisition aims to further develop and integrate this program into Gilead's oncology portfolio."
   },
   {
     "title": "BridgeBio Acquires Long-Term Interest in Uncapped Worldwide Acoramidis Royalty",
@@ -9041,7 +9048,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-21T21:10:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/advantage-services-group-expands-mid-atlantic-footprint-with-acquisition-of-cool-breeze-302973095.html"
+    "link": "https://www.prnewswire.com/news-releases/advantage-services-group-expands-mid-atlantic-footprint-with-acquisition-of-cool-breeze-302973095.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Advantage Services Group",
+    "target": "Cool Breeze Heating & Air Conditioning",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition marks Advantage Services Group's entry into Maryland and expands its Mid-Atlantic footprint. It also introduces plumbing services to the regional platform, aligning it with the company's multi-trade business model."
   },
   {
     "title": "EIG&apos;s MidOcean Energy Completes Acquisition of Additional Gorgon LNG Interest from JERA",
@@ -9062,7 +9076,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-22T02:16:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/trident-maritime-systems-announces-strategic-divestiture-of-lake-shore-systems-302973250.html"
+    "link": "https://www.prnewswire.com/news-releases/trident-maritime-systems-announces-strategic-divestiture-of-lake-shore-systems-302973250.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "AE Industrial Partners",
+    "target": "Lake Shore Systems",
+    "size_musd": null,
+    "funding": null,
+    "notes": "This divestiture allows Trident Maritime Systems to focus on its core position as an integrator of distributed and outfitting systems and vessel modules. The transaction enables Lake Shore Systems to partner with a new owner to invest in its people, facilities, and products."
   },
   {
     "title": "Care Options for Kids Acquires Home to Stay, Expanding Home Nursing for Adults and Children",
@@ -9105,5 +9126,222 @@
     "size_musd": null,
     "funding": null,
     "notes": "This acquisition strengthens the acquirer's presence in building pollutant diagnostics in northern Vaud. The companies anticipate commercial and operational synergies, as they serve similar client groups and already share laboratory workflows."
+  },
+  {
+    "title": "Monroe Capital Supports New State Capital Partners\u2019 Acquisition of Access",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-22T11:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261222993512/en/Monroe-Capital-Supports-New-State-Capital-Partners%E2%80%99-Acquisition-of-Access/"
+  },
+  {
+    "title": "Pye-Barker Fire & Safety Acquires Cache Valley Fire Protection, LLC., Expanding Fire Suppression Services in Utah, Idaho and Wyoming",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-22T11:33:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/pye-barker-fire--safety-acquires-cache-valley-fire-protection-llc-expanding-fire-suppression-services-in-utah-idaho-and-wyoming-302972997.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Pye-Barker Fire & Safety",
+    "target": "Cache Valley Fire Protection, LLC",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition strengthens Pye-Barker's full-service fire protection offerings in Utah, Southern Idaho and Southwest Wyoming. It enables the company to build on the target's commitment to service and reach more customers in the West."
+  },
+  {
+    "title": "Inventus Completes Acquisition of the Historic High-Grade Golden Rose Mine and Provides Pardo Operations Update",
+    "status": "CLOSED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-22T12:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update.html",
+    "industry": "Materials",
+    "country": "CA",
+    "acquirer": "Inventus Mining Corp",
+    "target": "Conquest Resources Limited",
+    "size_musd": null,
+    "funding": "Stock 100%",
+    "notes": "The acquisition expands the company's regional land position and provides a high-grade historic gold resource near its flagship Pardo project. The proximity of the two properties allows for potential synergies in sharing personnel, equipment, and exploration infrastructure."
+  },
+  {
+    "title": "Macerich Acquires Westland Mall in Miami-Dade County, FL for Approximately $125 Million",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-22T12:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/22/3425851/0/en/macerich-acquires-westland-mall-in-miami-dade-county-fl-for-approximately-125-million.html"
+  },
+  {
+    "title": "Apollo Funds to Acquire Strategic Minority Interest in Silicon Ranch, a Leading US Independent Power Producer",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-22T13:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/22/3425887/0/en/apollo-funds-to-acquire-strategic-minority-interest-in-silicon-ranch-a-leading-us-independent-power-producer.html"
+  },
+  {
+    "title": "Infleqtion to Acquire Rydberg Technologies, Accelerating the Commercialization of Quantum RF Sensing",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-22T13:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261222538245/en/Infleqtion-to-Acquire-Rydberg-Technologies-Accelerating-the-Commercialization-of-Quantum-RF-Sensing/",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Infleqtion",
+    "target": "Rydberg Technologies",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to unite two quantum RF sensing teams to accelerate the development and commercialization of smaller, more versatile radio receivers. This move is intended to strengthen Infleqtion's quantum RF portfolio and broaden its reach to national security and commercial customers."
+  },
+  {
+    "title": "24 Seven Acquires Staffing Firm Ursus",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-22T13:06:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/24-seven-acquires-staffing-firm-ursus-302972155.html"
+  },
+  {
+    "title": "AAR completes acquisition of controlling interest in MRO Holdings",
+    "status": "CLOSED",
+    "source": "PR Newswire",
+    "date": "2026-12-22T13:16:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html"
+  },
+  {
+    "title": "Peakhill Capital Acquires Westboro Management Ltd., with Derek Serra and Members of Westboro\u2019s Executive and Management Teams Participating as Equity Investors",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-22T13:29:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/22/3425931/0/en/peakhill-capital-acquires-westboro-management-ltd-with-derek-serra-and-members-of-westboro-s-executive-and-management-teams-participating-as-equity-investors.html",
+    "industry": "Financials",
+    "country": "CA",
+    "acquirer": "Peakhill Capital",
+    "target": "Westboro Management Ltd.",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition provides Westboro with financial strength and institutional resources to support its continued growth and lending platform. It aims to support established management while preserving Westboro\u2019s entrepreneurial culture and existing broker relationships."
+  },
+  {
+    "title": "H.B. Fuller Completes Acquisition of Advanced Medical Solutions to Create World\u2019s Second Largest Tissue Bonding Adhesives Company",
+    "status": "CLOSED",
+    "source": "Business Wire",
+    "date": "2026-12-22T13:30:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261222412776/en/H.B.-Fuller-Completes-Acquisition-of-Advanced-Medical-Solutions-to-Create-World%E2%80%99s-Second-Largest-Tissue-Bonding-Adhesives-Company/",
+    "industry": "Healthcare",
+    "country": "Other",
+    "acquirer": "H.B. Fuller",
+    "target": "Advanced Medical Solutions Group plc",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition strengthens the acquirer's position in high-growth medical segments and advances its transformation into a higher-margin business. It is expected to create a scaled medical platform with immediate cross-selling opportunities and synergy potential."
+  },
+  {
+    "title": "Bridge Green Upcycle acquires Ampersand Power Systems to advance energy storage with low-cost, domestically repurposed batteries",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-22T13:30:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/bridge-green-upcycle-acquires-ampersand-power-systems-to-advance-energy-storage-with-low-cost-domestically-repurposed-batteries-302973057.html",
+    "industry": "Energy",
+    "country": "US",
+    "acquirer": "Bridge Green Upcycle",
+    "target": "Ampersand Power Systems",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition integrates advanced battery management technology to enable different types of used batteries to operate together safely as a single energy storage system. This expands Bridge Green's ability to repurpose batteries for data center and industrial applications while building a domestic supply chain."
+  },
+  {
+    "title": "Sweet Harvest Foods Acquires Local Hive to Expand in Fast-Growing Honey Category",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-22T14:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261222785999/en/Sweet-Harvest-Foods-Acquires-Local-Hive-to-Expand-in-Fast-Growing-Honey-Category/",
+    "industry": "Consumer",
+    "country": "US",
+    "acquirer": "Sweet Harvest Foods",
+    "target": "Local Hive",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to expand Sweet Harvest Foods' reach in the fast-growing honey category by leveraging Local Hive's loyal following and unique customer base. The deal also seeks to provide the scale needed to further invest in innovation, quality, and bee health for both brands."
+  },
+  {
+    "title": "Chubb to Acquire ASSA Seguros, Grupo ASSA's Insurance Business and the #1 Privately Held Insurer in Central America, for $1.2 Billion",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-22T14:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/chubb-to-acquire-assa-seguros-grupo-assas-insurance-business-and-the-1-privately-held-insurer-in-central-america-for-1-2-billion-302973666.html",
+    "industry": "Financials",
+    "country": "Other",
+    "acquirer": "Chubb",
+    "target": "ASSA Seguros",
+    "size_musd": 1200.0,
+    "funding": "All cash",
+    "notes": "This acquisition adds the leading private insurance group in Central America to Chubb's portfolio, diversifying its business across geography, distribution, and product. The deal is expected to be immediately accretive to earnings and generate a strong return on invested capital."
+  },
+  {
+    "title": "Sterling Organization Acquires Renaissance Creek, a Safeway-Anchored Center in Roseville, California",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-22T14:04:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/sterling-organization-acquires-renaissance-creek-a-safeway-anchored-center-in-roseville-california-302973674.html"
+  },
+  {
+    "title": "Integrity Care Group Expands Kansas Healthcare Network with Acquisition of Three NextCare Clinics",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-22T14:04:09+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/22/3426011/0/en/integrity-care-group-expands-kansas-healthcare-network-with-acquisition-of-three-nextcare-clinics.html"
+  },
+  {
+    "title": "THE WENDY'S COMPANY TO ACQUIRE 163 MERITAGE RESTAURANTS",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-22T14:15:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/the-wendys-company-to-acquire-163-meritage-restaurants-302973686.html",
+    "industry": "Consumer",
+    "country": "US",
+    "acquirer": "The Wendy's Company",
+    "target": "Meritage Hospitality Group",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition fits within the company's existing operations, allowing it to leverage infrastructure and scale to improve restaurant performance. It is a critical part of the company's strategy to grow customer traffic, market share, and profitability."
+  },
+  {
+    "title": "ZS INVESTIGATION ALERT: Sadis & Goldberg Investigates Merger of Zscaler (ZS) with CrowdStrike Holdings (CRWD) For Breaches of Fiduciary Duties and Unfair Price",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-22T15:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/zs-investigation-alert-sadis--goldberg-investigates-merger-of-zscaler-zs-with-crowdstrike-holdings-crwd-for-breaches-of-fiduciary-duties-and-unfair-price-302972971.html"
+  },
+  {
+    "title": "SCG Acquires Kimberlite Partners to Scale Its NetSuite and Managed Services Practices",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-22T16:03:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261222688358/en/SCG-Acquires-Kimberlite-Partners-to-Scale-Its-NetSuite-and-Managed-Services-Practices/",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "SCG",
+    "target": "Kimberlite Partners",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition deepens SCG's NetSuite and managed services practices by integrating Kimberlite's proven service model and expertise. It also allows Kimberlite clients to access SCG's broader capabilities in Salesforce, data, and AI services."
+  },
+  {
+    "title": "Extreme Steel Inc. Announces Acquisition of Gira Steel to Expand Fabrication Capabilities and Geographic Footprint",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-22T16:31:52+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/22/3426274/0/en/extreme-steel-inc-announces-acquisition-of-gira-steel-to-expand-fabrication-capabilities-and-geographic-footprint.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Extreme Steel Inc.",
+    "target": "Gira Steel, LLC",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands Extreme Steel's geographic footprint into the Carolinas and increases its structural steel fabrication capacity. The companies intend to leverage combined expertise and resources to better serve customers across the Southeast and beyond."
+  },
+  {
+    "title": "LDR Partners Acquires Rosa Operating, Nationwide Manufacturer of TEKtube\u00ae Boiler and Heat-Exchanger Tubing",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-22T16:45:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/ldr-partners-acquires-rosa-operating-nationwide-manufacturer-of-tektube-boiler-and-heat-exchanger-tubing-302973764.html"
   }
 ]
