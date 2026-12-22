@@ -7375,7 +7375,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-16T15:50:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/skf-to-acquire-dynamox-accelerating-growth-in-services-and-ai-driven-predictive-maintenance-302969482.html"
+    "link": "https://www.prnewswire.com/news-releases/skf-to-acquire-dynamox-accelerating-growth-in-services-and-ai-driven-predictive-maintenance-302969482.html",
+    "industry": "Industrials",
+    "country": "Other",
+    "acquirer": "SKF",
+    "target": "Dynamox",
+    "size_musd": 110.0,
+    "funding": null,
+    "notes": "The acquisition adds a fast-growing, AI-enabled platform to accelerate SKF's strategy to scale intelligent, digitally enabled services. It aims to strengthen SKF's position in the predictive maintenance market by combining global reach and industrial expertise with complementary wireless technology."
   },
   {
     "title": "Objectway Completes the Acquisition of SLIB, Expanding Its Presence in Capital Markets and Strengthening Its Pan-European Position",
@@ -8698,7 +8705,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-21T11:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/dupont-to-acquire-nelipak-healthcare-packaging-302972350.html"
+    "link": "https://www.prnewswire.com/news-releases/dupont-to-acquire-nelipak-healthcare-packaging-302972350.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "DuPont",
+    "target": "Nelipak Corporation",
+    "size_musd": 1625.0,
+    "funding": "All cash",
+    "notes": "This acquisition strengthens DuPont's position in higher-growth healthcare markets and enhances its offerings for medical packaging and devices. By combining Nelipak's design capabilities and customer relationships with its existing portfolio, DuPont expects to accelerate growth and expand its total addressable market."
   },
   {
     "title": "Corebridge Financial and Equitable Holdings Receive All Required Approvals and Consents; Merger Transaction Expected to Close on January 1, 2027",
@@ -8901,7 +8915,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-21T13:55:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/21/3425164/0/en/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/21/3425164/0/en/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai.html",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "Arctic Wolf",
+    "target": "RAD Security",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to extend Arctic Wolf's Aurora Superintelligence Platform by integrating RAD Security's capabilities to help organizations discover, govern, and secure AI tools and workflows. This will enable customers to defend against emerging AI-powered threats while securely adopting AI technologies across their businesses."
   },
   {
     "title": "Northrim BanCorp, Inc. and PBCO Financial Corporation Announce Regulatory Approvals and Anticipated Merger Closing Date",
@@ -9097,7 +9118,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-22T07:24:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse-302973439.html"
+    "link": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse-302973439.html",
+    "industry": "Energy",
+    "country": "Other",
+    "acquirer": "Copenhagen Infrastructure Partners",
+    "target": "Berwick Bank B",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The partnership combines SSE's development and construction experience with Copenhagen Infrastructure Partners' expertise as a global renewable energy investor. The acquisition aims to progress the project toward a final investment decision in 2027 to deliver clean, affordable power to the UK grid."
   },
   {
     "title": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment to Deliver Autonomous Enterprise Planning",
@@ -9132,7 +9160,14 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-22T11:00:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261222993512/en/Monroe-Capital-Supports-New-State-Capital-Partners%E2%80%99-Acquisition-of-Access/"
+    "link": "http://www.businesswire.com/news/home/20261222993512/en/Monroe-Capital-Supports-New-State-Capital-Partners%E2%80%99-Acquisition-of-Access/",
+    "industry": "Other",
+    "country": "US",
+    "acquirer": "New State Capital Partners",
+    "target": "Access",
+    "size_musd": null,
+    "funding": null,
+    "notes": "Rationale not stated."
   },
   {
     "title": "Pye-Barker Fire & Safety Acquires Cache Valley Fire Protection, LLC., Expanding Fire Suppression Services in Utah, Idaho and Wyoming",
@@ -9286,7 +9321,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-22T14:04:09+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/22/3426011/0/en/integrity-care-group-expands-kansas-healthcare-network-with-acquisition-of-three-nextcare-clinics.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/22/3426011/0/en/integrity-care-group-expands-kansas-healthcare-network-with-acquisition-of-three-nextcare-clinics.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Integrity Care Group",
+    "target": "NextCare",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to expand the company's healthcare network and improve access to care in Lawrence and the greater Wichita area. It also reflects the company's commitment to strengthening resources in the communities it serves."
   },
   {
     "title": "THE WENDY'S COMPANY TO ACQUIRE 163 MERITAGE RESTAURANTS",
@@ -9343,5 +9385,33 @@
     "source": "PR Newswire",
     "date": "2026-12-22T16:45:00+00:00",
     "link": "https://www.prnewswire.com/news-releases/ldr-partners-acquires-rosa-operating-nationwide-manufacturer-of-tektube-boiler-and-heat-exchanger-tubing-302973764.html"
+  },
+  {
+    "title": "Inszone Insurance Services Acquires Corkhill Insurance Agency, Adding 50 Years of Family History in Orlando",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-22T17:30:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261216200512/en/Inszone-Insurance-Services-Acquires-Corkhill-Insurance-Agency-Adding-50-Years-of-Family-History-in-Orlando/",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Inszone Insurance Services",
+    "target": "Corkhill Insurance Agency",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands Inszone's presence in Florida and allows the target's clients to access the acquirer's expanded markets, technology, and back-office resources."
+  },
+  {
+    "title": "TRM Equity Acquires UPG Electrical Business",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-22T18:12:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/trm-equity-acquires-upg-electrical-business-302973854.html"
+  },
+  {
+    "title": "PharmaCorp Closes Previously Announced Acquisition of a PharmaChoice Canada-Bannered Pharmacy in Western Canada and Provides Acquisition Pipeline Update",
+    "status": "CLOSED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-22T18:53:25+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update.html"
   }
 ]
