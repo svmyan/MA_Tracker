@@ -9048,7 +9048,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-21T17:13:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/bkf-acquires-otak-creating-premier-western-aec-firm-and-anchoring-transformational-year-of-strategic-growth-302972979.html"
+    "link": "https://www.prnewswire.com/news-releases/bkf-acquires-otak-creating-premier-western-aec-firm-and-anchoring-transformational-year-of-strategic-growth-302972979.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "BKF",
+    "target": "Otak",
+    "size_musd": null,
+    "funding": null,
+    "notes": "This partnership aims to create a premier Western AEC firm and anchor a transformational year of strategic growth by providing comprehensive, end-to-end project lifecycle solutions. The combination expands the acquirer's geographic footprint into the Pacific Northwest and Rocky Mountain regions while introducing new service capabilities."
   },
   {
     "title": "Sunbelt Solomon Acquires IOM Components, Adding Systems Integration and Engineered Power Distribution Capabilities",
@@ -9251,7 +9258,14 @@
     "status": "CLOSED",
     "source": "PR Newswire",
     "date": "2026-12-22T13:16:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html"
+    "link": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html",
+    "industry": "Industrials",
+    "country": "Other",
+    "acquirer": "AAR CORP.",
+    "target": "MRO Holdings",
+    "size_musd": 4000.0,
+    "funding": "Cash 55.6%, Stock 44.4%",
+    "notes": "The acquisition expands AAR's aviation aftermarket platform and creates a significant heavy maintenance footprint across the Americas. It is expected to drive growth in component repair volume, create new channels for distribution, and enhance data collection for software offerings."
   },
   {
     "title": "Peakhill Capital Acquires Westboro Management Ltd., with Derek Serra and Members of Westboro\u2019s Executive and Management Teams Participating as Equity Investors",
@@ -9433,14 +9447,28 @@
     "status": "CLOSED",
     "source": "GlobeNewswire",
     "date": "2026-12-22T18:53:25+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/22/3426399/0/en/pharmacorp-closes-previously-announced-acquisition-of-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update.html",
+    "industry": "Healthcare",
+    "country": "CA",
+    "acquirer": "PharmaCorp",
+    "target": null,
+    "size_musd": 2.3,
+    "funding": "All cash",
+    "notes": "PharmaCorp acquired the pharmacy to build operational scale through the integration of high-quality, community pharmacies into its platform. The transaction supports the company's growth strategy of expanding its national network of pharmacies."
   },
   {
     "title": "MIMEDX and Sanara MedTech Announce Termination of FTC Waiting Period in Connection with MIMEDX\u2019s Proposed Acquisition of Sanara MedTech",
     "status": "DISPUTE",
     "source": "GlobeNewswire",
     "date": "2026-12-22T23:00:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/22/3426524/0/en/mimedx-and-sanara-medtech-announce-termination-of-ftc-waiting-period-in-connection-with-mimedx-s-proposed-acquisition-of-sanara-medtech.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/22/3426524/0/en/mimedx-and-sanara-medtech-announce-termination-of-ftc-waiting-period-in-connection-with-mimedx-s-proposed-acquisition-of-sanara-medtech.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "MiMedx Group, Inc",
+    "target": "Sanara MedTech, Inc.",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The combination is expected to create one of the largest surgical regenerative medicine companies. It is intended to benefit patients and create new avenues of growth for the combined entity."
   },
   {
     "title": "Investment Vehicles Managed or Advised by Sixth Street Completes Acquisition of Majority Stake in Monument Re",
@@ -9455,5 +9483,145 @@
     "size_musd": null,
     "funding": null,
     "notes": "The acquisition aims to support the company's long-term strategic growth plan."
+  },
+  {
+    "title": "Solidion Technology (NASDAQ: STI) Completes All-Cash Acquisition of Expion Energy's (NASDAQ: ENGY) Lithium Iron Phosphate Battery Business, Accelerating Commercialization Strategy",
+    "status": "CLOSED",
+    "source": "PR Newswire",
+    "date": "2026-12-23T11:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/solidion-technology-nasdaq-sti-completes-all-cash-acquisition-of-expion-energys-nasdaq-engy-lithium-iron-phosphate-battery-business-accelerating-commercialization-strategy-302974052.html",
+    "industry": "Energy",
+    "country": "US",
+    "acquirer": "Solidion Technology",
+    "target": "Expion Energy",
+    "size_musd": null,
+    "funding": "All cash",
+    "notes": "The acquisition marks a significant milestone in Solidion's transition from technology development to increased commercialization. The business serves as a commercial platform through which Solidion intends to implement its proprietary battery technologies and expand into additional energy storage markets."
+  },
+  {
+    "title": "Pulmatrix, Inc. Announces Reverse Stock Split in Connection with the Proposed Merger with Eos SENOLYTIX",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-23T12:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/pulmatrix-inc-announces-reverse-stock-split-in-connection-with-the-proposed-merger-with-eos-senolytix-302974167.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Pulmatrix",
+    "target": "Eos SENOLYTIX",
+    "size_musd": null,
+    "funding": null,
+    "notes": "Rationale not stated."
+  },
+  {
+    "title": "Clairvest Agrees to Acquire Terre Haute and del Lago from Churchill Downs",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-23T12:30:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/23/3426689/0/en/clairvest-agrees-to-acquire-terre-haute-and-del-lago-from-churchill-downs.html"
+  },
+  {
+    "title": "Viking Mergers & Acquisitions Advises EMCI Wireless and Com-Tech on Their Sale to StoneOne",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-23T13:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/viking-mergers--acquisitions-advises-emci-wireless-and-com-tech-on-their-sale-to-stoneone-302973924.html"
+  },
+  {
+    "title": "First Principles Tech Acquires PAIRIN, Strengthening Its AI-Native Workforce Development Offerings",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-23T13:47:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/first-principles-tech-acquires-pairin-strengthening-its-ai-native-workforce-development-offerings-302974061.html"
+  },
+  {
+    "title": "StoneOne Acquires EMCI and Com-Tech, Further Strengthening Its Security and Critical Communications Capabilities in Florida",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-23T14:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/23/3426770/0/en/stoneone-acquires-emci-and-com-tech-further-strengthening-its-security-and-critical-communications-capabilities-in-florida.html",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "StoneOne",
+    "target": "EMCI and Com-Tech",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands StoneOne\u2019s presence in Florida's critical communications market. It allows the company to extend its service network and public safety capabilities across the state's major markets."
+  },
+  {
+    "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-23T14:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "Palo Alto Networks",
+    "target": "Terra Security",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to unite AI-powered offense and defense by integrating Terra Security's agentic offensive security solutions into the Palo Alto Networks Cortex platform. This will enable organizations to continuously validate exposures and remediate attack paths at machine speed to counter AI-driven threats."
+  },
+  {
+    "title": "UMB Financial Corporation Announces Receipt of Regulatory Approvals to Acquire El Dorado Savings Bank, F.S.B.",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-23T14:15:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261223700639/en/UMB-Financial-Corporation-Announces-Receipt-of-Regulatory-Approvals-to-Acquire-El-Dorado-Savings-Bank-F.S.B./"
+  },
+  {
+    "title": "TransDigm's Extant Aerospace Completes Acquisition of Woodward Product Lines",
+    "status": "CLOSED",
+    "source": "PR Newswire",
+    "date": "2026-12-23T14:21:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/transdigms-extant-aerospace-completes-acquisition-of-woodward-product-lines-302974392.html"
+  },
+  {
+    "title": "Century Living Acquires Former Regal Continental Theater Site in Denver, Begins Construction on Two-Building, 333-Unit Apartment Community",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-23T14:56:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/century-living-acquires-former-regal-continental-theater-site-in-denver-begins-construction-on-two-building-333-unit-apartment-community-302973344.html",
+    "industry": "Real Estate",
+    "country": "US",
+    "acquirer": "Century Living",
+    "target": "Regal Continental Theater site",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to revitalize the iconic site by constructing a new 333-unit apartment community with retail space. The project is designed to help meet the need for more housing while creating new businesses and gathering spaces."
+  },
+  {
+    "title": "Michelin to acquire IMPREG Group, continuing its growth in Polymer Composite Solutions",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-23T16:45:12+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/23/3427013/0/en/michelin-to-acquire-impreg-group-continuing-its-growth-in-polymer-composite-solutions.html",
+    "industry": "Industrials",
+    "country": "Other",
+    "acquirer": "Michelin",
+    "target": "IMPREG Group",
+    "size_musd": null,
+    "funding": "All cash",
+    "notes": "This acquisition allows Michelin to become a significant player in the water network rehabilitation market by leveraging its expertise in polymer composites. The target's cured-in-place pipe lining technology will complement Michelin's existing Polymer Composite Solutions portfolio."
+  },
+  {
+    "title": "Arcline-Backed Continental Aerospace Technologies Announces Acquisition of Aircraft Specialties Services",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-23T17:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-announces-acquisition-of-aircraft-specialties-services-302974433.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Continental Aerospace Technologies",
+    "target": "Aircraft Specialties Services",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to strengthen the acquirer's aftermarket service network by integrating the target's engine component machining expertise. This partnership ensures the long-term availability of specialized repair services for the piston aircraft market."
+  },
+  {
+    "title": "Inszone Insurance Services Acquires Domitrovich Insurance, Expanding Its Michigan Presence in the Upper Peninsula",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-23T17:15:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261222593428/en/Inszone-Insurance-Services-Acquires-Domitrovich-Insurance-Expanding-Its-Michigan-Presence-in-the-Upper-Peninsula/"
   }
 ]
