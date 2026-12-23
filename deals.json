@@ -4190,7 +4190,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-04T13:54:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/omega-advisors-advises-zt-automotive-on-landmark-acquisition-of-five-jack-daniels-dealerships-302957566.html"
+    "link": "https://www.prnewswire.com/news-releases/omega-advisors-advises-zt-automotive-on-landmark-acquisition-of-five-jack-daniels-dealerships-302957566.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "ZT Automotive",
+    "target": "Jack Daniels dealerships",
+    "size_musd": null,
+    "funding": null,
+    "notes": "This acquisition marks ZT Automotive's first expansion into the Northeast, establishing a significant presence in New Jersey. The deal adds the Porsche, Audi, Volkswagen, and Kia brands to ZT Automotive's portfolio, leveraging the Jack Daniels group's strong foundation for growth."
   },
   {
     "title": "Third Space Partners\u2019 Portfolio Company Quest Events Acquires Musical Chairs, Scaling Its Live Music Business with Turnkey Backstage Services",
@@ -7326,7 +7333,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-16T14:21:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/ga-group-announces-acquisition-of-nardella--taylor-field-examinations-302968834.html"
+    "link": "https://www.prnewswire.com/news-releases/ga-group-announces-acquisition-of-nardella--taylor-field-examinations-302968834.html",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "GA Group",
+    "target": "Nardella & Taylor Field Examinations",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands GA Group's lender services platform and strengthens its consumer-focused field examination expertise. It aims to create a more comprehensive platform by integrating field examination, collateral valuation, and diligence solutions."
   },
   {
     "title": "Creative Planning Acquires San Jose-Based Potentia Wealth, Expanding Integrated Wealth Management for Bay Area Families",
@@ -9573,7 +9587,14 @@
     "status": "CLOSED",
     "source": "PR Newswire",
     "date": "2026-12-23T14:21:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/transdigms-extant-aerospace-completes-acquisition-of-woodward-product-lines-302974392.html"
+    "link": "https://www.prnewswire.com/news-releases/transdigms-extant-aerospace-completes-acquisition-of-woodward-product-lines-302974392.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "TransDigm Group",
+    "target": "Woodward HRT, Inc.",
+    "size_musd": 240.0,
+    "funding": "All cash",
+    "notes": "The acquisition strengthens TransDigm's commercial and defense product portfolio and expands its capabilities to support critical military platforms. It enables the company to provide OEM products, aftermarket spare parts, and repair and overhaul services to support a broad installed base."
   },
   {
     "title": "Century Living Acquires Former Regal Continental Theater Site in Denver, Begins Construction on Two-Building, 333-Unit Apartment Community",
@@ -9622,6 +9643,62 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-23T17:15:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261222593428/en/Inszone-Insurance-Services-Acquires-Domitrovich-Insurance-Expanding-Its-Michigan-Presence-in-the-Upper-Peninsula/"
+    "link": "http://www.businesswire.com/news/home/20261222593428/en/Inszone-Insurance-Services-Acquires-Domitrovich-Insurance-Expanding-Its-Michigan-Presence-in-the-Upper-Peninsula/",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Inszone Insurance Services",
+    "target": "Domitrovich Insurance",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands the acquirer's Michigan presence into the Upper Peninsula. It allows the target's clients to gain access to the expanded markets, technology, and back-office resources of a national platform."
+  },
+  {
+    "title": "ITG, Inc. Closes Acquisition of Certain Assets of Dotcom, LLC",
+    "status": "CLOSED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-23T21:05:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/23/3427122/0/en/itg-inc-closes-acquisition-of-certain-assets-of-dotcom-llc.html",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "ITG, Inc.",
+    "target": "Dotcom, LLC",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The transaction is expected to strengthen ITG's Infrastructure Deployment business by expanding its presence and share of work in key Southeast communications infrastructure markets. It also adds scale with an existing core customer and brings new customers to ITG."
+  },
+  {
+    "title": "Active Interest Media Acquires Annie's Attic Brands and Assets, Establishes Fiber Arts & Crafts Group",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-23T21:48:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/active-interest-media-acquires-annies-attic-brands-and-assets-establishes-fiber-arts--crafts-group-302974582.html"
+  },
+  {
+    "title": "Prime Drink Group Agrees to Extension of Deadline to Acquire Prime Capital Investments Inc.",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-23T22:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261223435691/en/Prime-Drink-Group-Agrees-to-Extension-of-Deadline-to-Acquire-Prime-Capital-Investments-Inc./",
+    "industry": "Financials",
+    "country": "Other",
+    "acquirer": "Prime Drink Group",
+    "target": "Prime Capital Investments Inc.",
+    "size_musd": null,
+    "funding": null,
+    "notes": "Rationale not stated."
+  },
+  {
+    "title": "Torch Key Asset Management Completes Acquisition of siffron, a Leading Provider of In-Store Merchandising and Display Solutions, From The Riverside Company",
+    "status": "CLOSED",
+    "source": "Business Wire",
+    "date": "2026-12-23T23:02:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261223095679/en/Torch-Key-Asset-Management-Completes-Acquisition-of-siffron-a-Leading-Provider-of-In-Store-Merchandising-and-Display-Solutions-From-The-Riverside-Company/",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Torch Key Asset Management",
+    "target": "siffron",
+    "size_musd": null,
+    "funding": null,
+    "notes": "Rationale not stated"
   }
 ]
