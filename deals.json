@@ -8649,7 +8649,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-19T07:45:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/19/3424769/0/en/acquisition-of-sfr-bouygues-telecom-free-iliad-group-and-orange-sign-a-binding-agreement-with-altice-france-and-a-collective-agreement-with-trade-unions.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/19/3424769/0/en/acquisition-of-sfr-bouygues-telecom-free-iliad-group-and-orange-sign-a-binding-agreement-with-altice-france-and-a-collective-agreement-with-trade-unions.html",
+    "industry": "Telecom & Media",
+    "country": "Other",
+    "acquirer": "Bouygues Telecom, Free-iliad Group and Orange",
+    "target": "SFR",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to strengthen the operators' long-term capacity to invest and innovate while improving infrastructure efficiency and robustness. It also seeks to prepare networks for future customer needs while preserving a competitive environment."
   },
   {
     "title": "Perion Announces Next Steps in Merger with Affle",
@@ -8684,7 +8691,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-21T07:00:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/21/3424878/0/en/spie-acquires-sigma-technology-energy-solutions-expanding-into-electric-vehicle-charging-infrastructure-in-poland.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/21/3424878/0/en/spie-acquires-sigma-technology-energy-solutions-expanding-into-electric-vehicle-charging-infrastructure-in-poland.html",
+    "industry": "Energy",
+    "country": "Other",
+    "acquirer": "SPIE",
+    "target": "SIGMA Technology & Energy Solutions",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition strengthens SPIE's capabilities in electromobility and energy infrastructure in Poland. It allows the company to integrate specialized expertise in electric vehicle charging infrastructure into its existing portfolio."
   },
   {
     "title": "STMicroelectronics expands silicon-photonics design and development capabilities with closing of the acquisition of PICadvanced",
@@ -9132,7 +9146,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-22T07:15:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/care-options-for-kids-acquires-home-to-stay-expanding-home-nursing-for-adults-and-children-302972786.html"
+    "link": "https://www.prnewswire.com/news-releases/care-options-for-kids-acquires-home-to-stay-expanding-home-nursing-for-adults-and-children-302972786.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Care Options for Kids",
+    "target": "Home to Stay",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands the company's home nursing services for adults and children into eight Pennsylvania counties. The deal allows local teams to access additional technology and operational support while sharing best practices with a national clinical network."
   },
   {
     "title": "Copenhagen Infrastructure Partners acquires 50% stake in 1.4 GW Scottish offshore wind project from SSE",
@@ -9735,5 +9756,19 @@
     "source": "GlobeNewswire",
     "date": "2026-12-24T02:58:08+00:00",
     "link": "https://www.globenewswire.com/en/news-release/2026/12/24/3427192/0/en/nebari-partners-llc-acquires-securities-of-sranan-gold-corp.html"
+  },
+  {
+    "title": "Hyperscale Data Announces Intent to Launch a Cash Tender Offer to Acquire Up to $5,000,000 of Outstanding Shares at $0.19 Per Share",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-24T11:30:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/hyperscale-data-announces-intent-to-launch-a-cash-tender-offer-to-acquire-up-to-5-000-000-of-outstanding-shares-at-0-19-per-share-302974663.html",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Hyperscale Data",
+    "target": "Hyperscale Data",
+    "size_musd": 5.0,
+    "funding": "All cash",
+    "notes": "The company intends to repurchase its own shares to address the disconnect between its market valuation and the strength of its balance sheet. This tender offer is intended to provide stockholders with an opportunity for liquidity at a premium while allowing the company to repurchase shares at a value it believes is undervalued."
   }
 ]
