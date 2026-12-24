@@ -9069,7 +9069,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-21T17:08:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/valmet-establishes-new-share-based-incentive-plans-for-key-employees-and-acquires-own-shares-302972974.html"
+    "link": "https://www.prnewswire.com/news-releases/valmet-establishes-new-share-based-incentive-plans-for-key-employees-and-acquires-own-shares-302972974.html",
+    "industry": "Industrials",
+    "country": "Other",
+    "acquirer": "Valmet",
+    "target": null,
+    "size_musd": null,
+    "funding": null,
+    "notes": "Rationale not stated."
   },
   {
     "title": "BKF Acquires Otak, Creating Premier Western AEC Firm and Anchoring Transformational Year of Strategic Growth",
@@ -9818,7 +9825,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-24T15:30:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-announces-acquisition-of-aerotec-engines-ltd-302974855.html"
+    "link": "https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-announces-acquisition-of-aerotec-engines-ltd-302974855.html",
+    "industry": "Industrials",
+    "country": "CA",
+    "acquirer": "Continental Aerospace Technologies",
+    "target": "AeroTec Engines Ltd.",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition extends Continental's aftermarket service network into Canada and the Northeastern United States. This move brings world-class overhaul capability closer to piston aircraft owners and operators in the region."
   },
   {
     "title": "Quarterhill Completes Acquisition of Conduent Tolling Solutions Business",
