@@ -9097,7 +9097,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-21T19:17:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/harbour-groups-symmons-acquires-seachrome-302972994.html"
+    "link": "https://www.prnewswire.com/news-releases/harbour-groups-symmons-acquires-seachrome-302972994.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Symmons",
+    "target": "Seachrome",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition broadens the platform's bath safety and accessibility product offerings. Seachrome's expertise in bath safety products fits naturally alongside the acquirer's shower systems, faucets, and valves."
   },
   {
     "title": "Advantage Services Group Expands Mid-Atlantic Footprint with Acquisition of Cool Breeze",
@@ -9384,7 +9391,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-22T14:04:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/sterling-organization-acquires-renaissance-creek-a-safeway-anchored-center-in-roseville-california-302973674.html"
+    "link": "https://www.prnewswire.com/news-releases/sterling-organization-acquires-renaissance-creek-a-safeway-anchored-center-in-roseville-california-302973674.html",
+    "industry": "Real Estate",
+    "country": "US",
+    "acquirer": "Sterling Organization",
+    "target": "Renaissance Creek",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition adds a market-dominant, grocery-anchored shopping center to Sterling's portfolio. The firm aims to leverage its vertically integrated operating platform to maximize cash flow and create long-term value at the property."
   },
   {
     "title": "Integrity Care Group Expands Kansas Healthcare Network with Acquisition of Three NextCare Clinics",
@@ -9419,7 +9433,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-22T15:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/zs-investigation-alert-sadis--goldberg-investigates-merger-of-zscaler-zs-with-crowdstrike-holdings-crwd-for-breaches-of-fiduciary-duties-and-unfair-price-302972971.html"
+    "link": "https://www.prnewswire.com/news-releases/zs-investigation-alert-sadis--goldberg-investigates-merger-of-zscaler-zs-with-crowdstrike-holdings-crwd-for-breaches-of-fiduciary-duties-and-unfair-price-302972971.html",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "CrowdStrike",
+    "target": "Zscaler",
+    "size_musd": null,
+    "funding": "All stock",
+    "notes": "Rationale not stated."
   },
   {
     "title": "SCG Acquires Kimberlite Partners to Scale Its NetSuite and Managed Services Practices",
@@ -9748,7 +9769,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-24T00:00:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/24/3427179/0/en/essilorluxottica-signs-an-agreement-to-acquire-new-look-vision-group-in-north-america.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/24/3427179/0/en/essilorluxottica-signs-an-agreement-to-acquire-new-look-vision-group-in-north-america.html",
+    "industry": "Healthcare",
+    "country": "CA",
+    "acquirer": "EssilorLuxottica",
+    "target": "New Look Vision Group",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to combine EssilorLuxottica's global scale, clinical AI, and diagnostic expertise with New Look's local relationships to advance vision care. It also seeks to raise industry standards and enhance the premium consumer experience."
   },
   {
     "title": "Nebari Partners, LLC Acquires Securities of Sranan Gold Corp.",
@@ -9770,5 +9798,75 @@
     "size_musd": 5.0,
     "funding": "All cash",
     "notes": "The company intends to repurchase its own shares to address the disconnect between its market valuation and the strength of its balance sheet. This tender offer is intended to provide stockholders with an opportunity for liquidity at a premium while allowing the company to repurchase shares at a value it believes is undervalued."
+  },
+  {
+    "title": "Alpha Modus Holdings, Inc. Proposes Acquisition of 51% Controlling Stake in CycleX to Accelerate Global RWA Issuance and Compliant Liquidity Infrastructure",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-24T12:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/24/3427253/0/en/alpha-modus-holdings-inc-proposes-acquisition-of-51-controlling-stake-in-cyclex-to-accelerate-global-rwa-issuance-and-compliant-liquidity-infrastructure.html"
+  },
+  {
+    "title": "Conagra Brands Enters Into Definitive Agreement with Highbury Canco to Divest Its Canadian Tomato Business",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-24T13:05:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/conagra-brands-enters-into-definitive-agreement-with-highbury-canco-to-divest-its-canadian-tomato-business-302974632.html"
+  },
+  {
+    "title": "Arcline-Backed Continental Aerospace Technologies Announces Acquisition of AeroTec Engines Ltd.",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-24T15:30:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-announces-acquisition-of-aerotec-engines-ltd-302974855.html"
+  },
+  {
+    "title": "Quarterhill Completes Acquisition of Conduent Tolling Solutions Business",
+    "status": "CLOSED",
+    "source": "PR Newswire",
+    "date": "2026-12-24T17:13:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/quarterhill-completes-acquisition-of-conduent-tolling-solutions-business-302974895.html"
+  },
+  {
+    "title": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in Connection with Pending Merger",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-24T18:05:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html",
+    "industry": "Real Estate",
+    "country": "US",
+    "acquirer": "Independence Realty Trust",
+    "target": "Centerspace",
+    "size_musd": null,
+    "funding": "Stock 100%",
+    "notes": "Rationale not stated."
+  },
+  {
+    "title": "Independence Realty Trust Announces Anticipated Closing Date of Merger with Centerspace",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-24T18:10:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261224858102/en/Independence-Realty-Trust-Announces-Anticipated-Closing-Date-of-Merger-with-Centerspace/",
+    "industry": "Real Estate",
+    "country": "US",
+    "acquirer": "Independence Realty Trust",
+    "target": "Centerspace",
+    "size_musd": null,
+    "funding": "Stock",
+    "notes": "Rationale not stated."
+  },
+  {
+    "title": "Eos SENOLYTIX Completes Merger with Pulmatrix and Receives Nasdaq Initial Listing Approval",
+    "status": "CLOSED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-24T18:30:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Eos SENOLYTIX",
+    "target": "Pulmatrix",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The merger is intended to provide the combined company with the resources to advance the lead product candidate, PTC-2105, toward the clinic. The combined entity aims to leverage its proprietary MitoXcel technology to address age-related decline and improve healthspan."
   }
 ]
