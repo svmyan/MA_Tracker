@@ -4624,7 +4624,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-07T17:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-acquires-penn-yan-aero-302959306.html"
+    "link": "https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-acquires-penn-yan-aero-302959306.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Continental Aerospace Technologies",
+    "target": "Penn Yan Aero",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to create a world-class aftermarket service network for piston engine aircraft owners and operators. Continental intends to invest in the acquired company's team and facilities to further support its servicing capabilities."
   },
   {
     "title": "GrayMatter Acquires Guardian Manufacturing, Expanding Industrial Automation and Aerospace Expertise",
@@ -5009,7 +5016,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-08T14:03:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/pinnacle-mergers--acquisitions-facilitates-sale-of-twin-cities-performance-ferrari-in-minnesota-302960111.html"
+    "link": "https://www.prnewswire.com/news-releases/pinnacle-mergers--acquisitions-facilitates-sale-of-twin-cities-performance-ferrari-in-minnesota-302960111.html",
+    "industry": "Consumer",
+    "country": "US",
+    "acquirer": "ZT Automotive",
+    "target": "Twin Cities Performance Ferrari",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition allows ZT Automotive to expand its collection with a Ferrari dealership and build upon the existing reputation in the Minneapolis market. The company aims to strengthen relationships with the Ferrari community and deliver an exceptional ownership experience."
   },
   {
     "title": "GuardianMD Announces Acquisition of Catalyst Consulting, Further Establishing the Company as the Leader in Clinical Compliance Infrastructure",
@@ -8383,7 +8397,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-18T13:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/sterling-announces-agreement-to-acquire-birdsong-construction-company-302971441.html"
+    "link": "https://www.prnewswire.com/news-releases/sterling-announces-agreement-to-acquire-birdsong-construction-company-302971441.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Sterling Infrastructure, Inc.",
+    "target": "Birdsong Construction Company, Inc.",
+    "size_musd": 405.0,
+    "funding": "Cash 80.25%, Stock 19.75%",
+    "notes": "This acquisition strengthens Sterling's E-Infrastructure site development capabilities across attractive southern markets. It adds meaningful operational capacity to Sterling\u2019s southern region and leverages Birdsong's expertise in mission-critical site development."
   },
   {
     "title": "Olin and Huntsman Announce Expected January 4 Closing Date for Merger",
@@ -9839,7 +9860,14 @@
     "status": "CLOSED",
     "source": "PR Newswire",
     "date": "2026-12-24T17:13:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/quarterhill-completes-acquisition-of-conduent-tolling-solutions-business-302974895.html"
+    "link": "https://www.prnewswire.com/news-releases/quarterhill-completes-acquisition-of-conduent-tolling-solutions-business-302974895.html",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Quarterhill",
+    "target": "Conduent Tolling Solutions",
+    "size_musd": 70.0,
+    "funding": "All cash",
+    "notes": "The acquisition expands Quarterhill's tolling platform and is expected to triple its tolling revenue while establishing the company as one of the largest tolling operators in the U.S. The deal aims to capture operational and financial synergies while broadening the company's roadside and back-office tolling capabilities."
   },
   {
     "title": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in Connection with Pending Merger",
