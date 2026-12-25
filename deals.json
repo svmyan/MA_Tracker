@@ -9622,7 +9622,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-23T13:47:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/first-principles-tech-acquires-pairin-strengthening-its-ai-native-workforce-development-offerings-302974061.html"
+    "link": "https://www.prnewswire.com/news-releases/first-principles-tech-acquires-pairin-strengthening-its-ai-native-workforce-development-offerings-302974061.html",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "First Principles Tech",
+    "target": "PAIRIN",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition combines PAIRIN's workforce development and career planning technology with First Principles Tech's AI-native products to help government agencies deliver personalized, whole-person support. This integration aims to improve workforce outcomes and expand economic opportunity for individuals served by government agencies and educational institutions."
   },
   {
     "title": "StoneOne Acquires EMCI and Com-Tech, Further Strengthening Its Security and Critical Communications Capabilities in Florida",
@@ -9748,7 +9755,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-23T21:48:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/active-interest-media-acquires-annies-attic-brands-and-assets-establishes-fiber-arts--crafts-group-302974582.html"
+    "link": "https://www.prnewswire.com/news-releases/active-interest-media-acquires-annies-attic-brands-and-assets-establishes-fiber-arts--crafts-group-302974582.html",
+    "industry": "Consumer",
+    "country": "US",
+    "acquirer": "Active Interest Media",
+    "target": "Annie's Publishing, LLC",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition is a strategic fit that aligns with the company's evolution as a direct-to-consumer-driven business. It also establishes a new Fiber Arts & Crafts Group by combining Annie's with AIM's existing sewing brand, Threads."
   },
   {
     "title": "Prime Drink Group Agrees to Extension of Deadline to Acquire Prime Capital Investments Inc.",
