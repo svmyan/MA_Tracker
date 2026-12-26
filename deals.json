@@ -9531,7 +9531,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-22T18:12:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/trm-equity-acquires-upg-electrical-business-302973854.html"
+    "link": "https://www.prnewswire.com/news-releases/trm-equity-acquires-upg-electrical-business-302973854.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "TRM Equity",
+    "target": "UPG Electrical business",
+    "size_musd": null,
+    "funding": null,
+    "notes": "This transaction provides the necessary financial footing to invest in inventory, service, and personnel for the acquired businesses. The acquirer intends to partner with the existing teams to continue delivering value to customers in the rail, industrial, power generation, and transportation markets."
   },
   {
     "title": "PharmaCorp Closes Previously Announced Acquisition of a PharmaChoice Canada-Bannered Pharmacy in Western Canada and Provides Acquisition Pipeline Update",
