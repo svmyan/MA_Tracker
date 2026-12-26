@@ -8047,7 +8047,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-17T15:07:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/phe-inc-expands-sexual-wellness-portfolio-with-acquisition-of-ohmibod-302970918.html"
+    "link": "https://www.prnewswire.com/news-releases/phe-inc-expands-sexual-wellness-portfolio-with-acquisition-of-ohmibod-302970918.html",
+    "industry": "Consumer",
+    "country": "US",
+    "acquirer": "PHE, Inc.",
+    "target": "OhMiBod",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to expand PHE, Inc.'s sexual wellness portfolio by bringing in OhMiBod's innovative connected pleasure technology and design-led products. The move is intended to advance sexual wellness as an important part of overall well-being and bring meaningful innovation to more consumers."
   },
   {
     "title": "Inszone Insurance Services Enters Minnesota with Acquisition of Empire Insurance Group",
