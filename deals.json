@@ -9615,7 +9615,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-23T12:30:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/23/3426689/0/en/clairvest-agrees-to-acquire-terre-haute-and-del-lago-from-churchill-downs.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/23/3426689/0/en/clairvest-agrees-to-acquire-terre-haute-and-del-lago-from-churchill-downs.html",
+    "industry": "Other",
+    "country": "US",
+    "acquirer": "Clairvest",
+    "target": "Terre Haute Casino Resort and del Lago Resort & Casino",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquirer aims to invest in the gaming floor and guest experience at both properties to support their continued growth. These acquisitions build on Clairvest's long-term experience investing in the local market gaming industry."
   },
   {
     "title": "Viking Mergers & Acquisitions Advises EMCI Wireless and Com-Tech on Their Sale to StoneOne",
@@ -9860,7 +9867,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-24T12:00:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/24/3427253/0/en/alpha-modus-holdings-inc-proposes-acquisition-of-51-controlling-stake-in-cyclex-to-accelerate-global-rwa-issuance-and-compliant-liquidity-infrastructure.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/24/3427253/0/en/alpha-modus-holdings-inc-proposes-acquisition-of-51-controlling-stake-in-cyclex-to-accelerate-global-rwa-issuance-and-compliant-liquidity-infrastructure.html",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "Alpha Modus Holdings",
+    "target": "CycleX",
+    "size_musd": 20.0,
+    "funding": null,
+    "notes": "The acquisition aims to combine the public company capital platform of Alpha Modus with CycleX\u2019s tokenization architecture and compliance credentials. This strategy seeks to build standardized workflows for the issuance, valuation, and trading of real-world assets."
   },
   {
     "title": "Conagra Brands Enters Into Definitive Agreement with Highbury Canco to Divest Its Canadian Tomato Business",
