@@ -9895,7 +9895,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-24T13:05:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/conagra-brands-enters-into-definitive-agreement-with-highbury-canco-to-divest-its-canadian-tomato-business-302974632.html"
+    "link": "https://www.prnewswire.com/news-releases/conagra-brands-enters-into-definitive-agreement-with-highbury-canco-to-divest-its-canadian-tomato-business-302974632.html",
+    "industry": "Consumer",
+    "country": "CA",
+    "acquirer": "Conagra Brands",
+    "target": "Canadian tomato business",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The divestiture reflects Conagra Brands' commitment to building a more focused, simplified business. The company intends to direct resources toward opportunities where it can create the greatest long-term shareholder value."
   },
   {
     "title": "Arcline-Backed Continental Aerospace Technologies Announces Acquisition of AeroTec Engines Ltd.",
