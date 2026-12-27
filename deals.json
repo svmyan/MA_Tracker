@@ -8026,7 +8026,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-17T15:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/langan-acquires-airport-design-consultants-inc-302970400.html"
+    "link": "https://www.prnewswire.com/news-releases/langan-acquires-airport-design-consultants-inc-302970400.html",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Langan Engineering & Environmental Services",
+    "target": "Airport Design Consultants, Inc",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to accelerate Langan's national aviation growth strategy by adding expertise in airside civil engineering, aviation planning, and airport project management. The deal also allows ADCI to scale its services nationally by leveraging Langan's vast workforce and technical resources."
   },
   {
     "title": "Lightspeed DMS Acquires Winboats, Strengthening Its Leadership in the Marine Industry",
