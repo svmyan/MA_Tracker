@@ -9994,5 +9994,110 @@
     "size_musd": null,
     "funding": null,
     "notes": "The acquisition aims to strengthen Marex's prime services offering by adding an established, regulated digital asset business. This strategy will bring new institutional clients and capabilities to the platform, including execution, financing, and tokenization infrastructure."
+  },
+  {
+    "title": "Forafric Global Completes Acquisition of AL NASR, Putting Defense at the Center of Its Growth Strategy",
+    "status": "CLOSED",
+    "source": "Business Wire",
+    "date": "2026-12-28T12:01:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261228894881/en/Forafric-Global-Completes-Acquisition-of-AL-NASR-Putting-Defense-at-the-Center-of-Its-Growth-Strategy/",
+    "industry": "Industrials",
+    "country": "Other",
+    "acquirer": "Forafric Global",
+    "target": "AL NASR Industries & Systems",
+    "size_musd": null,
+    "funding": "Stock 100%",
+    "notes": "The acquisition serves as the first step in implementing Forafric Global's defense strategy and positions the defense industry as its primary growth driver. The deal establishes the target as the Group's defense industrial platform in Morocco."
+  },
+  {
+    "title": "AZIO AI Holdings Enters Letter of Intent to Acquire 5% of TexOil Holdings Inc. at a $200 Million Third-Party Valuation, Advancing Its Gas-to-Compute Strategy: Land, Power, Then AI",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-28T13:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/28/3427693/0/en/azio-ai-holdings-enters-letter-of-intent-to-acquire-5-of-texoil-holdings-inc-at-a-200-million-third-party-valuation-advancing-its-gas-to-compute-strategy-land-power-then-ai.html",
+    "industry": "Energy",
+    "country": "US",
+    "acquirer": "AZIO AI Holdings",
+    "target": "TexOil Holdings Inc.",
+    "size_musd": 10.0,
+    "funding": "Stock",
+    "notes": "The acquisition aligns AZIO AI's computing platform with TexOil's land and behind-the-meter gas-to-power infrastructure. This move supports AZIO AI's \"Gas-to-Compute\" strategy of securing land, generating power, and deploying AI compute."
+  },
+  {
+    "title": "Johnson &amp; Johnson Completes Acquisition of Ollin Biosciences Strengthening Ophthalmology Pipeline",
+    "status": "CLOSED",
+    "source": "Business Wire",
+    "date": "2026-12-28T13:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261228066856/en/Johnson-Johnson-Completes-Acquisition-of-Ollin-Biosciences-Strengthening-Ophthalmology-Pipeline/",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Johnson & Johnson",
+    "target": "Ollin Biosciences",
+    "size_musd": 2200.0,
+    "funding": null,
+    "notes": "The acquisition adds a Phase 3 investigational protein for retinal vascular diseases to the company's pipeline. It combines Ollin's innovative science with the acquirer's global capabilities to address significant unmet patient needs in ophthalmology."
+  },
+  {
+    "title": "TURPAZ EXPANDS ITS HEALTH, WELLNESS AND LONGEVITY ACTIVITIES WITH THE ACQUISITION OF HERBAL REMEDIES LABORATORIES",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-28T13:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/turpaz-expands-its-health-wellness-and-longevity-activities-with-the-acquisition-of-herbal-remedies-laboratories-302975268.html"
+  },
+  {
+    "title": "Proofpoint Completes Acquisition of Varonis",
+    "status": "CLOSED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-28T14:16:45+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/28/3427723/35374/en/proofpoint-completes-acquisition-of-varonis.html",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "Proofpoint",
+    "target": "Varonis",
+    "size_musd": 6300.0,
+    "funding": "All cash",
+    "notes": "The combination creates the third-largest pure-play cybersecurity software company globally. It aims to help organizations adopt AI with confidence by connecting data intelligence with insights into behavior and intent."
+  },
+  {
+    "title": "Talon Precision Enters the Pacific Northwest with the Acquisition of AS9100D-Certified Exakt Edge Manufacturing",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-28T15:05:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261228679800/en/Talon-Precision-Enters-the-Pacific-Northwest-with-the-Acquisition-of-AS9100D-Certified-Exakt-Edge-Manufacturing/",
+    "industry": "Industrials",
+    "country": "US",
+    "acquirer": "Talon Precision",
+    "target": "Exakt Edge Manufacturing",
+    "size_musd": null,
+    "funding": null,
+    "notes": "This acquisition adds specialized titanium casting machining capabilities to Talon Precision's growing platform. It expands the company's presence into the Pacific Northwest, allowing it to leverage existing operational excellence and resources to serve aerospace and defense customers."
+  },
+  {
+    "title": "MIMEDX Completes Acquisition of Sanara MedTech",
+    "status": "CLOSED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-28T18:30:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/28/3427821/0/en/mimedx-completes-acquisition-of-sanara-medtech.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "MiMedx Group, Inc",
+    "target": "Sanara MedTech",
+    "size_musd": null,
+    "funding": "Cash 60%, Stock 40%",
+    "notes": "This acquisition transforms and enhances the company by accelerating its expansion into the operating room and diversifying its product offering. It aims to create a leading regenerative medicine company while unlocking sustainable profitability and cash flow."
+  },
+  {
+    "title": "Destination XL Group Board Reiterates Recommendation Against FullBeauty Merger",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-28T21:05:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/28/3427863/0/en/destination-xl-group-board-reiterates-recommendation-against-fullbeauty-merger.html"
+  },
+  {
+    "title": "Ambros Therapeutics Announces Closing of Merger with Werewolf Therapeutics and Previously Announced Oversubscribed Private Placement of $150 Million",
+    "status": "CLOSED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-28T21:05:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/28/3427864/0/en/ambros-therapeutics-announces-closing-of-merger-with-werewolf-therapeutics-and-previously-announced-oversubscribed-private-placement-of-150-million.html"
   }
 ]
