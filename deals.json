@@ -10049,7 +10049,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-28T13:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/turpaz-expands-its-health-wellness-and-longevity-activities-with-the-acquisition-of-herbal-remedies-laboratories-302975268.html"
+    "link": "https://www.prnewswire.com/news-releases/turpaz-expands-its-health-wellness-and-longevity-activities-with-the-acquisition-of-herbal-remedies-laboratories-302975268.html",
+    "industry": "Healthcare",
+    "country": "Other",
+    "acquirer": "Turpaz Industries",
+    "target": "Herbal Remedies Laboratories",
+    "size_musd": null,
+    "funding": "Cash and bank credit",
+    "notes": "The acquisition aims to expand the company's activities in health, wellness, and longevity by combining its global reach with the target's expertise in dietary supplements. This move is intended to broaden the range of solutions offered to customers and capitalize on the growing demand for natural, functional ingredients."
   },
   {
     "title": "Proofpoint Completes Acquisition of Varonis",
@@ -10182,7 +10189,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-29T14:30:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/wand-ai-acquires-quantillium-to-accelerate-autonomous-financial-intelligence-and-expand-its-ai-workforce-capabilities-302975555.html"
+    "link": "https://www.prnewswire.com/news-releases/wand-ai-acquires-quantillium-to-accelerate-autonomous-financial-intelligence-and-expand-its-ai-workforce-capabilities-302975555.html",
+    "industry": "Financials",
+    "country": "Other",
+    "acquirer": "Wand AI",
+    "target": "Quantillium",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition combines Quantillium's financial data infrastructure with Wand AI's autonomous agent platform to enable AI workers to perform complex financial research and analysis. This integration aims to help financial institutions deploy autonomous agents for tasks such as investment research, risk assessment, and corporate financial operations."
   },
   {
     "title": "Entrust Acquires PlainID to Build the Enterprise Trust Layer for Agentic AI",
