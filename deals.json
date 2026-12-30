@@ -10168,7 +10168,14 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-29T13:45:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/great-outdoors-group-announces-commencement-of-tender-offer-to-acquire-sportsmans-warehouse-holdings-inc-302975530.html"
+    "link": "https://www.prnewswire.com/news-releases/great-outdoors-group-announces-commencement-of-tender-offer-to-acquire-sportsmans-warehouse-holdings-inc-302975530.html",
+    "industry": "Consumer",
+    "country": "US",
+    "acquirer": "Great Outdoors Group",
+    "target": "Sportsman's Warehouse Holdings, Inc.",
+    "size_musd": null,
+    "funding": "All cash",
+    "notes": "The acquisition is intended to position Sportsman's Warehouse for the future and provide it with greater flexibility as a private company."
   },
   {
     "title": "Wand AI Acquires Quantillium to Accelerate Autonomous Financial Intelligence and Expand Its AI Workforce Capabilities",
@@ -10204,5 +10211,19 @@
     "size_musd": null,
     "funding": null,
     "notes": "The acquisition strengthens the acquirer's presence in Texas and adds deep specialization in commercial insurance for contractors. The target will gain access to the acquirer's expanded markets, technology, and back-office resources."
+  },
+  {
+    "title": "Phoenix Metals Completes Acquisition of Greenwood Property Claims",
+    "status": "CLOSED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-29T22:44:32+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/29/3428323/0/en/phoenix-metals-completes-acquisition-of-greenwood-property-claims.html",
+    "industry": "Materials",
+    "country": "CA",
+    "acquirer": "Phoenix Metals Corp.",
+    "target": "Greenwood Property Claims",
+    "size_musd": null,
+    "funding": "Cash 100% and Stock 100%",
+    "notes": "The acquisition expands the company's land position in the Greenwood District by 62% to approximately 20,000 hectares. This move allows the company to consolidate its holdings adjacent to its existing Greenwood Copper Gold Project."
   }
 ]
