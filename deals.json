@@ -10378,21 +10378,42 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-31T11:00:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2.html",
+    "industry": "Energy",
+    "country": "Other",
+    "acquirer": "Enlight",
+    "target": "South Wind",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to accelerate Enlight's European growth by expanding its wind portfolio and diversifying its development across technologies, geographies, and stages of development. It also allows the company to strengthen business resilience and capitalize on long-term market potential in Romania."
   },
   {
     "title": "Monument Non-Binding Indicative Proposal to Acquire Odyssey\u2019s 80% Interest in the Tuckanarra Gold Project for A$50.0 million",
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-31T12:30:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/31/3428811/0/en/monument-non-binding-indicative-proposal-to-acquire-odyssey-s-80-interest-in-the-tuckanarra-gold-project-for-a-50-0-million.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/31/3428811/0/en/monument-non-binding-indicative-proposal-to-acquire-odyssey-s-80-interest-in-the-tuckanarra-gold-project-for-a-50-0-million.html",
+    "industry": "Materials",
+    "country": "Other",
+    "acquirer": "Monument Mining",
+    "target": "Odyssey Gold Ltd",
+    "size_musd": null,
+    "funding": "Cash 39%, Stock 61%",
+    "notes": "Monument seeks to acquire the remaining 80% interest in the Tuckanarra Gold Project to consolidate ownership and develop the project alongside its existing Murchison assets. The company believes this will leverage operational synergies with its planned processing plant."
   },
   {
     "title": "Intelligent Bio Solutions Signs Definitive Agreement to Acquire SMARTOX\u00ae, Strengthening U.S. Foothold in Non-Invasive Drug Testing",
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-31T13:30:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/31/3428837/0/en/intelligent-bio-solutions-signs-definitive-agreement-to-acquire-smartox-strengthening-u-s-foothold-in-non-invasive-drug-testing.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/31/3428837/0/en/intelligent-bio-solutions-signs-definitive-agreement-to-acquire-smartox-strengthening-u-s-foothold-in-non-invasive-drug-testing.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "Intelligent Bio Solutions",
+    "target": "SMARTOX",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to strengthen the company's U.S. foothold by combining complementary non-invasive drug testing technologies. It also provides immediate access to 121 active accounts and expands the company's reach in the U.S. drug testing market."
   },
   {
     "title": "Inszone Insurance Services Acquires MGH Insurance, Adding Specialized Hospitality Expertise in Georgia",
@@ -10406,7 +10427,14 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-31T15:45:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261231300241/en/Inszone-Insurance-Services-Acquires-Boone-Ritter-Insurance-Expanding-Its-Arkansas-Commercial-Lines-Presence/"
+    "link": "http://www.businesswire.com/news/home/20261231300241/en/Inszone-Insurance-Services-Acquires-Boone-Ritter-Insurance-Expanding-Its-Arkansas-Commercial-Lines-Presence/",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Inszone Insurance Services",
+    "target": "Boone-Ritter Insurance Service Company",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands the acquirer's presence in Arkansas and its commercial lines offerings. It also serves as a perpetuation plan for the target agency, providing staff with further growth opportunities."
   },
   {
     "title": "Inszone Insurance Services Acquires Jensen Insurance Agency, Expanding Its Personal Lines Presence in Omaha",
@@ -10421,5 +10449,26 @@
     "size_musd": null,
     "funding": null,
     "notes": "The acquisition expands Inszone Insurance Services' personal lines presence in the Omaha market. This strategic move aims to strengthen the company's regional footprint and service capabilities."
+  },
+  {
+    "title": "IPG Photonics Completes Acquisition of Lumibird Medical, Creating a Scaled IPG Medical Business",
+    "status": "CLOSED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-31T21:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/31/3428940/0/en/ipg-photonics-completes-acquisition-of-lumibird-medical-creating-a-scaled-ipg-medical-business.html",
+    "industry": "Healthcare",
+    "country": "Other",
+    "acquirer": "IPG Photonics",
+    "target": "Lumibird Medical",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition accelerates IPG\u2019s strategic expansion into advanced medical markets and creates a scaled platform for future growth. It is expected to be accretive to gross margin, EBITDA, and adjusted EPS in the first year."
+  },
+  {
+    "title": "American Water and Essential Utilities Proposed Merger Progresses with Approval from the North Carolina Utilities Commission",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-31T21:15:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/american-water-and-essential-utilities-proposed-merger-progresses-with-approval-from-the-north-carolina-utilities-commission-302977135.html"
   }
 ]
