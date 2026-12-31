@@ -10252,7 +10252,14 @@
     "status": "CLOSED",
     "source": "PR Newswire",
     "date": "2026-12-30T12:41:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/nesr-completes-majority-acquisition-of-dyvar-water-technology-302976365.html"
+    "link": "https://www.prnewswire.com/news-releases/nesr-completes-majority-acquisition-of-dyvar-water-technology-302976365.html",
+    "industry": "Energy",
+    "country": "Other",
+    "acquirer": "National Energy Services Reunited Corp.",
+    "target": "Salttech Holding B.V.",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to integrate DyVaR\u00ae desalination technology into NESR's environment and decarbonization applications segment to improve water recycling and mineral recovery in oil and gas and mining operations. This move helps optimize water treatment processes and reduce waste in the Middle East and North Africa region."
   },
   {
     "title": "ClearOne and Vivani Medical Extend Merger Agreement for Cortigent",
@@ -10273,7 +10280,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-30T15:49:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/30/3428570/0/en/christian-dior-combined-shareholders-meeting-held-on-december-30-2026-approval-of-all-resolutions-including-the-merger-of-agache-into-christian-dior-and-the-conversion-into-a-limit.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/30/3428570/0/en/christian-dior-combined-shareholders-meeting-held-on-december-30-2026-approval-of-all-resolutions-including-the-merger-of-agache-into-christian-dior-and-the-conversion-into-a-limit.html",
+    "industry": "Consumer",
+    "country": "Other",
+    "acquirer": "Christian Dior",
+    "target": "Agache",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The merger is part of a plan to simplify the Arnault family group\u2019s corporate structures. Following the merger and conversion, the company will be renamed Agache."
   },
   {
     "title": "Valvoline\u2122 Global Operations Completes Acquisition of Luval S.A.",
@@ -10281,5 +10295,68 @@
     "source": "PR Newswire",
     "date": "2026-12-30T17:00:00+00:00",
     "link": "https://www.prnewswire.com/news-releases/valvoline-global-operations-completes-acquisition-of-luval-sa-302976495.html"
+  },
+  {
+    "title": "TRIPLE ONE METALS SIGNS DEFINITIVE AGREEMENT TO ACQUIRE 300 MINERAL CLAIMS COVERING 7,500 HECTARES, MORE THAN DOUBLING ITS CALEDONIA BROOK PROJECT IN CENTRAL NEWFOUNDLAND",
+    "status": "ANNOUNCED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-30T20:00:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/30/3428638/0/en/triple-one-metals-signs-definitive-agreement-to-acquire-300-mineral-claims-covering-7-500-hectares-more-than-doubling-its-caledonia-brook-project-in-central-newfoundland.html"
+  },
+  {
+    "title": "Winning Catering Group, Inc. Completes Merger with Operator of Wing Nin Cart Noodles",
+    "status": "CLOSED",
+    "source": "GlobeNewswire",
+    "date": "2026-12-30T21:30:00+00:00",
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/30/3428667/0/en/winning-catering-group-inc-completes-merger-with-operator-of-wing-nin-cart-noodles.html",
+    "industry": "Consumer",
+    "country": "Other",
+    "acquirer": "Winning Catering Group, Inc.",
+    "target": "Winning Catering Management Limited",
+    "size_musd": null,
+    "funding": "Stock",
+    "notes": "The company merged with the operator of Wing Nin to obtain a platform for growth as a U.S. reporting company."
+  },
+  {
+    "title": "American Industrial Technologies Executes Definitive Merger Agreement to Go Public on Nasdaq Through $450 Million Merger with SIM Acquisition Corp. I",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-30T21:45:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/american-industrial-technologies-executes-definitive-merger-agreement-to-go-public-on-nasdaq-through-450-million-merger-with-sim-acquisition-corp-i-302976632.html",
+    "industry": "Technology",
+    "country": "US",
+    "acquirer": "SIM Acquisition Corp. I",
+    "target": "American Industrial Technologies, Inc.",
+    "size_musd": 450.0,
+    "funding": "All stock",
+    "notes": "The merger is intended to take American Industrial Technologies, Inc. public to support its growth in the telecommunications, public-safety, and defense markets. The company plans to leverage its existing carrier relationships and infrastructure to scale its operations and enter new government and defense segments."
+  },
+  {
+    "title": "Yatra to Host Conference Call to Discuss ixigo\u2019s Acquisition of Yatra India on January 5, 2027",
+    "status": "ANNOUNCED",
+    "source": "Business Wire",
+    "date": "2026-12-30T22:08:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20261230677968/en/Yatra-to-Host-Conference-Call-to-Discuss-ixigo%E2%80%99s-Acquisition-of-Yatra-India-on-January-5-2027/",
+    "industry": "Technology",
+    "country": "Other",
+    "acquirer": "ixigo",
+    "target": "Yatra India",
+    "size_musd": null,
+    "funding": null,
+    "notes": "Rationale not stated"
+  },
+  {
+    "title": "Luminate Bank to acquire Interlinc Mortgage, Adding a Nationally Recognized Mortgage Lender to Its Growing Platform",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2026-12-30T22:45:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Luminate Bank",
+    "target": "Interlinc Mortgage Services, LLC",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition aims to combine the two organizations' complementary strengths to better serve homebuyers, builders, and industry partners. It also seeks to provide the target's team and customers with more resources, products, and stability."
   }
 ]
