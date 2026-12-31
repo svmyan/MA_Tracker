@@ -10273,7 +10273,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-30T15:30:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/30/3428560/0/en/new-generation-consumer-group-inc-announces-letter-of-intent-to-acquire-the-teaky-hut-llc-expanding-its-consumer-products-and-e-commerce-portfolio.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/30/3428560/0/en/new-generation-consumer-group-inc-announces-letter-of-intent-to-acquire-the-teaky-hut-llc-expanding-its-consumer-products-and-e-commerce-portfolio.html",
+    "industry": "Consumer",
+    "country": "US",
+    "acquirer": "New Generation Consumer Group, Inc.",
+    "target": "The Teaky Hut LLC",
+    "size_musd": 0.1,
+    "funding": "Seller-financed",
+    "notes": "The acquisition aims to expand the company's consumer products and e-commerce portfolio by leveraging established business infrastructure and supplier relationships. It seeks to provide a foundation for operational improvements and future revenue growth."
   },
   {
     "title": "Christian Dior : Combined Shareholders\u2019 Meeting held on December 30, 2026: approval of all resolutions, including the merger of Agache into Christian Dior and the conversion into a limited joint-stock partnership",
