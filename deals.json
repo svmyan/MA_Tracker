@@ -10491,5 +10491,26 @@
     "size_musd": null,
     "funding": "All-stock",
     "notes": "The merger will create a combined company serving more than 4.7 million water and wastewater customer connections and more than 740,000 natural gas customer connections. The transaction aims to integrate the companies' businesses to realize benefits, efficiencies, and cost savings."
+  },
+  {
+    "title": "FNBO Closes Acquisition of InBank, Expanding Colorado Market",
+    "status": "CLOSED",
+    "source": "Business Wire",
+    "date": "2027-01-01T14:00:00+00:00",
+    "link": "http://www.businesswire.com/news/home/20270101517459/en/FNBO-Closes-Acquisition-of-InBank-Expanding-Colorado-Market/",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "FNBO",
+    "target": "InBankshares, Corp",
+    "size_musd": null,
+    "funding": "All cash",
+    "notes": "This acquisition is a natural extension of the acquirer's presence in Colorado and represents an important step in its continued growth. It allows the acquirer to build on the relationships InBank has established while providing customers access to broader resources and expertise."
+  },
+  {
+    "title": "RxWellness Spine & Health Begins National Expansion With Acquisition of Olympia Chiropractic & Physical Therapy, Adding Four Chicago Clinics",
+    "status": "ANNOUNCED",
+    "source": "PR Newswire",
+    "date": "2027-01-01T20:00:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/rxwellness-spine--health-begins-national-expansion-with-acquisition-of-olympia-chiropractic--physical-therapy-adding-four-chicago-clinics-302975779.html"
   }
 ]
