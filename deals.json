@@ -10469,6 +10469,13 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2026-12-31T21:15:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/american-water-and-essential-utilities-proposed-merger-progresses-with-approval-from-the-north-carolina-utilities-commission-302977135.html"
+    "link": "https://www.prnewswire.com/news-releases/american-water-and-essential-utilities-proposed-merger-progresses-with-approval-from-the-north-carolina-utilities-commission-302977135.html",
+    "industry": "Energy",
+    "country": "US",
+    "acquirer": "American Water",
+    "target": "Essential Utilities",
+    "size_musd": null,
+    "funding": "All-stock",
+    "notes": "The merger will create a combined company serving more than 4.7 million water and wastewater customer connections and more than 740,000 natural gas customer connections. The transaction aims to integrate the companies' businesses to realize benefits, efficiencies, and cost savings."
   }
 ]
