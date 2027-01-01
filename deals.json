@@ -10308,7 +10308,14 @@
     "status": "CLOSED",
     "source": "PR Newswire",
     "date": "2026-12-30T17:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/valvoline-global-operations-completes-acquisition-of-luval-sa-302976495.html"
+    "link": "https://www.prnewswire.com/news-releases/valvoline-global-operations-completes-acquisition-of-luval-sa-302976495.html",
+    "industry": "Industrials",
+    "country": "Other",
+    "acquirer": "Valvoline Global Operations",
+    "target": "Luval S.A.",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition advances Valvoline Global's international growth strategy and strengthens its presence in Latin America. It combines Luval's local market knowledge and operating capabilities with Valvoline's global scale to unlock new growth avenues."
   },
   {
     "title": "TRIPLE ONE METALS SIGNS DEFINITIVE AGREEMENT TO ACQUIRE 300 MINERAL CLAIMS COVERING 7,500 HECTARES, MORE THAN DOUBLING ITS CALEDONIA BROOK PROJECT IN CENTRAL NEWFOUNDLAND",
@@ -10420,7 +10427,14 @@
     "status": "ANNOUNCED",
     "source": "Business Wire",
     "date": "2026-12-31T15:15:00+00:00",
-    "link": "http://www.businesswire.com/news/home/20261229539767/en/Inszone-Insurance-Services-Acquires-MGH-Insurance-Adding-Specialized-Hospitality-Expertise-in-Georgia/"
+    "link": "http://www.businesswire.com/news/home/20261229539767/en/Inszone-Insurance-Services-Acquires-MGH-Insurance-Adding-Specialized-Hospitality-Expertise-in-Georgia/",
+    "industry": "Financials",
+    "country": "US",
+    "acquirer": "Inszone Insurance Services",
+    "target": "MGH Insurance",
+    "size_musd": null,
+    "funding": null,
+    "notes": "The acquisition expands the acquirer's presence in Georgia and adds specialized expertise in the hospitality insurance sector. This move allows the target to leverage the acquirer's national platform, including broader carrier access and advanced technology resources."
   },
   {
     "title": "Inszone Insurance Services Acquires Boone-Ritter Insurance, Expanding Its Arkansas Commercial Lines Presence",
