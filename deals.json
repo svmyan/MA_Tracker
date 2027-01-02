@@ -10322,7 +10322,14 @@
     "status": "ANNOUNCED",
     "source": "GlobeNewswire",
     "date": "2026-12-30T20:00:00+00:00",
-    "link": "https://www.globenewswire.com/en/news-release/2026/12/30/3428638/0/en/triple-one-metals-signs-definitive-agreement-to-acquire-300-mineral-claims-covering-7-500-hectares-more-than-doubling-its-caledonia-brook-project-in-central-newfoundland.html"
+    "link": "https://www.globenewswire.com/en/news-release/2026/12/30/3428638/0/en/triple-one-metals-signs-definitive-agreement-to-acquire-300-mineral-claims-covering-7-500-hectares-more-than-doubling-its-caledonia-brook-project-in-central-newfoundland.html",
+    "industry": "Materials",
+    "country": "CA",
+    "acquirer": "Triple One Metals",
+    "target": "300 mineral claims",
+    "size_musd": 0.4,
+    "funding": "All cash",
+    "notes": "The acquisition allows the company to consolidate prospective mineral claims and expand its exploration footprint in central Newfoundland. This strengthens its position in a district where recent drilling has introduced new geological interpretations regarding potential copper-gold mineralization."
   },
   {
     "title": "Winning Catering Group, Inc. Completes Merger with Operator of Wing Nin Cart Noodles",
@@ -10511,6 +10518,13 @@
     "status": "ANNOUNCED",
     "source": "PR Newswire",
     "date": "2027-01-01T20:00:00+00:00",
-    "link": "https://www.prnewswire.com/news-releases/rxwellness-spine--health-begins-national-expansion-with-acquisition-of-olympia-chiropractic--physical-therapy-adding-four-chicago-clinics-302975779.html"
+    "link": "https://www.prnewswire.com/news-releases/rxwellness-spine--health-begins-national-expansion-with-acquisition-of-olympia-chiropractic--physical-therapy-adding-four-chicago-clinics-302975779.html",
+    "industry": "Healthcare",
+    "country": "US",
+    "acquirer": "RxWellness Spine & Health",
+    "target": "Olympia Chiropractic & Physical Therapy",
+    "size_musd": null,
+    "funding": null,
+    "notes": "This acquisition marks the beginning of the acquirer's national expansion strategy. The partnership allows the target to retain its identity while gaining access to the acquirer's support in marketing, operations, and infrastructure."
   }
 ]
