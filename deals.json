@@ -10526,5 +10526,19 @@
     "size_musd": null,
     "funding": null,
     "notes": "This acquisition marks the beginning of the acquirer's national expansion strategy. The partnership allows the target to retain its identity while gaining access to the acquirer's support in marketing, operations, and infrastructure."
+  },
+  {
+    "title": "NEXTCHEM (MAIRE) COMPLETES THE ACQUISITION OF CHART INDUSTRIES' LNG PROCESS TECHNOLOGIES INCLUDING OVER 90 PATENTS, PROPRIETARY KNOW-HOW AND A 10-YEAR COLD BOX SUPPLY AGREEMENT, MARKING ITS ENTRY AS LICENSOR INTO THE LNG MARKET",
+    "status": "CLOSED",
+    "source": "PR Newswire",
+    "date": "2027-01-02T12:28:00+00:00",
+    "link": "https://www.prnewswire.com/news-releases/nextchem-maire-completes-the-acquisition-of-chart-industries-lng-process-technologies-including-over-90-patents-proprietary-know-how-and-a-10-year-cold-box-supply-agreement-marking-its-entry-as-licensor-into-the-lng-market-302977287.html",
+    "industry": "Energy",
+    "country": "US",
+    "acquirer": "Nextchem",
+    "target": "Chart Industries' LNG process technologies",
+    "size_musd": 220.0,
+    "funding": "All cash",
+    "notes": "This acquisition marks the acquirer's entry as a licensor into the LNG market by expanding its offering from gas treatment into LNG liquefaction. It strengthens the company's technology-driven business model and creates integrated opportunities to leverage its engineering and project execution capabilities."
   }
 ]
